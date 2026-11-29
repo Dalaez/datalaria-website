@@ -20,45 +20,28 @@ en:
     - Analytics
     - GA4
     - Python
-    web_intent_url: https://x.com/intent/tweet?text=Publishing+technical+articles+without+measuring+organic+return+is+pure+guesswork%3A+how+we+connected+GA4+and+Search+Console+in+Python+while+safeguarding+data+privacy.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fpulse-part4-ga4-search-console-automated%2F&hashtags=SEO%2CAnalytics%2CGA4%2CPython
+    web_intent_url: https://x.com/intent/tweet?text=Publishing+technical+articles+without+measuring+organic+return+is+pure+guesswork%3A+how+we+connected+GA4+and+Search+Console+in+Python+while+safeguarding+data+privacy.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fpulse-part4-ga4-search-console-automated%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dpulse-part4-ga4-search-console-automated%26utm_content%3Den_hook&hashtags=SEO%2CAnalytics%2CGA4%2CPython
   linkedin:
-    text: 'One of the most persistent blind spots in engineering media operations
-      is the disconnect between content repositories and web analytics platforms.
+    text: |-
+      📉 One of the most persistent blind spots in engineering media operations is the disconnect between content repositories and web analytics platforms.
 
+      On one side, developers version Markdown in Git. On the other side, organic performance telemetry remains locked inside third-party consoles.
 
-      On one side, developers version Markdown in Git. On the other side, organic
-      performance telemetry remains locked inside third-party consoles.
+      Three costly blind spots when telemetry fails to feed back into your content operations: 👇
 
+      💸 Monetization orphans: high-traffic technical articles lacking an intentional conversion link to your apps or paid product suites.
 
-      Three costly blind spots when telemetry fails to feed back into your content
-      operations: 👇
+      ⏳ Silent content decay: strategic tutorials older than 180 days suffering from progressive erosion in search engine visibility.
 
+      💎 Hidden SEO gems: guides with strong CTR and outstanding on-page hygiene that only need internal link equity to dominate rankings.
 
-      📊 Monetization orphans: high-traffic technical articles lacking an intentional
-      conversion link to your apps or paid product suites.
+      ⚙️ In Part 4 of Datalaria Pulse, we reveal how we connect to the GA4 Data API and Google Search Console v1 using a headless Python Service Account.
 
-
-      📊 Silent content decay: strategic tutorials older than 180 days suffering from
-      progressive erosion in search engine visibility.
-
-
-      📊 Hidden SEO gems: guides with strong CTR and outstanding on-page hygiene that
-      only need internal link equity to dominate rankings.
-
-
-      In Part 4 of Datalaria Pulse, we reveal how we connect to the GA4 Data API and
-      Google Search Console v1 using a headless Python Service Account.
-
-
-      And we apply the Principle of Mathematical Relativization to share transparent
-      public benchmarks without leaking proprietary commercial figures.
-
+      🛡️ And we apply the Principle of Mathematical Relativization to share transparent public benchmarks without leaking proprietary commercial figures.
 
       📖 Discover how to audit organic return across your technical catalog: https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/
 
-
-      💬 Do you automatically pipe traffic and search impressions back into your repository''s
-      content metadata?'
+      💬 Do you automatically pipe traffic and search impressions back into your repository's content metadata?
     hashtags:
     - SEO
     - GoogleAnalytics
@@ -67,7 +50,7 @@ en:
     - ContentOps
   newsletter:
     archetype: real_case_number
-    subject: Auditing 183 technical assets with GA4 and Search Console APIs
+    subject: Auditing 191 technical assets with GA4 and Search Console APIs
     preheader: How we automated telemetry pipelines in Python to calculate organic
       ROI and detect technical freshness decay.
     hook_paragraphs:

@@ -52,7 +52,7 @@ Esta entrega se enmarca en la recta final de la serie **Datalaria Pulse**, cuyo 
 - Explicar la arquitectura de autenticación desatendida mediante **Google Cloud Service Account** con permisos estrictos de solo lectura para GA4 y Search Console.
 - Diseñar el motor ETL en Python (`ops/pulse/sync_metrics.py`) con capacidad de *graceful degradation* ante caídas de red o entornos de pruebas sin credenciales.
 - Formalizar el modelo matemático de **Relativización (Índice Base 100 y Percentil de Rendimiento)** implementado en `ops/pulse/publish_public.py`.
-- Desplegar la **Matriz de 4 Cuadrantes de Oportunidad** (*Joyas SEO*, *Motores de Tráfico*, *Candidatos a Refresh* y *Brechas de Monetización*) en la consola de Datalaria Pulse.
+- Desplegar la **Matriz de 5 Cuadrantes Estratégicos** (*Joyas SEO*, *Motores de Tráfico*, *Candidatos a Refresh*, *Brechas de Monetización* y *Sincronización de Releases*) en la consola de Datalaria Pulse.
 - Cuantificar el **Patrimonio Editorial Acumulado (*Content Equity Value*)** evaluando la base instalada de palabras técnicas a coste de reposición.
 
 ---
@@ -61,7 +61,7 @@ Esta entrega se enmarca en la recta final de la serie **Datalaria Pulse**, cuyo 
 
 La automatización analítica de Datalaria Pulse no es una pieza aislada: responde a los mismos principios de ingeniería cuantitativa y toma de decisiones basados en datos que articulan el resto de metodologías del portal:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_telemetry_architecture.png" alt="Arquitectura de Ingesta de Telemetría Orgánica GA4 y Search Console en Datalaria Pulse" >}}
 flowchart TD
     subgraph GOOGLE ["1. Telemetría Externa (Google Cloud)"]
         GA4["Google Analytics 4\n(Data API v1beta)"]

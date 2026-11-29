@@ -22,7 +22,7 @@ On one side, engineers and technical writers craft documentation in Markdown, ve
 
 The inevitable consequence is a total absence of quantitative feedback. Which technical guides attract qualified executive audiences yet lack a conversion trigger? Which architectural tutorials are older than 180 days and suffering from progressive decay in search relevance? Which deeply researched posts achieve outstanding SEO hygiene but remain buried due to insufficient internal link architecture?
 
-In this fourth installment of the **Datalaria Pulse** series, we tackle the analytical dimension of the *Content Ops as Code* paradigm: how we connect to the official **GA4 Data API** and **Google Search Console v1** via a headless **Google Cloud Service Account** in Python, how we resolve the tension between analytical transparency and commercial secrecy through the **Principio of Mathematical Relativization**, and how we project a **Health & Content ROI** cockpit that values technical assets and prioritizes maintenance workflows.
+In this fourth installment of the **Datalaria Pulse** series, we tackle the analytical dimension of the *Content Ops as Code* paradigm: how we connect to the official **GA4 Data API** and **Google Search Console v1** via a headless **Google Cloud Service Account** in Python, how we resolve the tension between analytical transparency and commercial secrecy through the **Principle of Mathematical Relativization**, and how we project a **Health & Content ROI** cockpit that values technical assets and prioritizes maintenance workflows.
 
 
 ---
@@ -52,7 +52,7 @@ This article forms part of the final stretch of **Datalaria Pulse**, dedicated t
 - Detail the unattended authentication architecture using a **Google Cloud Service Account** with strict read-only permissions for GA4 and Search Console.
 - Build the resilient Python extraction engine (`ops/pulse/sync_metrics.py`) with *graceful degradation* fallback for offline local runs and isolated test runners.
 - Formalize the mathematical **Relativization Model (Base 100 Index and Percentile Rank)** implemented in `ops/pulse/publish_public.py`.
-- Deploy the **4-Quadrant Decision Matrix** (*Hidden SEO Gems*, *Organic Traffic Engines*, *Refresh Candidates*, and *Monetization Gaps*) within the Pulse Cockpit.
+- Deploy the **5-Quadrant Strategic Matrix** (*Hidden SEO Gems*, *Organic Traffic Engines*, *Refresh Candidates*, *Monetization Gaps*, and *Release Editorial Sync*) within the Pulse Cockpit.
 - Quantify accumulated **Content Equity Value** by valuing indexed technical word counts at institutional replacement cost.
 
 ---
@@ -61,7 +61,7 @@ This article forms part of the final stretch of **Datalaria Pulse**, dedicated t
 
 Analytics automation within Datalaria Pulse is not an isolated utility: it builds upon the exact quantitative principles, operational frameworks, and decision-making disciplines established throughout our platform:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_telemetry_architecture.png" alt="Datalaria Pulse GA4 and Search Console Organic Telemetry Ingestion Architecture" >}}
 flowchart TD
     subgraph GOOGLE ["1. External Telemetry (Google Cloud)"]
         GA4["Google Analytics 4\n(Data API v1beta)"]
@@ -232,7 +232,7 @@ Integrating **GA4 Data API** and **Search Console** into a unified *Content Ops 
 {{< app-ref slug="pulse" >}}
 
 ### Explore the Interactive Tools:
-- **Test the Datalaria Pulse Cockpit:** Explore the live **Health & ROI** tab, filter across the 4 opportunity quadrants, and review the median-centered Base 100 Index for every published asset at **[/apps/pulse/](/apps/pulse/)**.
+- **Test the Datalaria Pulse Cockpit:** Explore the live **Health & ROI** tab, filter across the opportunity quadrants, and review the median-centered Base 100 Index for every published asset at **[/apps/pulse/](/apps/pulse/)**.
 - **Download the Datalaria Pulse Kit:** If you lead an engineering documentation or content operations team and want the **complete Excel 2016/365 master spreadsheet, automated Notion migration scripts, Power Query M connectors, and CI/CD pipelines**, visit **[Datalaria Pulse Kit in Resources](/en/resources/#pack-pulse)**.
 
 ### What Comes Next in the Final Installment (Article 5):
