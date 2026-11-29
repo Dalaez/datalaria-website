@@ -1,7 +1,7 @@
 # 📈 Primera Auditoría Estratégica de Impacto SEO, Tráfico y Monetización (E02)
 
 > **Autor:** [`E02-seo-impact-strategist`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/squad-editorial/E02-seo-impact-strategist.md) · **Célula:** Dirección & Inteligencia Estratégica  
-> **Fecha de Emisión:** 2026-11-29 09:09 UTC  
+> **Fecha de Emisión:** 2026-11-29 11:41 UTC  
 > **Fuentes de Verdad:** `data/pulse/private/index.json` (191 activos), `metrics.json` (GA4 + GSC 30d/prev 30d), `channel_metrics.json` (GA4 Acquisition + KeyEvents), `social_metrics.json` (Dev.to + CoderLegion APIs gratuitas), `distribution_ledger.json`, `gsc_queries.json`, `monthly_metrics.json` (14 meses) y `backlog.yaml`.  
 > **Invariantes:** Cumple estrictamente `INV-PULSE-6`, `INV-PULSE-11`, `INV-PULSE-12` (`ADR-033`, coste `0 €`) y Constitución Art. 1.3 (*Separación Cerebro vs. Músculo Cuantitativo*).
 
@@ -12,18 +12,18 @@
 | Métrica Macro | Valor Cuantitativo Real | Interpretación Estratégica E02 |
 | :--- | :---: | :--- |
 | **Total Activos Consolidados** | **191 activos** | 125 Posts bilingües (`113` publicados, `10` programados, `2` drafts), `10` Apps base y `21` Kits/Suites. |
-| **Tráfico Acumulado Posts (30d)** | **2,342 vistas** | Cuota inglés (EN): **48.1%** · Mediana: **9.0** · $P_{75}$: **23.0**. |
+| **Tráfico Acumulado Posts (30d)** | **2,352 vistas** | Cuota inglés (EN): **48.2%** · Mediana: **9.0** · $P_{75}$: **23.0**. |
 | **Visibilidad Orgánica GSC (30d)** | **24,426 imp. · 147 clics** | CTR medio: **0.60%** · Posición media ponderada: **11.0** · Cuota EN (imp.): **72.0%** · Prev 30d: `13,518` imp. / `72` clics · Marca (`datalaria`): `689` imp. / `0` clics. |
-| **Crecimiento Interanual (YoY)** | **+3010.5%** | De 172 vistas (2025-10) a 5,350 vistas (2026-11). |
+| **Crecimiento Interanual (YoY)** | **+3018.6%** | De 172 vistas (2025-10) a 5,364 vistas (2026-11). |
 | **Quick Wins de CTR / SERP** | **69 oportunidades** | `65` con impresiones reales GSC (`pos 4..20` o `CTR < 2.5%`) + truncamientos SERP. |
 | **Canibalización de Keywords** | **3 alertas** | Consultas GSC donde `>= 2` URLs del mismo idioma compiten por impresiones. |
 | **Huérfanos de Monetización** | **0 posts top** | Posts en el cuartil superior ($P_{75} \ge 23$) sin enlace ni shortcode a Kit/App. |
-| **Score Promedio del Backlog** | **80.0 / 100** | 11 propuestas estratégicas evaluadas por Editorial ROI Score. |
-| **Lectura Doble Capa (`00B` / `ADR-035`)** | **577 ses. externas netas** | Bruto GA4 intacto: `3,478` · Asistentes IA (GEO): **26** · Ruido excluido: `localhost` `125` + spam `70` (`aocr.org`) · Marca real GSC (sin `site:`): `48` imp. / `0` clics (`site:`: `662` imp.). |
+| **Score Promedio del Backlog** | **79.9 / 100** | 11 propuestas estratégicas evaluadas por Editorial ROI Score. |
+| **Lectura Doble Capa (`00B` / `ADR-035`)** | **579 ses. externas netas** | Bruto GA4 intacto: `3,489` · Asistentes IA (GEO): **26** · Ruido excluido: `localhost` `125` + spam `70` (`aocr.org`) · Marca real GSC (sin `site:`): `48` imp. / `0` clics (`site:`: `662` imp.). |
 
 ```mermaid
 flowchart TD
-    A["113 Artículos Publicados\n(2,342 vistas · 24,426 imp. GSC)"] --> B{"Triaje de Impacto E02"}
+    A["113 Artículos Publicados\n(2,352 vistas · 24,426 imp. GSC)"] --> B{"Triaje de Impacto E02"}
     B --> C["69 Quick Wins de CTR\n(65 oportunidades GSC reales)"]
     B --> D["0 Huérfanos de Monetización\n(Cuartil Superior >= 23 vistas sin Kit)"]
     B --> E["5 Categorías Evaluadas\n(Líder: Estrategia y Operaciones (88.9%))"]
@@ -38,16 +38,16 @@ flowchart TD
 
 | Categoría Oficial | Posts | Vistas 30d | % EN (Vistas) | Imp. GSC | Clics GSC | CTR GSC | Eng. Medio | Monetizados | Cobertura % | Editorial ROI Score |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Estrategia y Operaciones** | 18 | 669 (37.2/p) | 39.8% | 1,797 | 13 | 0.72% | 15.8s | 16/18 | **88.9%** | **77.4** |
-| **Pioneros y Referentes** | 14 | 357 (25.5/p) | 55.2% | 9,558 | 50 | 0.52% | 30.1s | 9/14 | **64.3%** | **68.6** |
-| **IA, Ingeniería y Proyectos** | 55 | 987 (17.9/p) | 45.5% | 5,354 | 26 | 0.49% | 18.7s | 30/55 | **54.5%** | **54.8** |
-| **Startups** | 14 | 195 (13.9/p) | 68.7% | 5,285 | 42 | 0.79% | 42.1s | 6/14 | **42.9%** | **52.8** |
+| **Estrategia y Operaciones** | 18 | 670 (37.2/p) | 39.9% | 1,797 | 13 | 0.72% | 15.7s | 16/18 | **88.9%** | **77.3** |
+| **Pioneros y Referentes** | 14 | 361 (25.8/p) | 55.7% | 9,558 | 50 | 0.52% | 29.8s | 9/14 | **64.3%** | **68.7** |
+| **IA, Ingeniería y Proyectos** | 55 | 991 (18.0/p) | 45.3% | 5,354 | 26 | 0.49% | 18.9s | 30/55 | **54.5%** | **55.0** |
+| **Startups** | 14 | 196 (14.0/p) | 68.9% | 5,285 | 42 | 0.79% | 41.9s | 6/14 | **42.9%** | **52.9** |
 | **Cultura Tech y Media** | 12 | 134 (11.2/p) | 60.4% | 2,432 | 16 | 0.66% | 18.8s | 6/12 | **50.0%** | **40.6** |
 
 ### Diagnóstico Estratégico de Categorías:
-1. **Estrategia y Operaciones (Editorial ROI 77.4):** **37.2 vistas/post**, **1,797 impresiones GSC** (CTR **0.72%**), cuota inglés **39.8%** y **88.9%** de cobertura comercial (16/18).
-2. **Pioneros y Referentes (Editorial ROI 68.6):** **25.5 vistas/post**, **9,558 impresiones GSC** (CTR **0.52%**), cuota inglés **55.2%** y **64.3%** de cobertura comercial (9/14).
-3. **IA, Ingeniería y Proyectos (Editorial ROI 54.8):** **17.9 vistas/post**, **5,354 impresiones GSC** (CTR **0.49%**), cuota inglés **45.5%** y **54.5%** de cobertura comercial (30/55).
+1. **Estrategia y Operaciones (Editorial ROI 77.3):** **37.2 vistas/post**, **1,797 impresiones GSC** (CTR **0.72%**), cuota inglés **39.9%** y **88.9%** de cobertura comercial (16/18).
+2. **Pioneros y Referentes (Editorial ROI 68.7):** **25.8 vistas/post**, **9,558 impresiones GSC** (CTR **0.52%**), cuota inglés **55.7%** y **64.3%** de cobertura comercial (9/14).
+3. **IA, Ingeniería y Proyectos (Editorial ROI 55.0):** **18.0 vistas/post**, **5,354 impresiones GSC** (CTR **0.49%**), cuota inglés **45.3%** y **54.5%** de cobertura comercial (30/55).
 
 ---
 
@@ -57,7 +57,7 @@ Artículos priorizados combinando datos reales de **Google Search Console** (imp
 
 | ID / Activo | Top Query GSC | Imp. GSC | Pos. / CTR | Vistas 30d | Tipo de Oportunidad | Título Recomendado ES (35–95 chars) |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| [`kantorovich`](kantorovich) | `leonid kantorovich` | **3,655** | `7.6` / `0.5%` | 49 | `gsc_position_4_20` | **Leonid Kantorovich: El Matemático que Desafió a Stalin con la Programación Lineal** |
+| [`kantorovich`](kantorovich) | `leonid kantorovich` | **3,655** | `7.6` / `0.5%` | 50 | `gsc_position_4_20` | **Leonid Kantorovich: El Matemático que Desafió a Stalin con la Programación Lineal** |
 | [`john_von_neumann`](john_von_neumann) | `john von neumann` | **1,878** | `10.1` / `0.5%` | 44 | `gsc_position_4_20` | **John von Neumann: Arquitectura de Computadores, Teoría de Juegos y Singularidad** |
 | [`happyrobot`](happyrobot) | `happyrobot vs. other ai voice agents` | **1,375** | `6.9` / `0.2%` | 22 | `gsc_position_4_20` | **HappyRobot: Cómo los Agentes de Voz Autónomos Conquistaron la Logística Global** |
 | [`pgvector_vs_vectordb`](pgvector_vs_vectordb) | `pgvector` | **1,724** | `13.8` / `0.5%` | 17 | `gsc_position_4_20` | **PostgreSQL con pgvector vs Vector DBs: Por Qué Casi Nadie Necesita Pinecone** |
@@ -66,9 +66,9 @@ Artículos priorizados combinando datos reales de **Google Search Console** (imp
 | [`wallapop`](wallapop) | `wallapop` | **636** | `5.9` / `2.2%` | 19 | `gsc_position_4_20` | **Wallapop: La Ingeniería Invisible detrás del Mayor Marketplace Circular de Europa** |
 | [`claude_shannon`](claude_shannon) | `claude shannon` | **1,084** | `12.8` / `0.7%` | 28 | `gsc_position_4_20` | **Claude Shannon: El Hombre que Convirtió el Mundo en Bits y Definió el Futuro de la IA** |
 | [`freepik`](freepik) | `does freepik work well for mid-market companies modernizing their operations and reducing operational costs in a competitive landscape?` | **580** | `5.9` / `0.0%` | 9 | `gsc_position_4_20` | **Freepik: El Gigante que Domó la IA y Transformó las Operaciones Creativas Globales** |
-| [`ravenpack`](ravenpack) | `ravenpack vs bloomberg` | **594** | `6.3` / `0.8%` | 33 | `gsc_position_4_20` | **RavenPack: De la Analítica de Noticias en Marbella al Cerebro de Wall Street** |
+| [`ravenpack`](ravenpack) | `ravenpack vs bloomberg` | **594** | `6.3` / `0.8%` | 34 | `gsc_position_4_20` | **RavenPack: De la Analítica de Noticias en Marbella al Cerebro de Wall Street** |
 | [`sdd_vs_vibe_coding`](sdd_vs_vibe_coding) | `sdd vs vibe coding` | **475** | `7.3` / `1.1%` | 123 | `gsc_position_4_20` | **SDD (Spec-Driven Development) vs. Vibe Coding: Software Robusto con IA en 2026** |
-| [`abraham_wald`](abraham_wald) | `abraham wald` | **512** | `8.6` / `0.6%` | 28 | `gsc_position_4_20` | **Abraham Wald y los Aviones de la Segunda Guerra: Epistemología de Datos Ausentes** |
+| [`abraham_wald`](abraham_wald) | `abraham wald` | **512** | `8.6` / `0.6%` | 29 | `gsc_position_4_20` | **Abraham Wald y los Aviones de la Segunda Guerra: Epistemología de Datos Ausentes** |
 
 ---
 
@@ -91,12 +91,12 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | Pos. | ID de Idea | Título Propuesto | Categoría | Target de Negocio | SEO | Mon. | Sin. | Editorial ROI |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **#1** | `idea-claude-subagents-sdd-contracts` | Anatomía de un Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic | IA, Ingeniería y Proyectos | `helix` | 92 | 96 | 98 | **87.7** |
-| **#2** | `idea-monte-carlo-capex-risk` | Simulación de Monte Carlo en Excel y Python para Business Cases: Más Allá del VAN Determinista | Estrategia y Operaciones | `pack-business-case` | 82 | 95 | 88 | **82.7** |
+| **#2** | `idea-monte-carlo-capex-risk` | Simulación de Monte Carlo en Excel y Python para Business Cases: Más Allá del VAN Determinista | Estrategia y Operaciones | `pack-business-case` | 82 | 95 | 88 | **82.6** |
 | **#3** | `idea-startup-altana-ai-supply-chain` | Altana AI: El Grafo de Conocimiento Global que Detecta Riesgos en Cadenas de Suministro | Startups | `pack-obs` | 88 | 98 | 96 | **82.3** |
 | **#4** | `idea-startup-anysphere-cursor-sdd` | Anysphere (Cursor): Ingeniería de Software Agéntica, Ventanas de Contexto y Código Spec-First | Startups | `helix` | 96 | 90 | 88 | **81.1** |
-| **#5** | `idea-pareto-multiobjective-portfolio` | Frontera Eficiente de Pareto en Priorización de Producto: Combinando RICE, DAR y Presupuesto | Estrategia y Operaciones | `suite-02` | 78 | 92 | 90 | **80.8** |
-| **#6** | `idea-pioneer-goldratt-theory-of-constraints` | Eliyahu Goldratt: Teoría de las Restricciones (La Meta), Cuellos de Botella y Throughput Operativo | Pioneros y Referentes | `suite-03` | 88 | 95 | 91 | **80.5** |
-| **#7** | `idea-pioneer-fred-brooks-mythical-man-month` | Frederick P. Brooks: The Mythical Man-Month, Complejidad Esencial y por qué el SDD Gana al Vibe Coding | Pioneros y Referentes | `helix` | 86 | 92 | 94 | **79.5** |
+| **#5** | `idea-pareto-multiobjective-portfolio` | Frontera Eficiente de Pareto en Priorización de Producto: Combinando RICE, DAR y Presupuesto | Estrategia y Operaciones | `suite-02` | 78 | 92 | 90 | **80.7** |
+| **#6** | `idea-pioneer-goldratt-theory-of-constraints` | Eliyahu Goldratt: Teoría de las Restricciones (La Meta), Cuellos de Botella y Throughput Operativo | Pioneros y Referentes | `suite-03` | 88 | 95 | 91 | **80.4** |
+| **#7** | `idea-pioneer-fred-brooks-mythical-man-month` | Frederick P. Brooks: The Mythical Man-Month, Complejidad Esencial y por qué el SDD Gana al Vibe Coding | Pioneros y Referentes | `helix` | 86 | 92 | 94 | **79.4** |
 | **#8** | `idea-startup-linear-product-ops` | Linear: Product Ops de Alta Velocidad, Flujos Zero-Bloat y Priorización Cuantitativa | Startups | `suite-02` | 89 | 88 | 88 | **78.1** |
 | **#9** | `idea-pioneer-kahneman-system1-system2` | Daniel Kahneman: Sistema 1 vs. Sistema 2, Sesgos Cognitivos y Matrices Cuantitativas de Decisión | Pioneros y Referentes | `suite-02` | 95 | 86 | 80 | **78.0** |
 | **#10** | `idea-little-law-kingman-ops` | Ley de Little y Fórmula de Kingman en Operaciones: Por Qué Tu Backlog Colapsa al 85% de Carga | Estrategia y Operaciones | `suite-03` | 75 | 88 | 85 | **77.5** |
@@ -133,15 +133,15 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | `mega-bundle` | `kit_launch` (v1.0.0) | 2026-12-03 | `scheduled` | 1 | Ninguno | 29 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2026-12-03. |
 | `suite-03` | `kit_launch` (v1.0.0) | 2026-11-30 | `scheduled` | 1 | Ninguno | 20 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2026-11-30. |
 | `helix` | `initial_launch` (v1.0.0) | 2027-01-19 | `scheduled` | 5 | Ninguno | 4 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19. |
-| `pulse` | `initial_launch` (v1.6.0) | 2026-11-18 | `published` | 8 | 2026-11-29 | 486 | ✅ Cubierto | Activo cubierto con 8 post(s) en producción (486 vistas/30d). |
-| `pulse-v1.6.0` | `version_upgrade` (v1.6.0) | 2026-11-24 | `published` | 8 | 2026-11-29 | 486 | ✅ Cubierto | Versión v1.6.0 respaldada por los artículos de la serie. |
-| `pulse-v1.5.0` | `version_upgrade` (v1.5.0) | 2026-11-23 | `published` | 8 | 2026-11-29 | 486 | ✅ Cubierto | Versión v1.5.0 respaldada por los artículos de la serie. |
-| `obs-management` | `initial_launch` (v2.0.0) | 2026-05-17 | `published` | 22 | 2026-11-28 | 480 | ✅ Cubierto | Activo cubierto con 22 post(s) en producción (480 vistas/30d). |
-| `obs-management-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-22 | `published` | 22 | 2026-11-28 | 480 | ✅ Cubierto | Versión v2.0.0 respaldada por los artículos de la serie. |
-| `obs-management-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 22 | 2026-11-28 | 480 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
-| `pack-pulse` | `kit_launch` (v1.0.0) | 2026-11-18 | `published` | 5 | 2026-11-29 | 437 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (437 vistas/30d). |
-| `suite-02` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 5 | 2026-11-08 | 206 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (206 vistas/30d). |
-| `pack-business-case` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 4 | 2026-11-21 | 143 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (143 vistas/30d). |
+| `pulse` | `initial_launch` (v1.6.0) | 2026-11-18 | `published` | 8 | 2026-11-29 | 490 | ✅ Cubierto | Activo cubierto con 8 post(s) en producción (490 vistas/30d). |
+| `pulse-v1.6.0` | `version_upgrade` (v1.6.0) | 2026-11-24 | `published` | 8 | 2026-11-29 | 490 | ✅ Cubierto | Versión v1.6.0 respaldada por los artículos de la serie. |
+| `pulse-v1.5.0` | `version_upgrade` (v1.5.0) | 2026-11-23 | `published` | 8 | 2026-11-29 | 490 | ✅ Cubierto | Versión v1.5.0 respaldada por los artículos de la serie. |
+| `obs-management` | `initial_launch` (v2.0.0) | 2026-05-17 | `published` | 22 | 2026-11-28 | 482 | ✅ Cubierto | Activo cubierto con 22 post(s) en producción (482 vistas/30d). |
+| `obs-management-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-22 | `published` | 22 | 2026-11-28 | 482 | ✅ Cubierto | Versión v2.0.0 respaldada por los artículos de la serie. |
+| `obs-management-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 22 | 2026-11-28 | 482 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
+| `pack-pulse` | `kit_launch` (v1.0.0) | 2026-11-18 | `published` | 5 | 2026-11-29 | 441 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (441 vistas/30d). |
+| `suite-02` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 5 | 2026-11-08 | 208 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (208 vistas/30d). |
+| `pack-business-case` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 4 | 2026-11-21 | 144 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (144 vistas/30d). |
 | `suite-01` | `kit_launch` (v1.0.0) | 2026-11-01 | `published` | 3 | 2026-11-01 | 103 | ✅ Cubierto | Activo cubierto con 3 post(s) en producción (103 vistas/30d). |
 | `pack-stock` | `kit_launch` (v1.0.0) | 2026-11-26 | `published` | 1 | 2026-11-26 | 91 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (91 vistas/30d). |
 | `pack-rice` | `kit_launch` (v1.0.0) | 2026-11-05 | `published` | 1 | 2026-11-05 | 76 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (76 vistas/30d). |
@@ -168,7 +168,7 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | `snake-v0.1.0` | `version_upgrade` (v0.1.0) | 2026-01-20 | `published` | 1 | 2026-02-14 | 23 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
 | `pack-dafo` | `kit_launch` (v1.0.0) | 2026-10-19 | `published` | 1 | 2026-10-13 | 22 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (22 vistas/30d). |
 | `pack-bcg` | `kit_launch` (v1.0.0) | 2026-10-26 | `published` | 1 | 2026-10-26 | 19 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (19 vistas/30d). |
-| `pack-pert` | `kit_launch` (v1.0.0) | 2026-11-19 | `published` | 1 | 2026-11-19 | 18 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (18 vistas/30d). |
+| `pack-pert` | `kit_launch` (v1.0.0) | 2026-11-19 | `published` | 1 | 2026-11-19 | 19 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (19 vistas/30d). |
 | `pack-porter` | `kit_launch` (v1.0.0) | 2026-10-21 | `published` | 1 | 2026-10-19 | 14 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (14 vistas/30d). |
 | `pack-pestel` | `kit_launch` (v1.0.0) | 2026-10-22 | `published` | 1 | 2026-10-22 | 8 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (8 vistas/30d). |
 | `conversor` | `initial_launch` (v2.1.0) | 2025-10-04 | `published` | 1 | 2025-10-04 | 7 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (7 vistas/30d). |
@@ -198,9 +198,9 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 
 | Canal Canónico | Sesiones 30d | ES / EN | % EN | Δ 30d | Eng. Rate % | Eng. Medio | Eventos Clave | Conv. % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`direct`** | **2,706** | 1301 / 1379 | 51.5% | +151.5% | 24.3% | 9.6s | 7 | 0.26% |
-| **`other`** | **306** | 187 / 117 | 38.5% | +112.5% | 50.0% | 24.0s | 4 | 1.31% |
-| **`google_organic`** | **263** | 140 / 123 | 46.8% | +89.2% | 52.1% | 40.9s | 0 | 0.00% |
+| **`direct`** | **2,715** | 1305 / 1384 | 51.5% | +152.3% | 24.3% | 9.6s | 7 | 0.26% |
+| **`other`** | **306** | 187 / 117 | 38.5% | +112.5% | 50.3% | 24.0s | 4 | 1.31% |
+| **`google_organic`** | **265** | 140 / 125 | 47.2% | +90.6% | 52.1% | 40.6s | 0 | 0.00% |
 | **`linkedin`** | **94** | 47 / 47 | 50.0% | +70.9% | 78.7% | 10.3s | 2 | 2.13% |
 | **`x`** | **56** | 36 / 20 | 35.7% | +500.0% | 82.1% | 8.8s | 0 | 0.00% |
 | **`coderlegion`** | **41** | 13 / 28 | 68.3% | +500.0% | 90.2% | 6.1s | 0 | 0.00% |
@@ -233,14 +233,14 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave2-en-native` | 438 vs. 114.0 | **+284.2%** | Pico +284% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave2-en-native' con solo 5 sesiones UTM en [linkedin,x]. Verificar UTMs ADR-033 en enlaces compartidos. |
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave3a-es-devto` | 447 vs. 114.0 | **+292.1%** | Pico +292% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave3a-es-devto' con solo 0 sesiones UTM en [devto]. Verificar UTMs ADR-033 en enlaces compartidos. |
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave3b-en-syndication` | 447 vs. 114.0 | **+292.1%** | Pico +292% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave3b-en-syndication' con solo 0 sesiones UTM en [devto,coderlegion]. Verificar UTMs ADR-033 en enlaces compartidos. |
-| `high_direct_share` | 🟡 Media | `linkedin,x,devto,coderlegion` | 2706 vs. 1076.0 | **+151.5%** | Tráfico directo creció +152% (77.8% del total) mientras atribución social UTM es 5.5%. Auditar enlaces manuales en bio/comentarios. |
+| `high_direct_share` | 🟡 Media | `linkedin,x,devto,coderlegion` | 2715 vs. 1076.0 | **+152.3%** | Tráfico directo creció +152% (77.8% del total) mientras atribución social UTM es 5.5%. Auditar enlaces manuales en bio/comentarios. |
 
 ### 🌐 Embudo Nativo Comunidades Tech & PTR (Dev.to + CoderLegion + LinkedIn Empresa — Coste 0 €)
 
 | Plataforma | Estado Conector | Publicaciones (Emparejadas) | Vistas / Impresiones | Clics / CTR Nativo | Reacciones / Coment. | Sesiones GA4 (30d) | PTR % (Traspaso) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`devto`** | `ok` | 218 (108) | **9,093** | — | 123 / 34 | 1 | **0.01%** |
-| **`coderlegion`** | `ok` | 3 (3) | **145** | — | 0 / 0 | 41 | **28.28%** |
+| **`devto`** | `ok` | 218 (108) | **9,163** | — | 123 / 34 | 1 | **0.01%** |
+| **`coderlegion`** | `ok` | 3 (3) | **150** | — | 0 / 0 | 41 | **27.33%** |
 | **`linkedin_company`** | `unavailable` | 0 (0) | **0** | — | 0 / 0 | 94 | **0.00%** |
 | **`x`** | `standby_zero_cost` | — | *Stand-by 0 €* | — | — | 56 | *Solo GA4+UTM* |
 
@@ -270,4 +270,4 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 2. **Relevo a `E05-content-monetizer`:** Resolver los **0 huérfanos de monetización** actuales e impulsar la cobertura en categorías con alta tracción orgánica y bajo ratio comercial.
 3. **Relevo a `E06-social-syndicator`:** Reciclar los **0 ganadores ocultos por canal**, corregir las **4 fugas de traspaso PTR**, revisar las **0 alertas del escudo canónico** y auditar las **17 alertas de Dark Social** garantizando UTMs `ADR-033`.
 4. **Relevo a `E01-editorial-orchestrator` / `E03-technical-writer`:** Atender las **15 alertas de releases silenciosas** y resolver las **3 alertas de canibalización** en el calendario de las Oleadas Semanales.
-5. **Priorización en Backlog (`data/editorial/backlog.yaml`):** Lanzar `idea-claude-subagents-sdd-contracts` (ROI 87.7) y `idea-monte-carlo-capex-risk` (ROI 82.7).
+5. **Priorización en Backlog (`data/editorial/backlog.yaml`):** Lanzar `idea-claude-subagents-sdd-contracts` (ROI 87.7) y `idea-monte-carlo-capex-risk` (ROI 82.6).

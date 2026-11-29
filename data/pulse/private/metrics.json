@@ -205,11 +205,11 @@
     "gsc_top_queries": []
   },
   "stochastic-3-point-pert-estimation": {
-    "ga4_views_30d": 18,
-    "ga4_users_30d": 15,
+    "ga4_views_30d": 19,
+    "ga4_users_30d": 16,
     "ga4_engagement_sec": 86.0,
     "ga4_views_es_30d": 12,
-    "ga4_views_en_30d": 6,
+    "ga4_views_en_30d": 7,
     "ga4_views_prev_30d": 2,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 103,
@@ -750,11 +750,11 @@
     ]
   },
   "norbert_wiener": {
-    "ga4_views_30d": 65,
-    "ga4_users_30d": 32,
+    "ga4_views_30d": 67,
+    "ga4_users_30d": 33,
     "ga4_engagement_sec": 710.0,
     "ga4_views_es_30d": 40,
-    "ga4_views_en_30d": 25,
+    "ga4_views_en_30d": 27,
     "ga4_views_prev_30d": 0,
     "gsc_clicks_30d": 3,
     "gsc_impressions_30d": 357,
@@ -921,10 +921,10 @@
     "gsc_top_queries": []
   },
   "pulse-part4": {
-    "ga4_views_30d": 48,
+    "ga4_views_30d": 52,
     "ga4_users_30d": 1,
-    "ga4_engagement_sec": 284.0,
-    "ga4_views_es_30d": 48,
+    "ga4_engagement_sec": 377.0,
+    "ga4_views_es_30d": 52,
     "ga4_views_en_30d": 0,
     "ga4_views_prev_30d": 0,
     "gsc_clicks_30d": 0,
@@ -1263,11 +1263,11 @@
     "gsc_top_queries": []
   },
   "abraham_wald": {
-    "ga4_views_30d": 28,
-    "ga4_users_30d": 26,
+    "ga4_views_30d": 29,
+    "ga4_users_30d": 27,
     "ga4_engagement_sec": 112.0,
     "ga4_views_es_30d": 3,
-    "ga4_views_en_30d": 25,
+    "ga4_views_en_30d": 26,
     "ga4_views_prev_30d": 34,
     "gsc_clicks_30d": 3,
     "gsc_impressions_30d": 512,
@@ -3264,11 +3264,11 @@
     ]
   },
   "kantorovich": {
-    "ga4_views_30d": 49,
-    "ga4_users_30d": 42,
+    "ga4_views_30d": 50,
+    "ga4_users_30d": 43,
     "ga4_engagement_sec": 736.0,
     "ga4_views_es_30d": 15,
-    "ga4_views_en_30d": 34,
+    "ga4_views_en_30d": 35,
     "ga4_views_prev_30d": 31,
     "gsc_clicks_30d": 17,
     "gsc_impressions_30d": 3655,
@@ -3935,11 +3935,11 @@
     ]
   },
   "ravenpack": {
-    "ga4_views_30d": 33,
-    "ga4_users_30d": 32,
+    "ga4_views_30d": 34,
+    "ga4_users_30d": 33,
     "ga4_engagement_sec": 1611.0,
     "ga4_views_es_30d": 5,
-    "ga4_views_en_30d": 28,
+    "ga4_views_en_30d": 29,
     "ga4_views_prev_30d": 21,
     "gsc_clicks_30d": 5,
     "gsc_impressions_30d": 594,

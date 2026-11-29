@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-11-29T09:09:24.311093+00:00",
+  "generated_at": "2026-11-29T11:41:37.868455+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-11-29T09:09:24.311093+00:00",
+      "last_synced_at": "2026-11-29T11:41:37.868455+00:00",
       "articles_count": 218,
       "matched_assets_count": 108,
-      "total_views": 9093,
+      "total_views": 9163,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
@@ -18,7 +18,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 10,
+          "views": 80,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -3940,10 +3940,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-11-28T08:13:06.623693+00:00",
+      "last_synced_at": "2026-11-29T11:41:37.868455+00:00",
       "articles_count": 3,
       "matched_assets_count": 3,
-      "total_views": 145,
+      "total_views": 150,
       "total_reactions": 0,
       "total_comments": 0,
       "articles": [
@@ -3953,7 +3953,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/35848",
           "canonical_url": "https://datalaria.com/en/posts/earned-value-management-evm-dashboard/",
-          "views": 44,
+          "views": 45,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -3969,7 +3969,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36135",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 56,
+          "views": 57,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -3985,7 +3985,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 45,
+          "views": 48,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4556,20 +4556,6 @@
       }
     },
     "earned-value-management-evm-dashboard": {
-      "coderlegion": {
-        "views": 44,
-        "views_es": 0,
-        "views_en": 44,
-        "reactions": 0,
-        "comments": 0,
-        "articles_count": 1,
-        "external_ids": [
-          "35848"
-        ],
-        "urls": [
-          "https://coderlegion.com/posts/35848"
-        ]
-      },
       "devto": {
         "views": 0,
         "views_es": 0,
@@ -4584,6 +4570,20 @@
         "urls": [
           "https://dev.to/datalaria/earned-value-management-evm-s-curve-27-eia-748-guidelines-agile-evm-8a6",
           "https://dev.to/datalaria/cuadro-de-mando-evm-valor-ganado-27-criterios-eia-748-y-agile-evm-em6"
+        ]
+      },
+      "coderlegion": {
+        "views": 45,
+        "views_es": 0,
+        "views_en": 45,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "35848"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/35848"
         ]
       }
     },
@@ -4607,9 +4607,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 50,
+        "views": 120,
         "views_es": 40,
-        "views_en": 10,
+        "views_en": 80,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5542,20 +5542,6 @@
       }
     },
     "pulse-part3": {
-      "coderlegion": {
-        "views": 56,
-        "views_es": 0,
-        "views_en": 56,
-        "reactions": 0,
-        "comments": 0,
-        "articles_count": 1,
-        "external_ids": [
-          "36135"
-        ],
-        "urls": [
-          "https://coderlegion.com/posts/36135"
-        ]
-      },
       "devto": {
         "views": 20,
         "views_es": 10,
@@ -5570,6 +5556,20 @@
         "urls": [
           "https://dev.to/datalaria/executive-table-kanban-board-and-monthly-calendar-in-react-19-over-static-data-g29",
           "https://dev.to/datalaria/tabla-ejecutiva-kanban-y-calendario-en-react-19-sobre-un-indice-estatico-2bnp"
+        ]
+      },
+      "coderlegion": {
+        "views": 57,
+        "views_es": 0,
+        "views_en": 57,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "36135"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/36135"
         ]
       }
     },
@@ -5718,20 +5718,6 @@
       }
     },
     "safety-stock-reorder-point-calculator": {
-      "coderlegion": {
-        "views": 45,
-        "views_es": 0,
-        "views_en": 45,
-        "reactions": 0,
-        "comments": 0,
-        "articles_count": 1,
-        "external_ids": [
-          "36267"
-        ],
-        "urls": [
-          "https://coderlegion.com/posts/36267"
-        ]
-      },
       "devto": {
         "views": 2,
         "views_es": 0,
@@ -5746,6 +5732,20 @@
         "urls": [
           "https://dev.to/datalaria/safety-stock-reorder-point-rop-engine-stochastic-convolution-eoq-iec-62402-lifecycle-control-1o0j",
           "https://dev.to/datalaria/calculadora-de-stock-de-seguridad-rop-convolucion-estocastica-eoq-y-ciclo-de-vida-iec-62402-1hj"
+        ]
+      },
+      "coderlegion": {
+        "views": 48,
+        "views_es": 0,
+        "views_en": 48,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "36267"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/36267"
         ]
       }
     },
