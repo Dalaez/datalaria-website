@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T11:29:36.439978+00:00",
+  "generated_at": "2026-11-29T09:09:21.008367+00:00",
   "site_url": "sc-domain:datalaria.com",
   "days": 30,
-  "total_rows": 1597,
+  "total_rows": 1616,
   "summary": {
-    "total_clicks": 19,
-    "total_impressions": 10947,
+    "total_clicks": 20,
+    "total_impressions": 11222,
     "brand_clicks": 0,
     "brand_impressions": 689,
-    "es_impressions": 3870,
-    "en_impressions": 6665,
-    "other_impressions": 412,
+    "es_impressions": 4018,
+    "en_impressions": 6824,
+    "other_impressions": 380,
     "top_queries": [
       {
         "query": "leonid kantorovich",
         "lang": "en",
         "clicks": 2,
-        "impressions": 1652,
-        "ctr_pct": 0.12,
+        "impressions": 1751,
+        "ctr_pct": 0.11,
         "position": 7.9,
         "is_brand_query": false
       },
@@ -25,8 +25,8 @@
         "query": "john von neumann",
         "lang": "es",
         "clicks": 1,
-        "impressions": 447,
-        "ctr_pct": 0.22,
+        "impressions": 442,
+        "ctr_pct": 0.23,
         "position": 10.3,
         "is_brand_query": false
       },
@@ -34,8 +34,8 @@
         "query": "kantorovich",
         "lang": "en",
         "clicks": 2,
-        "impressions": 424,
-        "ctr_pct": 0.47,
+        "impressions": 414,
+        "ctr_pct": 0.48,
         "position": 7.7,
         "is_brand_query": false
       },
@@ -43,16 +43,16 @@
         "query": "leonid kantorovich",
         "lang": "es",
         "clicks": 0,
-        "impressions": 354,
+        "impressions": 388,
         "ctr_pct": 0.0,
-        "position": 7.3,
+        "position": 7.2,
         "is_brand_query": false
       },
       {
         "query": "conversor de unidades",
         "lang": "es",
         "clicks": 0,
-        "impressions": 299,
+        "impressions": 335,
         "ctr_pct": 0.0,
         "position": 9.9,
         "is_brand_query": false
@@ -60,28 +60,28 @@
       {
         "query": "claude shannon",
         "lang": "es",
-        "clicks": 1,
-        "impressions": 246,
-        "ctr_pct": 0.41,
-        "position": 10.6,
+        "clicks": 2,
+        "impressions": 301,
+        "ctr_pct": 0.66,
+        "position": 10.2,
         "is_brand_query": false
       },
       {
         "query": "von neumann",
         "lang": "es",
         "clicks": 1,
-        "impressions": 176,
-        "ctr_pct": 0.57,
-        "position": 9.7,
+        "impressions": 177,
+        "ctr_pct": 0.56,
+        "position": 9.6,
         "is_brand_query": false
       },
       {
         "query": "the thinking game",
         "lang": "en",
         "clicks": 0,
-        "impressions": 160,
+        "impressions": 139,
         "ctr_pct": 0.0,
-        "position": 3.9,
+        "position": 4.3,
         "is_brand_query": false
       },
       {
@@ -97,7 +97,7 @@
         "query": "pgvector",
         "lang": "en",
         "clicks": 0,
-        "impressions": 125,
+        "impressions": 128,
         "ctr_pct": 0.0,
         "position": 25.9,
         "is_brand_query": false
@@ -106,7 +106,7 @@
         "query": "should i use pgvector on postgres or a database with native distributed vector support for production ai?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 117,
+        "impressions": 121,
         "ctr_pct": 0.0,
         "position": 4.3,
         "is_brand_query": false
@@ -124,9 +124,9 @@
         "query": "alan turing inteligencia artificial",
         "lang": "es",
         "clicks": 0,
-        "impressions": 100,
+        "impressions": 102,
         "ctr_pct": 0.0,
-        "position": 79.8,
+        "position": 79.5,
         "is_brand_query": false
       },
       {
@@ -136,15 +136,6 @@
         "impressions": 93,
         "ctr_pct": 0.0,
         "position": 18.4,
-        "is_brand_query": false
-      },
-      {
-        "query": "grafo de conocimiento vs base de datos vectorial",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 90,
-        "ctr_pct": 0.0,
-        "position": 13.9,
         "is_brand_query": false
       },
       {
@@ -184,15 +175,6 @@
         "is_brand_query": false
       },
       {
-        "query": "nextail",
-        "lang": "es",
-        "clicks": 2,
-        "impressions": 80,
-        "ctr_pct": 2.5,
-        "position": 7.2,
-        "is_brand_query": false
-      },
-      {
         "query": "site:datalaria.com/en",
         "lang": "en",
         "clicks": 0,
@@ -202,12 +184,30 @@
         "is_brand_query": true
       },
       {
+        "query": "nextail",
+        "lang": "es",
+        "clicks": 1,
+        "impressions": 77,
+        "ctr_pct": 1.3,
+        "position": 7.4,
+        "is_brand_query": false
+      },
+      {
         "query": "multiverse computing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 76,
+        "impressions": 75,
         "ctr_pct": 0.0,
-        "position": 26.1,
+        "position": 25.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "grafo de conocimiento vs base de datos vectorial",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 72,
+        "ctr_pct": 0.0,
+        "position": 15.1,
         "is_brand_query": false
       },
       {
@@ -216,16 +216,16 @@
         "clicks": 0,
         "impressions": 72,
         "ctr_pct": 0.0,
-        "position": 10.6,
+        "position": 11.1,
         "is_brand_query": false
       },
       {
-        "query": "alan turing",
+        "query": "halt and catch fire meaning",
         "lang": "en",
         "clicks": 0,
         "impressions": 70,
         "ctr_pct": 0.0,
-        "position": 40.5,
+        "position": 11.2,
         "is_brand_query": false
       },
       {
@@ -238,12 +238,30 @@
         "is_brand_query": true
       },
       {
-        "query": "halt and catch fire meaning",
+        "query": "alan turing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 66,
+        "impressions": 69,
         "ctr_pct": 0.0,
-        "position": 11.5,
+        "position": 38.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "does freepik work well for mid-market companies modernizing their operations and reducing operational costs in a competitive landscape?",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 68,
+        "ctr_pct": 0.0,
+        "position": 3.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "milvus or postgres pgvector",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 65,
+        "ctr_pct": 0.0,
+        "position": 7.7,
         "is_brand_query": false
       },
       {
@@ -254,24 +272,6 @@
         "ctr_pct": 0.0,
         "position": 13.9,
         "is_brand_query": true
-      },
-      {
-        "query": "milvus or postgres pgvector",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 62,
-        "ctr_pct": 0.0,
-        "position": 7.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "does freepik work well for mid-market companies modernizing their operations and reducing operational costs in a competitive landscape?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 61,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": false
       },
       {
         "query": "ravenpack vs bloomberg",
@@ -295,27 +295,18 @@
         "query": "abraham wald",
         "lang": "en",
         "clicks": 0,
-        "impressions": 58,
+        "impressions": 57,
         "ctr_pct": 0.0,
-        "position": 14.3,
+        "position": 15.4,
         "is_brand_query": false
       },
       {
-        "query": "evaluación de agente llm",
+        "query": "kantorovich",
         "lang": "es",
         "clicks": 0,
-        "impressions": 58,
-        "ctr_pct": 0.0,
-        "position": 22.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor de tiempo",
-        "lang": "other",
-        "clicks": 1,
         "impressions": 55,
-        "ctr_pct": 1.82,
-        "position": 7.9,
+        "ctr_pct": 0.0,
+        "position": 8.0,
         "is_brand_query": false
       },
       {
@@ -328,12 +319,21 @@
         "is_brand_query": false
       },
       {
-        "query": "kantorovich",
+        "query": "conversor unidades",
         "lang": "es",
         "clicks": 0,
-        "impressions": 51,
+        "impressions": 53,
         "ctr_pct": 0.0,
-        "position": 8.1,
+        "position": 10.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "evaluación de agente llm",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 53,
+        "ctr_pct": 0.0,
+        "position": 22.2,
         "is_brand_query": false
       },
       {
@@ -346,48 +346,39 @@
         "is_brand_query": false
       },
       {
-        "query": "nextail",
+        "query": "claude shannon",
         "lang": "en",
         "clicks": 0,
         "impressions": 47,
         "ctr_pct": 0.0,
-        "position": 13.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "claude shannon",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 46,
-        "ctr_pct": 0.0,
-        "position": 42.4,
-        "is_brand_query": false
-      },
-      {
-        "query": "is halt and catch fire a true story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 45,
-        "ctr_pct": 0.0,
-        "position": 8.9,
+        "position": 41.7,
         "is_brand_query": false
       },
       {
         "query": "pgvector vs pinecone",
         "lang": "en",
         "clicks": 0,
-        "impressions": 45,
+        "impressions": 47,
         "ctr_pct": 0.0,
-        "position": 17.2,
+        "position": 17.1,
         "is_brand_query": false
       },
       {
-        "query": "conversor unidades",
-        "lang": "es",
+        "query": "nextail",
+        "lang": "en",
         "clicks": 0,
-        "impressions": 43,
+        "impressions": 45,
         "ctr_pct": 0.0,
-        "position": 10.2,
+        "position": 13.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "kurt godel",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr_pct": 0.0,
+        "position": 35.3,
         "is_brand_query": false
       },
       {
@@ -397,6 +388,24 @@
         "impressions": 43,
         "ctr_pct": 0.0,
         "position": 11.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor de tiempo",
+        "lang": "other",
+        "clicks": 1,
+        "impressions": 42,
+        "ctr_pct": 2.38,
+        "position": 8.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "is halt and catch fire a true story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr_pct": 0.0,
+        "position": 8.9,
         "is_brand_query": false
       },
       {
@@ -412,54 +421,45 @@
         "query": "sdd vs vibe coding",
         "lang": "en",
         "clicks": 1,
-        "impressions": 39,
-        "ctr_pct": 2.56,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "evaluación de agentes de ia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 38,
-        "ctr_pct": 0.0,
-        "position": 24.8,
+        "impressions": 41,
+        "ctr_pct": 2.44,
+        "position": 5.2,
         "is_brand_query": false
       },
       {
         "query": "norbert wiener",
         "lang": "es",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 39,
         "ctr_pct": 0.0,
-        "position": 11.9,
+        "position": 12.2,
         "is_brand_query": false
       },
       {
-        "query": "kurt godel",
+        "query": "thomas bayes",
         "lang": "en",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 37,
         "ctr_pct": 0.0,
-        "position": 34.9,
+        "position": 18.6,
         "is_brand_query": false
       },
       {
-        "query": "happyrobot vs pallet: which is better for a freight brokerage?",
+        "query": "pert distribution",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr_pct": 0.0,
+        "position": 8.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "claude shannon's influence on modern computing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 36,
         "ctr_pct": 0.0,
-        "position": 7.7,
-        "is_brand_query": false
-      },
-      {
-        "query": "rebeca minguela",
-        "lang": "en",
-        "clicks": 1,
-        "impressions": 34,
-        "ctr_pct": 2.94,
-        "position": 10.0,
+        "position": 36.7,
         "is_brand_query": false
       }
     ]
@@ -470,8 +470,8 @@
         "query": "leonid kantorovich",
         "lang": "en",
         "clicks": 2,
-        "impressions": 1652,
-        "ctr_pct": 0.12,
+        "impressions": 1751,
+        "ctr_pct": 0.11,
         "position": 7.9,
         "is_brand_query": false
       },
@@ -479,8 +479,8 @@
         "query": "kantorovich",
         "lang": "en",
         "clicks": 2,
-        "impressions": 424,
-        "ctr_pct": 0.47,
+        "impressions": 414,
+        "ctr_pct": 0.48,
         "position": 7.7,
         "is_brand_query": false
       },
@@ -488,9 +488,18 @@
         "query": "l kantorovich",
         "lang": "en",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 10,
         "ctr_pct": 0.0,
-        "position": 10.7,
+        "position": 11.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "leonid vitaliyevich kantorovich",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr_pct": 0.0,
+        "position": 9.0,
         "is_brand_query": false
       },
       {
@@ -498,15 +507,6 @@
         "lang": "en",
         "clicks": 0,
         "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 8.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "leonid vitaliyevich kantorovich",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 8,
         "ctr_pct": 0.0,
         "position": 8.9,
         "is_brand_query": false
@@ -697,8 +697,8 @@
         "query": "john von neumann",
         "lang": "es",
         "clicks": 1,
-        "impressions": 446,
-        "ctr_pct": 0.22,
+        "impressions": 441,
+        "ctr_pct": 0.23,
         "position": 10.2,
         "is_brand_query": false
       },
@@ -706,9 +706,9 @@
         "query": "von neumann",
         "lang": "es",
         "clicks": 1,
-        "impressions": 176,
-        "ctr_pct": 0.57,
-        "position": 9.7,
+        "impressions": 177,
+        "ctr_pct": 0.56,
+        "position": 9.6,
         "is_brand_query": false
       },
       {
@@ -733,9 +733,9 @@
         "query": "von neuman",
         "lang": "es",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 9,
         "ctr_pct": 0.0,
-        "position": 9.8,
+        "position": 8.9,
         "is_brand_query": false
       },
       {
@@ -745,15 +745,6 @@
         "impressions": 7,
         "ctr_pct": 0.0,
         "position": 9.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "jhon von neuman",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 8.7,
         "is_brand_query": false
       },
       {
@@ -775,12 +766,12 @@
         "is_brand_query": false
       },
       {
-        "query": "biografia de john von neumann",
+        "query": "jhon von neuman",
         "lang": "es",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 5,
         "ctr_pct": 0.0,
-        "position": 9.7,
+        "position": 7.8,
         "is_brand_query": false
       },
       {
@@ -829,30 +820,12 @@
         "is_brand_query": false
       },
       {
-        "query": "neumann teorico",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 9.3,
-        "is_brand_query": false
-      },
-      {
         "query": "ohn von neumann",
         "lang": "es",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 9.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "paul von neumann",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 11.0,
         "is_brand_query": false
       },
       {
@@ -937,12 +910,21 @@
         "is_brand_query": false
       },
       {
-        "query": "jon von neuman",
+        "query": "neumann teorico",
         "lang": "es",
         "clicks": 0,
         "impressions": 2,
         "ctr_pct": 0.0,
-        "position": 9.5,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "paul von neumann",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 12.0,
         "is_brand_query": false
       },
       {
@@ -982,15 +964,6 @@
         "is_brand_query": false
       },
       {
-        "query": "von neumman",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
         "query": "vonn neumann",
         "lang": "es",
         "clicks": 0,
@@ -1018,12 +991,12 @@
         "is_brand_query": false
       },
       {
-        "query": "biografia von neumann",
+        "query": "biografia de john von neumann",
         "lang": "es",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 10.0,
+        "position": 9.0,
         "is_brand_query": false
       },
       {
@@ -1099,15 +1072,6 @@
         "is_brand_query": false
       },
       {
-        "query": "j'von",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 20.0,
-        "is_brand_query": false
-      },
-      {
         "query": "j. von neumann",
         "lang": "es",
         "clicks": 0,
@@ -1162,15 +1126,6 @@
         "is_brand_query": false
       },
       {
-        "query": "john von neumann biografía",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
         "query": "john von neumann fallecimiento",
         "lang": "es",
         "clicks": 0,
@@ -1222,6 +1177,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "jon von neuman",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
         "is_brand_query": false
       },
       {
@@ -1306,6 +1270,15 @@
         "is_brand_query": false
       },
       {
+        "query": "von neumman",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
         "query": "von neumnn",
         "lang": "es",
         "clicks": 0,
@@ -1356,18 +1329,18 @@
         "query": "leonid kantorovich",
         "lang": "es",
         "clicks": 0,
-        "impressions": 354,
+        "impressions": 388,
         "ctr_pct": 0.0,
-        "position": 7.3,
+        "position": 7.2,
         "is_brand_query": false
       },
       {
         "query": "kantorovich",
         "lang": "es",
         "clicks": 0,
-        "impressions": 51,
+        "impressions": 55,
         "ctr_pct": 0.0,
-        "position": 8.1,
+        "position": 8.0,
         "is_brand_query": false
       },
       {
@@ -1439,7 +1412,7 @@
         "query": "conversor de unidades",
         "lang": "es",
         "clicks": 0,
-        "impressions": 299,
+        "impressions": 335,
         "ctr_pct": 0.0,
         "position": 9.9,
         "is_brand_query": false
@@ -1448,16 +1421,16 @@
         "query": "conversor unidades",
         "lang": "es",
         "clicks": 0,
-        "impressions": 43,
+        "impressions": 53,
         "ctr_pct": 0.0,
-        "position": 10.2,
+        "position": 10.9,
         "is_brand_query": false
       },
       {
         "query": "conversor de medida",
         "lang": "es",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 30,
         "ctr_pct": 0.0,
         "position": 7.9,
         "is_brand_query": false
@@ -1490,6 +1463,15 @@
         "is_brand_query": false
       },
       {
+        "query": "convertidor de unidades",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 9.8,
+        "is_brand_query": false
+      },
+      {
         "query": "calculadora y conversor de unidades",
         "lang": "es",
         "clicks": 0,
@@ -1499,12 +1481,12 @@
         "is_brand_query": false
       },
       {
-        "query": "convertidor de unidades",
+        "query": "convertor de unidades",
         "lang": "es",
         "clicks": 0,
         "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 9.8,
+        "position": 10.0,
         "is_brand_query": false
       },
       {
@@ -1517,21 +1499,30 @@
         "is_brand_query": false
       },
       {
-        "query": "convertor de unidades",
+        "query": "conversor de unidad",
         "lang": "es",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 9.7,
+        "position": 9.3,
         "is_brand_query": false
       },
       {
         "query": "convertidor unidades",
         "lang": "es",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 6.5,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "transformador unidades",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 9.7,
         "is_brand_query": false
       },
       {
@@ -1550,15 +1541,6 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "transformador unidades",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 9.5,
         "is_brand_query": false
       },
       {
@@ -1586,15 +1568,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor de unidad",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 8.0,
         "is_brand_query": false
       },
       {
@@ -1634,12 +1607,30 @@
         "is_brand_query": false
       },
       {
+        "query": "conversos de unidades",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
         "query": "convertidor de unidad",
         "lang": "es",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertir unidades",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
         "is_brand_query": false
       },
       {
@@ -1701,19 +1692,28 @@
       {
         "query": "claude shannon",
         "lang": "es",
-        "clicks": 1,
-        "impressions": 243,
-        "ctr_pct": 0.41,
-        "position": 10.4,
+        "clicks": 2,
+        "impressions": 298,
+        "ctr_pct": 0.67,
+        "position": 10.1,
         "is_brand_query": false
       },
       {
         "query": "claude shanon",
         "lang": "es",
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 25,
         "ctr_pct": 0.0,
-        "position": 10.4,
+        "position": 10.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "claude shannon ia",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 6.8,
         "is_brand_query": false
       },
       {
@@ -1744,15 +1744,6 @@
         "is_brand_query": false
       },
       {
-        "query": "claude shannon ia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
         "query": "claude shannon,",
         "lang": "es",
         "clicks": 0,
@@ -1777,6 +1768,15 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 4.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "que hizo claude shannon",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 10.5,
         "is_brand_query": false
       },
       {
@@ -1879,21 +1879,30 @@
         "is_brand_query": false
       },
       {
+        "query": "claude shanoon",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "claudeshannon",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
         "query": "inteligencia artificial moderna",
         "lang": "es",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "que hizo claude shannon",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
         "is_brand_query": false
       },
       {
@@ -1956,9 +1965,9 @@
         "query": "the thinking game",
         "lang": "en",
         "clicks": 0,
-        "impressions": 160,
+        "impressions": 139,
         "ctr_pct": 0.0,
-        "position": 3.9,
+        "position": 4.3,
         "is_brand_query": false
       },
       {
@@ -2031,6 +2040,15 @@
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 23.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "deep think game",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 6.5,
         "is_brand_query": false
       },
       {
@@ -2194,7 +2212,7 @@
         "query": "pgvector",
         "lang": "en",
         "clicks": 0,
-        "impressions": 125,
+        "impressions": 128,
         "ctr_pct": 0.0,
         "position": 25.9,
         "is_brand_query": false
@@ -2203,7 +2221,7 @@
         "query": "should i use pgvector on postgres or a database with native distributed vector support for production ai?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 117,
+        "impressions": 121,
         "ctr_pct": 0.0,
         "position": 4.3,
         "is_brand_query": false
@@ -2212,9 +2230,9 @@
         "query": "milvus or postgres pgvector",
         "lang": "en",
         "clicks": 0,
-        "impressions": 62,
+        "impressions": 65,
         "ctr_pct": 0.0,
-        "position": 7.6,
+        "position": 7.7,
         "is_brand_query": false
       },
       {
@@ -2230,9 +2248,9 @@
         "query": "pgvector vs pinecone",
         "lang": "en",
         "clicks": 0,
-        "impressions": 45,
+        "impressions": 47,
         "ctr_pct": 0.0,
-        "position": 17.2,
+        "position": 17.1,
         "is_brand_query": false
       },
       {
@@ -2254,30 +2272,39 @@
         "is_brand_query": false
       },
       {
+        "query": "postgres vector database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr_pct": 0.0,
+        "position": 30.7,
+        "is_brand_query": false
+      },
+      {
         "query": "postgresql vector database",
         "lang": "en",
         "clicks": 0,
-        "impressions": 25,
+        "impressions": 26,
         "ctr_pct": 0.0,
-        "position": 25.9,
+        "position": 26.0,
         "is_brand_query": false
       },
       {
         "query": "which is better for hybrid search, milvus or postgres pgvector?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 25,
+        "impressions": 26,
         "ctr_pct": 0.0,
-        "position": 5.7,
+        "position": 5.9,
         "is_brand_query": false
       },
       {
-        "query": "postgres vector database",
+        "query": "pg vector database",
         "lang": "en",
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 21,
         "ctr_pct": 0.0,
-        "position": 30.6,
+        "position": 35.0,
         "is_brand_query": false
       },
       {
@@ -2290,39 +2317,48 @@
         "is_brand_query": false
       },
       {
-        "query": "pg vector database",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 20,
-        "ctr_pct": 0.0,
-        "position": 35.0,
-        "is_brand_query": false
-      },
-      {
         "query": "dbeaver pgvector",
         "lang": "en",
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 19,
         "ctr_pct": 0.0,
-        "position": 29.1,
+        "position": 28.8,
         "is_brand_query": false
       },
       {
         "query": "can you compare milvus and postgres pgvector?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 18,
         "ctr_pct": 0.0,
-        "position": 8.0,
+        "position": 7.7,
         "is_brand_query": false
       },
       {
         "query": "postgre local vector db",
         "lang": "en",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 16,
         "ctr_pct": 0.0,
-        "position": 28.7,
+        "position": 28.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "pinecone vs pgvector",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr_pct": 0.0,
+        "position": 16.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "pgvector engineering",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr_pct": 0.0,
+        "position": 8.7,
         "is_brand_query": false
       },
       {
@@ -2335,30 +2371,21 @@
         "is_brand_query": false
       },
       {
-        "query": "pgvector engineering",
+        "query": "pgvector vs postgres",
         "lang": "en",
         "clicks": 0,
         "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 8.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "pinecone vs pgvector",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr_pct": 0.0,
-        "position": 16.2,
+        "position": 6.8,
         "is_brand_query": false
       },
       {
         "query": "is it should i use pgvector on postgres or a database with native distributed vector support for production ai?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr_pct": 0.0,
-        "position": 3.9,
+        "position": 3.6,
         "is_brand_query": false
       },
       {
@@ -2368,15 +2395,6 @@
         "impressions": 10,
         "ctr_pct": 0.0,
         "position": 24.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "pgvector vs postgres",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 7.1,
         "is_brand_query": false
       },
       {
@@ -2425,6 +2443,24 @@
         "is_brand_query": false
       },
       {
+        "query": "postgres vector news",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 18.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "which vector database outperforms pgvector past 100 million vectors?",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 10.3,
+        "is_brand_query": false
+      },
+      {
         "query": "pgvector news",
         "lang": "en",
         "clicks": 0,
@@ -2443,12 +2479,12 @@
         "is_brand_query": false
       },
       {
-        "query": "postgres vector news",
+        "query": "postgres vector",
         "lang": "en",
         "clicks": 0,
         "impressions": 6,
         "ctr_pct": 0.0,
-        "position": 17.7,
+        "position": 36.0,
         "is_brand_query": false
       },
       {
@@ -2461,6 +2497,15 @@
         "is_brand_query": false
       },
       {
+        "query": "what is pgvector",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 42.8,
+        "is_brand_query": false
+      },
+      {
         "query": "pgvector or a dedicated vector db for rag in production? pricing",
         "lang": "en",
         "clicks": 0,
@@ -2470,30 +2515,12 @@
         "is_brand_query": false
       },
       {
-        "query": "postgres vector",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 38.4,
-        "is_brand_query": false
-      },
-      {
         "query": "vector db vs postgres",
         "lang": "en",
         "clicks": 0,
         "impressions": 5,
         "ctr_pct": 0.0,
         "position": 6.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "which vector database outperforms pgvector past 100 million vectors?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 11.6,
         "is_brand_query": false
       },
       {
@@ -2524,6 +2551,15 @@
         "is_brand_query": false
       },
       {
+        "query": "pgvector consultancy",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 31.8,
+        "is_brand_query": false
+      },
+      {
         "query": "pgvector performance",
         "lang": "en",
         "clicks": 0,
@@ -2542,30 +2578,12 @@
         "is_brand_query": true
       },
       {
-        "query": "what is pgvector",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 44.0,
-        "is_brand_query": false
-      },
-      {
         "query": "i am a 35-44 or 45-54 year old senior staff engineer or engineering manager. my main motivations: wants to ship faster at scale without sacrificing security or stability — and to prove engineering productivity in terms executives fund. motivated to consolidate a sprawling toolchain into a platform that developers actually like, to adopt ai development tools ahead of competitors but with defensible governance, and to build a reputation as the leader who modernized delivery. seeks fewer vendors, deeper integration, and decisions that still look smart in three years. my main pain points: maintains a mix of legacy systems and modern services with tool sprawl across teams, and every platform change must clear security, compliance, and procurement. under pressure to adopt ai development tools fast while proving they are safe and actually improve delivery. struggles to measure developer productivity credibly, keep pipelines and reviews fast at scale, retain senior talent, and defend platform consolidation choices to both engineers and executives. what databases work best for ai applications and vector search?",
         "lang": "en",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 1.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "pgvector consultancy",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 31.7,
         "is_brand_query": false
       },
       {
@@ -2596,6 +2614,15 @@
         "is_brand_query": true
       },
       {
+        "query": "using postgresql as a vector database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 28.0,
+        "is_brand_query": false
+      },
+      {
         "query": "vector database vs postgresql",
         "lang": "en",
         "clicks": 0,
@@ -2611,6 +2638,15 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 25.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "is pgvector a vector database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 15.5,
         "is_brand_query": false
       },
       {
@@ -2731,6 +2767,15 @@
         "is_brand_query": false
       },
       {
+        "query": "evaluate the enterprise database software company postgresql on langchain database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
         "query": "halfvec pgvector",
         "lang": "en",
         "clicks": 0,
@@ -2773,15 +2818,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "is pgvector a vector database",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 14.0,
         "is_brand_query": false
       },
       {
@@ -2929,12 +2965,39 @@
         "is_brand_query": false
       },
       {
+        "query": "postgres with vector db",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 19.0,
+        "is_brand_query": false
+      },
+      {
         "query": "postgresql and pgvector",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 28.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "postgresql as a vector database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 29.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "postgresql pgvector",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 35.0,
         "is_brand_query": false
       },
       {
@@ -2992,15 +3055,6 @@
         "is_brand_query": false
       },
       {
-        "query": "using postgresql as a vector database",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 25.0,
-        "is_brand_query": false
-      },
-      {
         "query": "vector database postgresql",
         "lang": "en",
         "clicks": 0,
@@ -3025,6 +3079,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "what is pgvector database",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 29.0,
         "is_brand_query": false
       },
       {
@@ -3228,15 +3291,6 @@
         "is_brand_query": false
       },
       {
-        "query": "dryvan",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
         "query": "happy operators",
         "lang": "en",
         "clicks": 0,
@@ -3413,9 +3467,9 @@
         "query": "alan turing inteligencia artificial",
         "lang": "es",
         "clicks": 0,
-        "impressions": 100,
+        "impressions": 102,
         "ctr_pct": 0.0,
-        "position": 79.8,
+        "position": 79.5,
         "is_brand_query": false
       },
       {
@@ -3536,6 +3590,15 @@
         "is_brand_query": false
       },
       {
+        "query": "máquina enigma turing",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 13.0,
+        "is_brand_query": false
+      },
+      {
         "query": "quien creo enigma",
         "lang": "es",
         "clicks": 0,
@@ -3574,21 +3637,21 @@
         "is_brand_query": false
       },
       {
+        "query": "rag vs fine tuning",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 28.3,
+        "is_brand_query": false
+      },
+      {
         "query": "fine tuning vs. rag",
         "lang": "es",
         "clicks": 0,
         "impressions": 5,
         "ctr_pct": 0.0,
         "position": 19.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "rag vs fine tuning",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 28.2,
         "is_brand_query": false
       },
       {
@@ -3659,10 +3722,10 @@
       {
         "query": "nextail",
         "lang": "es",
-        "clicks": 2,
-        "impressions": 80,
-        "ctr_pct": 2.5,
-        "position": 7.2,
+        "clicks": 1,
+        "impressions": 77,
+        "ctr_pct": 1.3,
+        "position": 7.4,
         "is_brand_query": false
       },
       {
@@ -3716,9 +3779,18 @@
         "query": "multiverse computing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 76,
+        "impressions": 75,
         "ctr_pct": 0.0,
-        "position": 26.1,
+        "position": 25.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "multiverse.ai",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 79.7,
         "is_brand_query": false
       },
       {
@@ -3839,23 +3911,304 @@
         "is_brand_query": false
       }
     ],
+    "/en/posts/halt_and_catch_fire": [
+      {
+        "query": "halt and catch fire meaning",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 70,
+        "ctr_pct": 0.0,
+        "position": 11.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "is halt and catch fire a true story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr_pct": 0.0,
+        "position": 8.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire true story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 33,
+        "ctr_pct": 0.0,
+        "position": 6.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire real story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr_pct": 0.0,
+        "position": 5.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "hcf halt and catch fire",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr_pct": 0.0,
+        "position": 6.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "what does halt and catch fire mean",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr_pct": 0.0,
+        "position": 9.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire compaq",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr_pct": 0.0,
+        "position": 17.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire instruction",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 7.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire machine language",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 4.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire computer",
+        "lang": "en",
+        "clicks": 1,
+        "impressions": 4,
+        "ctr_pct": 25.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire based on true story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 13.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 14.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/en",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 21.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "tv show about computers in the 80s",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "what is halt and catch fire based on",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "ambos",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire command",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 12.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire phrase",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 16.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "halt and catch fire programming",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "hcf command",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "hcf instruction",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "is halt and catch fire based on a true story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "meaning of halt and catch fire",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "season 2 halt and catch fire",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "si",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "what's the real life story",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wiki halt and catch fire",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "да",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "реальных исторических прототипах",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "хочу",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/alan_turing": [
       {
         "query": "alan turing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 70,
+        "impressions": 69,
         "ctr_pct": 0.0,
-        "position": 40.5,
+        "position": 38.7,
         "is_brand_query": false
       },
       {
         "query": "why did alan turing design the turing test",
         "lang": "en",
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 24,
         "ctr_pct": 0.0,
-        "position": 59.6,
+        "position": 59.4,
         "is_brand_query": false
       },
       {
@@ -3864,7 +4217,7 @@
         "clicks": 0,
         "impressions": 11,
         "ctr_pct": 0.0,
-        "position": 36.8,
+        "position": 33.7,
         "is_brand_query": false
       },
       {
@@ -4048,6 +4401,15 @@
         "is_brand_query": false
       },
       {
+        "query": "what did alan turing invent",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 18.5,
+        "is_brand_query": false
+      },
+      {
         "query": "who broke the enigma machine",
         "lang": "en",
         "clicks": 0,
@@ -4072,15 +4434,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "alan m. turing",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 16.0,
         "is_brand_query": false
       },
       {
@@ -4201,6 +4554,15 @@
         "is_brand_query": false
       },
       {
+        "query": "enigma turing",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 41.0,
+        "is_brand_query": false
+      },
+      {
         "query": "father of artificial intelligence alan turing",
         "lang": "en",
         "clicks": 0,
@@ -4264,15 +4626,6 @@
         "is_brand_query": true
       },
       {
-        "query": "the man who broke enigma",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
         "query": "the man who cracked enigma",
         "lang": "en",
         "clicks": 0,
@@ -4318,15 +4671,6 @@
         "is_brand_query": false
       },
       {
-        "query": "what did alan turing invent",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 25.0,
-        "is_brand_query": false
-      },
-      {
         "query": "what was alan turing's iq",
         "lang": "en",
         "clicks": 0,
@@ -4363,324 +4707,14 @@
         "is_brand_query": false
       }
     ],
-    "/es/posts/graphrag": [
-      {
-        "query": "grafo de conocimiento vs base de datos vectorial",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 68,
-        "ctr_pct": 0.0,
-        "position": 16.1,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/es",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 23.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/es/posts",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 22.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "qué es un gráfico de conocimiento",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      }
-    ],
-    "/en/posts/halt_and_catch_fire": [
-      {
-        "query": "halt and catch fire meaning",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 66,
-        "ctr_pct": 0.0,
-        "position": 11.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "is halt and catch fire a true story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 45,
-        "ctr_pct": 0.0,
-        "position": 8.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire true story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 32,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire real story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 14,
-        "ctr_pct": 0.0,
-        "position": 5.1,
-        "is_brand_query": false
-      },
-      {
-        "query": "hcf halt and catch fire",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 14,
-        "ctr_pct": 0.0,
-        "position": 6.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire compaq",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 17.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "what does halt and catch fire mean",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 10.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 4.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire machine language",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 7.7,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire computer",
-        "lang": "en",
-        "clicks": 1,
-        "impressions": 4,
-        "ctr_pct": 25.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire based on true story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 13.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire instruction",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 14.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/en",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 21.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "tv show about computers in the 80s",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "what is halt and catch fire based on",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "ambos",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire command",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 12.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire phrase",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 16.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "halt and catch fire programming",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "hcf command",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "is halt and catch fire based on a true story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "meaning of halt and catch fire",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "season 2 halt and catch fire",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "si",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "what's the real life story",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "wiki halt and catch fire",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 14.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "да",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "реальных исторических прототипах",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "хочу",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      }
-    ],
     "/en/posts/freepik": [
       {
         "query": "does freepik work well for mid-market companies modernizing their operations and reducing operational costs in a competitive landscape?",
         "lang": "en",
         "clicks": 0,
-        "impressions": 61,
+        "impressions": 68,
         "ctr_pct": 0.0,
-        "position": 4.0,
+        "position": 3.8,
         "is_brand_query": false
       },
       {
@@ -4828,6 +4862,35 @@
         "is_brand_query": false
       }
     ],
+    "/es/posts/graphrag": [
+      {
+        "query": "grafo de conocimiento vs base de datos vectorial",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 66,
+        "ctr_pct": 0.0,
+        "position": 15.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 23.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/es/posts",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 22.0,
+        "is_brand_query": true
+      }
+    ],
     "/en/posts/ravenpack": [
       {
         "query": "ravenpack vs bloomberg",
@@ -4851,9 +4914,9 @@
         "query": "ravenpack",
         "lang": "en",
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 19,
         "ctr_pct": 0.0,
-        "position": 14.4,
+        "position": 17.0,
         "is_brand_query": false
       },
       {
@@ -5051,9 +5114,9 @@
         "query": "abraham wald",
         "lang": "en",
         "clicks": 0,
-        "impressions": 58,
+        "impressions": 57,
         "ctr_pct": 0.0,
-        "position": 14.3,
+        "position": 15.4,
         "is_brand_query": false
       },
       {
@@ -5063,15 +5126,6 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "wald plane",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 1.0,
         "is_brand_query": false
       },
       {
@@ -5172,6 +5226,15 @@
         "ctr_pct": 0.0,
         "position": 9.0,
         "is_brand_query": false
+      },
+      {
+        "query": "wald plane",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
       }
     ],
     "/es/posts/evaluacion_agentes_ia": [
@@ -5179,18 +5242,9 @@
         "query": "evaluación de agente llm",
         "lang": "es",
         "clicks": 0,
-        "impressions": 58,
+        "impressions": 53,
         "ctr_pct": 0.0,
-        "position": 22.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "evaluación de agentes de ia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 38,
-        "ctr_pct": 0.0,
-        "position": 24.8,
+        "position": 22.2,
         "is_brand_query": false
       },
       {
@@ -5199,7 +5253,16 @@
         "clicks": 0,
         "impressions": 34,
         "ctr_pct": 0.0,
-        "position": 21.8,
+        "position": 21.4,
+        "is_brand_query": false
+      },
+      {
+        "query": "evaluación de agentes de ia",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 33,
+        "ctr_pct": 0.0,
+        "position": 25.2,
         "is_brand_query": false
       },
       {
@@ -5266,260 +5329,6 @@
         "is_brand_query": false
       }
     ],
-    "/apps/conversor/es/tiempo": [
-      {
-        "query": "convertidor de tiempo",
-        "lang": "other",
-        "clicks": 1,
-        "impressions": 55,
-        "ctr_pct": 1.82,
-        "position": 7.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 23,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertir tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 23,
-        "ctr_pct": 0.0,
-        "position": 9.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 20,
-        "ctr_pct": 0.0,
-        "position": 9.1,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversión de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 14,
-        "ctr_pct": 0.0,
-        "position": 13.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversiones de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 33.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 11.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "calculadora y conversor de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convercion de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion de unidades de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 29.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor de unidades de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertir de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 9.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "factores de conversion de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 28.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "calculadora de conversión de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 3.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion de unidad de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 34.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion del tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversion temps",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 23.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversiones tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversión del tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversión tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor de tiempos",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor de unidades de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "cuanto es 1,2h",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/apps/conversor",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "tiempo conversiones",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 3.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "transformación de tiempo",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 24.0,
-        "is_brand_query": false
-      }
-    ],
     "/en/posts/graphext": [
       {
         "query": "graphext",
@@ -5527,7 +5336,7 @@
         "clicks": 0,
         "impressions": 48,
         "ctr_pct": 0.0,
-        "position": 11.1,
+        "position": 11.7,
         "is_brand_query": false
       },
       {
@@ -5590,18 +5399,18 @@
         "query": "claude shannon",
         "lang": "en",
         "clicks": 0,
-        "impressions": 46,
+        "impressions": 47,
         "ctr_pct": 0.0,
-        "position": 42.4,
+        "position": 41.7,
         "is_brand_query": false
       },
       {
         "query": "claude shannon's influence on modern computing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 36,
         "ctr_pct": 0.0,
-        "position": 36.5,
+        "position": 36.7,
         "is_brand_query": false
       },
       {
@@ -5614,21 +5423,21 @@
         "is_brand_query": false
       },
       {
-        "query": "claude shannon ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 10.3,
-        "is_brand_query": false
-      },
-      {
         "query": "shannon claude",
         "lang": "en",
         "clicks": 0,
         "impressions": 9,
         "ctr_pct": 0.0,
         "position": 51.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "claude shannon ai",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 10.6,
         "is_brand_query": false
       },
       {
@@ -5668,6 +5477,15 @@
         "is_brand_query": false
       },
       {
+        "query": "claude shannon bit",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
         "query": "who invented bit",
         "lang": "en",
         "clicks": 0,
@@ -5683,15 +5501,6 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 63.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "claude shannon bit",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 9.5,
         "is_brand_query": false
       },
       {
@@ -5749,21 +5558,21 @@
         "is_brand_query": false
       },
       {
+        "query": "claude e. shannon",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 73.0,
+        "is_brand_query": false
+      },
+      {
         "query": "claude person",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 26.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "claude shannon and claude ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
         "is_brand_query": false
       },
       {
@@ -5791,15 +5600,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "claude shannon inventions",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 41.0,
         "is_brand_query": false
       },
       {
@@ -6021,14 +5821,268 @@
         "is_brand_query": true
       }
     ],
+    "/apps/conversor/es/tiempo": [
+      {
+        "query": "convertidor de tiempo",
+        "lang": "other",
+        "clicks": 1,
+        "impressions": 42,
+        "ctr_pct": 2.38,
+        "position": 8.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertir tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr_pct": 0.0,
+        "position": 9.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversión de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr_pct": 0.0,
+        "position": 14.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversiones de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 33.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 11.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "calculadora y conversor de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion de unidades de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 29.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor de unidades de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 15.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertir de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 9.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "factores de conversion de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 28.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "calculadora de conversión de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convercion de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion de unidad de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 34.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion del tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversion temps",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 23.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversiones tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversión del tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversión tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor de tiempos",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor de unidades de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "cuanto es 1,2h",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/apps/conversor",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 15.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "tiempo conversiones",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "transformación de tiempo",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 24.0,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/sdd_vs_vibe_coding": [
       {
         "query": "sdd vs vibe coding",
         "lang": "en",
         "clicks": 1,
-        "impressions": 39,
-        "ctr_pct": 2.56,
-        "position": 5.0,
+        "impressions": 41,
+        "ctr_pct": 2.44,
+        "position": 5.2,
         "is_brand_query": false
       },
       {
@@ -6053,18 +6107,18 @@
         "query": "vibe coding sdd",
         "lang": "en",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 7.6,
+        "position": 7.1,
         "is_brand_query": false
       },
       {
         "query": "ssd vs vibe coding",
         "lang": "en",
         "clicks": 1,
-        "impressions": 6,
-        "ctr_pct": 16.67,
-        "position": 7.0,
+        "impressions": 7,
+        "ctr_pct": 14.29,
+        "position": 6.6,
         "is_brand_query": false
       },
       {
@@ -6226,9 +6280,9 @@
         "query": "norbert wiener",
         "lang": "es",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 39,
         "ctr_pct": 0.0,
-        "position": 11.9,
+        "position": 12.2,
         "is_brand_query": false
       },
       {
@@ -6259,344 +6313,14 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/nextail": [
-      {
-        "query": "nextail",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 34,
-        "ctr_pct": 0.0,
-        "position": 10.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "nextail linkedin company page",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 33,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "nextail linkedin company profile",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 31,
-        "ctr_pct": 0.0,
-        "position": 8.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "linkedin.com/in maria nextail",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "nextail corporate linkedin presence",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 19,
-        "ctr_pct": 0.0,
-        "position": 9.4,
-        "is_brand_query": false
-      },
-      {
-        "query": "nextail ceo founder linkedin",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 7.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "nextail labs",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 23.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "retail startup madrid",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 25.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "quel est le meilleur logiciel d'allocation produits pour un retailer fashion avec des collections saisonnières ?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 14.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/en",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 24.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "spanish omnichannel retail startups 10-300 employees",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 16.0,
-        "is_brand_query": false
-      }
-    ],
-    "/en/posts/clarity_ai": [
-      {
-        "query": "rebeca minguela",
-        "lang": "en",
-        "clicks": 1,
-        "impressions": 33,
-        "ctr_pct": 3.03,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "clarity ai founder",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 9.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "rebeca minguela clarity ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 9.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "rebecca minguela",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.5,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/en",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 18.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 26.5,
-        "is_brand_query": true
-      },
-      {
-        "query": "clarity ai ceo",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 21.0,
-        "is_brand_query": false
-      }
-    ],
-    "/apps/conversor": [
-      {
-        "query": "conversor de medidas",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 32,
-        "ctr_pct": 0.0,
-        "position": 11.1,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor medidas",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 17,
-        "ctr_pct": 0.0,
-        "position": 9.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor de medidas",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 24.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor universal",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 10.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "medidas conversor",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor medidas",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 22.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor medida",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 11.7,
-        "is_brand_query": false
-      },
-      {
-        "query": "medida universal",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "medidas da",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/apps",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 4.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/apps/conversor",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "calculadora de equivalencia",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 71.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "calculadora ui",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 68.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor de medida",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 48.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "conversor ui a pesos",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 39.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "convertidor de medida",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 54.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "coversor medidas",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      }
-    ],
     "/en/posts/thomas_bayes": [
       {
         "query": "thomas bayes",
         "lang": "en",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 37,
         "ctr_pct": 0.0,
-        "position": 17.8,
+        "position": 18.6,
         "is_brand_query": false
       },
       {
@@ -6717,243 +6441,14 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/silicon_valley": [
-      {
-        "query": "pipernet",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 28,
-        "ctr_pct": 0.0,
-        "position": 7.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "silicon valley series ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 7.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "show lore",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "silicon valley ai episode",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "silicon valley show ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 16.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "silicon valley tv show ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "the real-world inspiration",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "when was ipo?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "yes",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      }
-    ],
-    "/es/posts/john-snow": [
-      {
-        "query": "doctor snow",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 28,
-        "ctr_pct": 0.0,
-        "position": 2.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow epidemiologia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 13,
-        "ctr_pct": 0.0,
-        "position": 1.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "jon snow cientifico",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 7.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "jon snow 1854",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 5.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow medico",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "jon snow medico",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "dr john snow",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 59.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow cientifico",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow colera",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow gis",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow medico ingles",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 13.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "john snow y el colera",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 25.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "padre de la epidemiologia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "padre de la epidemiología moderna",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": false
-      }
-    ],
     "/es/posts/estimacion-pert-3-puntos": [
       {
         "query": "pert distribution",
         "lang": "es",
         "clicks": 0,
-        "impressions": 27,
+        "impressions": 37,
         "ctr_pct": 0.0,
-        "position": 7.5,
+        "position": 8.2,
         "is_brand_query": false
       },
       {
@@ -6966,14 +6461,335 @@
         "is_brand_query": false
       }
     ],
+    "/en/posts/clarity_ai": [
+      {
+        "query": "rebeca minguela",
+        "lang": "en",
+        "clicks": 1,
+        "impressions": 33,
+        "ctr_pct": 3.03,
+        "position": 9.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "clarity ai founder",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 11.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "clarity ai ceo",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 20.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "rebecca minguela",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 10.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 10.5,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/en",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 18.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 26.5,
+        "is_brand_query": true
+      },
+      {
+        "query": "rebeca minguela clarity ai",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      }
+    ],
+    "/en/posts/nextail": [
+      {
+        "query": "nextail",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 32,
+        "ctr_pct": 0.0,
+        "position": 10.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "nextail linkedin company page",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr_pct": 0.0,
+        "position": 8.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "linkedin.com/in maria nextail",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr_pct": 0.0,
+        "position": 7.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "nextail linkedin company profile",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr_pct": 0.0,
+        "position": 8.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "nextail corporate linkedin presence",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr_pct": 0.0,
+        "position": 9.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "nextail labs",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 23.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "nextail ceo founder linkedin",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 8.4,
+        "is_brand_query": false
+      },
+      {
+        "query": "retail startup madrid",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 25.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "quel est le meilleur logiciel d'allocation produits pour un retailer fashion avec des collections saisonnières ?",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 24.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "spanish omnichannel retail startups 10-300 employees",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 16.0,
+        "is_brand_query": false
+      }
+    ],
+    "/apps/conversor": [
+      {
+        "query": "conversor de medidas",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 31,
+        "ctr_pct": 0.0,
+        "position": 11.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor medidas",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr_pct": 0.0,
+        "position": 9.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor de medidas",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr_pct": 0.0,
+        "position": 24.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "medidas conversor",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor universal",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 11.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor medidas",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 22.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor medida",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "medida universal",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "medidas da",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/apps",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/apps/conversor",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "calculadora de equivalencia",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 71.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "calculadora ui",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 68.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "conversor de medida",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 48.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "convertidor de medida",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 54.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "coversor medidas",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/kurt_godel": [
       {
         "query": "kurt godel",
         "lang": "en",
         "clicks": 0,
-        "impressions": 25,
+        "impressions": 29,
         "ctr_pct": 0.0,
-        "position": 38.6,
+        "position": 38.7,
         "is_brand_query": false
       },
       {
@@ -7022,6 +6838,15 @@
         "is_brand_query": true
       },
       {
+        "query": "kurt goden",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 6.7,
+        "is_brand_query": false
+      },
+      {
         "query": "site:datalaria.com/en",
         "lang": "en",
         "clicks": 0,
@@ -7067,12 +6892,12 @@
         "is_brand_query": false
       },
       {
-        "query": "kurt goden",
+        "query": "kurt gödels",
         "lang": "en",
         "clicks": 0,
         "impressions": 2,
         "ctr_pct": 0.0,
-        "position": 6.5,
+        "position": 29.5,
         "is_brand_query": false
       },
       {
@@ -7238,15 +7063,6 @@
         "is_brand_query": false
       },
       {
-        "query": "kurt gödels",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 17.0,
-        "is_brand_query": false
-      },
-      {
         "query": "kurt güdel",
         "lang": "en",
         "clicks": 0,
@@ -7301,92 +7117,36 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/sop-engineering-part4-enterprise": [
+    "/en/posts/silicon_valley": [
       {
-        "query": "855394 euros",
+        "query": "pipernet",
         "lang": "en",
         "clicks": 0,
-        "impressions": 25,
+        "impressions": 28,
         "ctr_pct": 0.0,
-        "position": 6.2,
-        "is_brand_query": false
-      }
-    ],
-    "/en/posts/wallapop": [
-      {
-        "query": "wallapop",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 24,
-        "ctr_pct": 0.0,
-        "position": 10.9,
+        "position": 7.9,
         "is_brand_query": false
       },
       {
-        "query": "wallapop europe",
+        "query": "silicon valley series ai",
         "lang": "en",
         "clicks": 0,
-        "impressions": 18,
-        "ctr_pct": 0.0,
-        "position": 6.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "cross-border c2c marketplace logistics startup europe",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 15,
-        "ctr_pct": 0.0,
-        "position": 7.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "what is wallapop",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 11,
+        "impressions": 4,
         "ctr_pct": 0.0,
         "position": 7.2,
         "is_brand_query": false
       },
       {
-        "query": "is wallapop only in spain",
+        "query": "silicon valley show ai",
         "lang": "en",
-        "clicks": 0,
+        "clicks": 1,
         "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.5,
+        "ctr_pct": 50.0,
+        "position": 12.5,
         "is_brand_query": false
       },
       {
-        "query": "site:datalaria.com/en",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 16.5,
-        "is_brand_query": true
-      },
-      {
-        "query": "wallapop what is it",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 7.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "wallapop?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "ambos",
+        "query": "show lore",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
@@ -7395,16 +7155,16 @@
         "is_brand_query": false
       },
       {
-        "query": "tam içeriği ne",
+        "query": "silicon valley ai episode",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 2.0,
+        "position": 10.0,
         "is_brand_query": false
       },
       {
-        "query": "uala pop",
+        "query": "silicon valley show",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
@@ -7413,16 +7173,7 @@
         "is_brand_query": false
       },
       {
-        "query": "wallapop countries",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "wallapop news",
+        "query": "silicon valley tv show ai",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
@@ -7431,88 +7182,176 @@
         "is_brand_query": false
       },
       {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "the real-world inspiration",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "when was ipo?",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
         "query": "yes",
         "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 2.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "бро",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 3.0,
+        "position": 5.0,
         "is_brand_query": false
       }
     ],
-    "/en/tags/graphext": [
+    "/es/posts/john-snow": [
       {
-        "query": "graphext",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 24,
-        "ctr_pct": 0.0,
-        "position": 9.5,
-        "is_brand_query": false
-      }
-    ],
-    "/es/posts/matriz-mckinsey-ge": [
-      {
-        "query": "matriz de mckinsey",
+        "query": "doctor snow",
         "lang": "es",
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 28,
         "ctr_pct": 0.0,
-        "position": 30.8,
+        "position": 2.9,
         "is_brand_query": false
       },
       {
-        "query": "matriz mckinsey",
+        "query": "john snow epidemiologia",
         "lang": "es",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 19.6,
+        "position": 1.2,
         "is_brand_query": false
       },
       {
-        "query": "mckinsey matriz",
+        "query": "jon snow cientifico",
         "lang": "es",
         "clicks": 0,
         "impressions": 6,
         "ctr_pct": 0.0,
-        "position": 24.3,
+        "position": 7.3,
         "is_brand_query": false
       },
       {
-        "query": "matriz atractivo competitividad",
+        "query": "jon snow 1854",
         "lang": "es",
         "clicks": 0,
         "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 14.0,
+        "position": 5.2,
         "is_brand_query": false
       },
       {
-        "query": "matriz general electric",
+        "query": "jon snow medico",
         "lang": "es",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 28.0,
+        "position": 1.0,
         "is_brand_query": false
       },
       {
-        "query": "matriz mckinsey ejemplo",
+        "query": "john snow colera",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow medico",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "dr john snow",
         "lang": "es",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 17.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 59.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow cientifico",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow gis",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow medico ingles",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 13.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john snow y el colera",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 25.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "padre de la epidemiologia",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "padre de la epidemiología moderna",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 15.0,
         "is_brand_query": false
       }
     ],
@@ -7521,27 +7360,27 @@
         "query": "climate intelligence app",
         "lang": "en",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 26,
         "ctr_pct": 0.0,
-        "position": 39.9,
+        "position": 39.7,
         "is_brand_query": false
       },
       {
         "query": "weather intelligence",
         "lang": "en",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 30.2,
+        "position": 31.0,
         "is_brand_query": false
       },
       {
         "query": "weather intelligence systems",
         "lang": "en",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 43.2,
+        "position": 43.4,
         "is_brand_query": false
       },
       {
@@ -7608,50 +7447,492 @@
         "is_brand_query": false
       }
     ],
+    "/es/posts/matriz-mckinsey-ge": [
+      {
+        "query": "matriz de mckinsey",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 25,
+        "ctr_pct": 0.0,
+        "position": 30.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "matriz mckinsey",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr_pct": 0.0,
+        "position": 19.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "mckinsey matriz",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 24.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "matriz atractivo competitividad",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "matriz general electric",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 28.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "matriz mckinsey ejemplo",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 17.0,
+        "is_brand_query": false
+      }
+    ],
+    "/en/posts/sop-engineering-part4-enterprise": [
+      {
+        "query": "855394 euros",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 24,
+        "ctr_pct": 0.0,
+        "position": 6.2,
+        "is_brand_query": false
+      }
+    ],
+    "/en/posts/wallapop": [
+      {
+        "query": "wallapop",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 24,
+        "ctr_pct": 0.0,
+        "position": 10.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop europe",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr_pct": 0.0,
+        "position": 6.9,
+        "is_brand_query": false
+      },
+      {
+        "query": "cross-border c2c marketplace logistics startup europe",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr_pct": 0.0,
+        "position": 7.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "what is wallapop",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 7.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 16.5,
+        "is_brand_query": true
+      },
+      {
+        "query": "wallapop?",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "ambos",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "is wallapop only in spain",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "spain mlops market",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 20.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "uala pop",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop business",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop countries",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop news",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop what is it",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "yes",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 2.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "бро",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      }
+    ],
+    "/en/tags/graphext": [
+      {
+        "query": "graphext",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 24,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      }
+    ],
+    "/es/posts/florence-nightingale": [
+      {
+        "query": "florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr_pct": 0.0,
+        "position": 37.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "nightingale florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 67.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "primera enfermera",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 44.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence nightingale florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 63.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 44.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "quien es florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 27.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "quien fue florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 85.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "biografía de florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 11.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence nightin",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 75.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florencia nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 48.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "madre de la enfermeria",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 40.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "bibliografia de florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 51.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "biografia de florence nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "enfermera nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "flo nightingale",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 70.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florance nightingen",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 25.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence enfermera",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 15.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence n",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 55.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence naitinger",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 44.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence nigh",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 58.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence nightingale biografía",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 80.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "florence nightingale enfermería",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 72.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "nightingale florence",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 63.0,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/hidden_economics_ai": [
       {
         "query": "costs of running production llm services for neobanks",
         "lang": "en",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 21,
         "ctr_pct": 0.0,
-        "position": 11.2,
+        "position": 11.0,
         "is_brand_query": false
       },
       {
         "query": "run llms in production api cost",
         "lang": "en",
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 17,
         "ctr_pct": 0.0,
-        "position": 3.0,
+        "position": 2.9,
         "is_brand_query": false
       },
       {
         "query": "run llms in production pricing use case",
         "lang": "en",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 10.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "what are the hidden costs of calling external llms?",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr_pct": 0.0,
-        "position": 5.5,
+        "position": 10.8,
         "is_brand_query": false
       },
       {
         "query": "run llms in production pricing 2025",
         "lang": "en",
         "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 8.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "hidden llm prompt engineering costs",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 11.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "what are the hidden costs of calling external llms?",
+        "lang": "en",
+        "clicks": 0,
         "impressions": 10,
         "ctr_pct": 0.0,
-        "position": 8.3,
+        "position": 5.9,
         "is_brand_query": false
       },
       {
@@ -7664,12 +7945,12 @@
         "is_brand_query": false
       },
       {
-        "query": "hidden llm prompt engineering costs",
+        "query": "llm costs news",
         "lang": "en",
         "clicks": 0,
         "impressions": 9,
         "ctr_pct": 0.0,
-        "position": 11.3,
+        "position": 13.8,
         "is_brand_query": false
       },
       {
@@ -7691,30 +7972,21 @@
         "is_brand_query": false
       },
       {
+        "query": "run llms in production cost",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 9.4,
+        "is_brand_query": false
+      },
+      {
         "query": "run llms in production pricing",
         "lang": "en",
         "clicks": 0,
         "impressions": 8,
         "ctr_pct": 0.0,
         "position": 5.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "llm costs news",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 13.4,
-        "is_brand_query": false
-      },
-      {
-        "query": "run llms in production cost",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 8.6,
         "is_brand_query": false
       },
       {
@@ -7907,15 +8179,6 @@
         "is_brand_query": false
       },
       {
-        "query": "cost of using an llm to analyze test failures at scale",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
         "query": "debugging high concurrent llm costs",
         "lang": "en",
         "clicks": 0,
@@ -8024,262 +8287,6 @@
         "is_brand_query": false
       }
     ],
-    "/es/posts/florence-nightingale": [
-      {
-        "query": "florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 22,
-        "ctr_pct": 0.0,
-        "position": 37.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "primera enfermera",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 42.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "madre de la enfermeria",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 27.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "nightingale florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 69.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence nightingale florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 63.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 44.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "quien es florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 27.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "quien fue florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 85.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "biografía de florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 11.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence nightin",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 75.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florencia nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 48.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "bibliografia de florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 51.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "biografia de florence nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "enfermera nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "flo nightingale",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 70.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florance nightingen",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 25.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence enfermera",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence n",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 55.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence naitinger",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 44.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence nigh",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 58.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence nightingale biografía",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 80.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "florence nightingale enfermería",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 72.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "nightingale florence",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 63.0,
-        "is_brand_query": false
-      }
-    ],
-    "/es/posts/pgvector_vs_vectordb": [
-      {
-        "query": "grafo de conocimiento vs base de datos vectorial",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 22,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/es",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 24.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/es/posts",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 23.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "pgvector",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 57.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "postgres vs pgvector",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      }
-    ],
     "/en/posts/john_von_neumann": [
       {
         "query": "john von neumann is the father of",
@@ -8294,9 +8301,9 @@
         "query": "von neumann",
         "lang": "en",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 15,
         "ctr_pct": 0.0,
-        "position": 12.2,
+        "position": 12.6,
         "is_brand_query": false
       },
       {
@@ -8330,9 +8337,9 @@
         "query": "father of computer architecture",
         "lang": "en",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr_pct": 0.0,
-        "position": 4.9,
+        "position": 5.4,
         "is_brand_query": false
       },
       {
@@ -8354,15 +8361,6 @@
         "is_brand_query": false
       },
       {
-        "query": "game theory father",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 6.5,
-        "is_brand_query": false
-      },
-      {
         "query": "john von neumann theory",
         "lang": "en",
         "clicks": 0,
@@ -8372,12 +8370,12 @@
         "is_brand_query": false
       },
       {
-        "query": "father of architecture of computer",
+        "query": "game theory father",
         "lang": "en",
         "clicks": 0,
         "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 6.5,
+        "position": 7.0,
         "is_brand_query": false
       },
       {
@@ -8417,21 +8415,12 @@
         "is_brand_query": true
       },
       {
-        "query": "who invented computer architecture",
+        "query": "von neumann singularity",
         "lang": "en",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 7.7,
-        "is_brand_query": false
-      },
-      {
-        "query": "john von neumann computer architecture",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 14.0,
+        "position": 7.0,
         "is_brand_query": false
       },
       {
@@ -8462,21 +8451,12 @@
         "is_brand_query": false
       },
       {
-        "query": "who is the father of computer architecture",
+        "query": "who invented computer architecture",
         "lang": "en",
         "clicks": 0,
         "impressions": 2,
         "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "yes",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 6.0,
+        "position": 8.5,
         "is_brand_query": false
       },
       {
@@ -8504,6 +8484,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 8.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "father of architecture of computer",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
         "is_brand_query": false
       },
       {
@@ -8567,6 +8556,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "john von neumann computer architecture",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 19.0,
         "is_brand_query": false
       },
       {
@@ -8696,15 +8694,6 @@
         "is_brand_query": false
       },
       {
-        "query": "von neumann singularity",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
         "query": "von neumann theory",
         "lang": "en",
         "clicks": 0,
@@ -8720,6 +8709,24 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "who is the father of computer architecture",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "yes",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
         "is_brand_query": false
       },
       {
@@ -8743,7 +8750,99 @@
         "is_brand_query": false
       }
     ],
+    "/es/posts/ravenpack": [
+      {
+        "query": "ravenpack marbella",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 21,
+        "ctr_pct": 0.0,
+        "position": 6.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "ravenpack",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 9.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "raven pack marbella",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 5.6,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 14.7,
+        "is_brand_query": true
+      },
+      {
+        "query": "armando gonzalez ravenpack",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "es prestigioso?",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "raven pack",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 14.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/es/posts",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 15.0,
+        "is_brand_query": true
+      }
+    ],
     "/en/posts/florence-nightingale": [
+      {
+        "query": "mother of nursing florence nightingale",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr_pct": 0.0,
+        "position": 10.6,
+        "is_brand_query": false
+      },
       {
         "query": "mother of statistics",
         "lang": "en",
@@ -8754,21 +8853,12 @@
         "is_brand_query": false
       },
       {
-        "query": "mother of nursing florence nightingale",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 18,
-        "ctr_pct": 0.0,
-        "position": 10.4,
-        "is_brand_query": false
-      },
-      {
         "query": "mother of nursing",
         "lang": "en",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 16.5,
+        "position": 16.3,
         "is_brand_query": false
       },
       {
@@ -8871,15 +8961,6 @@
         "is_brand_query": false
       },
       {
-        "query": "who is mother of nursing",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      },
-      {
         "query": "who is the mother of nursing",
         "lang": "en",
         "clicks": 0,
@@ -8889,106 +8970,23 @@
         "is_brand_query": false
       }
     ],
-    "/es/posts/ravenpack": [
-      {
-        "query": "ravenpack marbella",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 20,
-        "ctr_pct": 0.0,
-        "position": 6.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "ravenpack",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr_pct": 0.0,
-        "position": 9.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "raven pack marbella",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 5.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/es",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 14.7,
-        "is_brand_query": true
-      },
-      {
-        "query": "armando gonzalez ravenpack",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "es prestigioso?",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 3.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "raven pack",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 14.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/es/posts",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 15.0,
-        "is_brand_query": true
-      }
-    ],
     "/es/posts/matriz-rice-ice-priorizacion": [
       {
         "query": "matriz rice",
         "lang": "es",
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 20,
         "ctr_pct": 0.0,
-        "position": 30.8,
+        "position": 30.1,
         "is_brand_query": false
       },
       {
         "query": "matriz ice",
         "lang": "es",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 19,
         "ctr_pct": 0.0,
-        "position": 38.1,
+        "position": 35.3,
         "is_brand_query": false
       },
       {
@@ -8999,6 +8997,89 @@
         "ctr_pct": 0.0,
         "position": 91.0,
         "is_brand_query": false
+      }
+    ],
+    "/es/posts/prompt_injection": [
+      {
+        "query": "prompt injection ia",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr_pct": 0.0,
+        "position": 71.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "ataques prompt injection",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr_pct": 0.0,
+        "position": 51.4,
+        "is_brand_query": false
+      },
+      {
+        "query": "prompt injection",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr_pct": 0.0,
+        "position": 78.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "owasp prompt injection",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 51.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "inyección de prompts",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 73.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "ataques indirect prompt injection",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 66.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "puntos débiles",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 2.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "que es prompt injection",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 27.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es/posts",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 18.0,
+        "is_brand_query": true
       }
     ],
     "/es": [
@@ -9048,64 +9129,75 @@
         "is_brand_query": false
       }
     ],
-    "/es/posts/prompt_injection": [
+    "/en/tags/kurt-godel": [
       {
-        "query": "prompt injection ia",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 17,
-        "ctr_pct": 0.0,
-        "position": 71.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "ataques prompt injection",
-        "lang": "es",
+        "query": "kurt godel",
+        "lang": "en",
         "clicks": 0,
         "impressions": 16,
         "ctr_pct": 0.0,
-        "position": 51.4,
+        "position": 29.2,
         "is_brand_query": false
       },
       {
-        "query": "prompt injection",
-        "lang": "es",
+        "query": "kurt gödel",
+        "lang": "en",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 78.8,
+        "position": 12.0,
         "is_brand_query": false
       },
       {
-        "query": "owasp prompt injection",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr_pct": 0.0,
-        "position": 50.7,
-        "is_brand_query": false
-      },
-      {
-        "query": "inyección de prompts",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 73.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "ataques indirect prompt injection",
-        "lang": "es",
+        "query": "kurt godell",
+        "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 66.0,
+        "position": 14.0,
         "is_brand_query": false
       },
       {
-        "query": "puntos débiles",
-        "lang": "es",
+        "query": "kurt goedel",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 32.0,
+        "is_brand_query": false
+      }
+    ],
+    "/en/posts/norbert_wiener": [
+      {
+        "query": "norbert wiener",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr_pct": 0.0,
+        "position": 20.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "father of cybernetics",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wiener mathematician",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 71.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "cybernetics: or control and communication in the animal and the machine",
+        "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
@@ -9113,32 +9205,122 @@
         "is_brand_query": false
       },
       {
-        "query": "que es prompt injection",
-        "lang": "es",
+        "query": "famous norberts",
+        "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 27.0,
+        "position": 8.0,
         "is_brand_query": false
       },
       {
-        "query": "site:datalaria.com/es/posts",
-        "lang": "es",
+        "query": "norbert finger",
+        "lang": "en",
         "clicks": 0,
         "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 18.0,
-        "is_brand_query": true
+        "position": 77.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "norbert weiner",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 46.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "norbert wiener mit",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "north wiener",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 2.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "who is the father of cybernetics",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wiener",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
       }
     ],
-    "/es/tags/event-driven-architecture": [
+    "/en/posts/descriptive-analysis": [
       {
-        "query": "arquitecturas event driven",
-        "lang": "es",
+        "query": "descriptive analysis",
+        "lang": "en",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 14,
         "ctr_pct": 0.0,
-        "position": 92.6,
+        "position": 59.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "data analysis descriptive",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 70.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "descriptive and statistical analysis",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 85.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "descriptive data analysis in research",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 93.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "descriptive statistical analysis",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 44.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "descriptive statistical analysis in research",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 87.0,
         "is_brand_query": false
       }
     ],
@@ -9156,9 +9338,9 @@
         "query": "devs que significa",
         "lang": "es",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 9.3,
+        "position": 9.5,
         "is_brand_query": false
       },
       {
@@ -9191,21 +9373,21 @@
         "is_brand_query": false
       },
       {
-        "query": "medidas descriptivas",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr_pct": 0.0,
-        "position": 43.2,
-        "is_brand_query": false
-      },
-      {
         "query": "individuo estadística",
         "lang": "es",
         "clicks": 0,
         "impressions": 7,
         "ctr_pct": 0.0,
         "position": 10.4,
+        "is_brand_query": false
+      },
+      {
+        "query": "medidas descriptivas",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr_pct": 0.0,
+        "position": 44.6,
         "is_brand_query": false
       },
       {
@@ -9317,6 +9499,15 @@
         "is_brand_query": false
       },
       {
+        "query": "estadistica descriptiva poblacion",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
+        "is_brand_query": false
+      },
+      {
         "query": "identificación de tendencia en los datos a partir de valores representativos y sus variaciones",
         "lang": "es",
         "clicks": 0,
@@ -9350,15 +9541,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 2.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "imágenes",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
         "is_brand_query": false
       },
       {
@@ -9407,6 +9589,17 @@
         "is_brand_query": false
       }
     ],
+    "/es/tags/event-driven-architecture": [
+      {
+        "query": "arquitecturas event driven",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr_pct": 0.0,
+        "position": 92.9,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/finetuning_vs_rag": [
       {
         "query": "rag vs fine-tuning vs prompt engineering",
@@ -9421,9 +9614,9 @@
         "query": "prompt engineering vs rag vs fine tuning",
         "lang": "en",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr_pct": 0.0,
-        "position": 66.8,
+        "position": 63.5,
         "is_brand_query": false
       },
       {
@@ -9499,44 +9692,6 @@
         "is_brand_query": false
       }
     ],
-    "/en/tags/kurt-godel": [
-      {
-        "query": "kurt godel",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 13,
-        "ctr_pct": 0.0,
-        "position": 27.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "kurt gödel",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 12.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "kurt godell",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 14.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "kurt goedel",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 32.0,
-        "is_brand_query": false
-      }
-    ],
     "/en/tags/nextail": [
       {
         "query": "nextail",
@@ -9544,16 +9699,16 @@
         "clicks": 0,
         "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 20.7,
+        "position": 21.0,
         "is_brand_query": false
       },
       {
         "query": "nextail labs",
         "lang": "en",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 70.5,
+        "position": 64.7,
         "is_brand_query": false
       }
     ],
@@ -9777,154 +9932,6 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/descriptive-analysis": [
-      {
-        "query": "descriptive analysis",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr_pct": 0.0,
-        "position": 59.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "data analysis descriptive",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 70.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "descriptive and statistical analysis",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 85.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "descriptive data analysis in research",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 93.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "descriptive statistical analysis",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 44.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "descriptive statistical analysis in research",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 87.0,
-        "is_brand_query": false
-      }
-    ],
-    "/en/posts/norbert_wiener": [
-      {
-        "query": "norbert wiener",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr_pct": 0.0,
-        "position": 16.9,
-        "is_brand_query": false
-      },
-      {
-        "query": "father of cybernetics",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr_pct": 0.0,
-        "position": 6.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "wiener mathematician",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 71.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "cybernetics: or control and communication in the animal and the machine",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 2.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "famous norberts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 8.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "norbert finger",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 77.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "norbert weiner",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 46.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "norbert wiener mit",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "who is the father of cybernetics",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "wiener",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 5.0,
-        "is_brand_query": false
-      }
-    ],
     "/es/posts": [
       {
         "query": "\"ravenpack\" (lanza or inversión or acuerdo or adquiere or expansión or nueva or proyecto or alianza or crecimiento) -site:linkedin.com -site:indeed.com -site:infojobs.net -site:glassdoor.es",
@@ -9992,6 +9999,15 @@
         "is_brand_query": false
       },
       {
+        "query": "ai act español",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
         "query": "ia de riesgo mínimo",
         "lang": "es",
         "clicks": 0,
@@ -10001,21 +10017,21 @@
         "is_brand_query": false
       },
       {
-        "query": "ai act español",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 9.9,
-        "is_brand_query": false
-      },
-      {
         "query": "ai act",
         "lang": "es",
         "clicks": 0,
         "impressions": 8,
         "ctr_pct": 0.0,
         "position": 14.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "ai act a quién aplica",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 20.2,
         "is_brand_query": false
       },
       {
@@ -10043,15 +10059,6 @@
         "impressions": 8,
         "ctr_pct": 0.0,
         "position": 16.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "ai act a quién aplica",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 19.1,
         "is_brand_query": false
       },
       {
@@ -10136,6 +10143,15 @@
         "is_brand_query": false
       },
       {
+        "query": "eu ai act español",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 11.5,
+        "is_brand_query": false
+      },
+      {
         "query": "qué es el eu ai act",
         "lang": "es",
         "clicks": 0,
@@ -10190,15 +10206,6 @@
         "is_brand_query": false
       },
       {
-        "query": "eu ai act español",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
-      },
-      {
         "query": "formalize acta de la ia",
         "lang": "es",
         "clicks": 0,
@@ -10233,6 +10240,26 @@
         "ctr_pct": 0.0,
         "position": 18.0,
         "is_brand_query": true
+      }
+    ],
+    "/es/tags/matriz-rice": [
+      {
+        "query": "matriz rice",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 17.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "rice matriz",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
       }
     ],
     "/en/posts/mckinsey-ge-matrix": [
@@ -10345,6 +10372,44 @@
         "is_brand_query": false
       }
     ],
+    "/en/posts/submer": [
+      {
+        "query": "submer",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 28.1,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 16.3,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 10.7,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 3.5,
+        "is_brand_query": true
+      }
+    ],
     "/en/tags/tows-matrix": [
       {
         "query": "tows",
@@ -10421,32 +10486,12 @@
         "is_brand_query": false
       }
     ],
-    "/es/tags/matriz-rice": [
-      {
-        "query": "matriz rice",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr_pct": 0.0,
-        "position": 18.4,
-        "is_brand_query": false
-      },
-      {
-        "query": "rice matriz",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
-      }
-    ],
     "/apps/conversor/es/energia": [
       {
         "query": "conversor energia",
         "lang": "other",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr_pct": 0.0,
         "position": 5.9,
         "is_brand_query": false
@@ -10488,70 +10533,52 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/submer": [
+    "/en/posts/app_openweather_part4_extras_ux": [
       {
-        "query": "submer",
+        "query": "programmatic weather data integration",
         "lang": "en",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr_pct": 0.0,
-        "position": 26.4,
+        "position": 77.6,
         "is_brand_query": false
       },
       {
         "query": "site:datalaria.com/en",
         "lang": "en",
         "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 16.3,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 10.7,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com",
-        "lang": "en",
-        "clicks": 0,
         "impressions": 2,
         "ctr_pct": 0.0,
-        "position": 3.5,
+        "position": 15.5,
         "is_brand_query": true
       }
     ],
-    "/en/posts/productivity_stack_2026": [
+    "/en/posts/obs_part4_ingestion": [
       {
-        "query": "top engineering intelligence platforms 2026",
+        "query": "ingestando",
         "lang": "en",
         "clicks": 0,
         "impressions": 8,
         "ctr_pct": 0.0,
-        "position": 86.1,
+        "position": 29.5,
         "is_brand_query": false
       },
       {
         "query": "site:datalaria.com",
         "lang": "en",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 26.0,
+        "position": 27.0,
         "is_brand_query": true
       },
       {
         "query": "site:datalaria.com/en/posts",
         "lang": "en",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr_pct": 0.0,
-        "position": 13.0,
+        "position": 10.3,
         "is_brand_query": true
       }
     ],
@@ -10611,6 +10638,15 @@
         "is_brand_query": true
       },
       {
+        "query": "the thinker game",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 22.0,
+        "is_brand_query": false
+      },
+      {
         "query": "the thinking game español",
         "lang": "es",
         "clicks": 0,
@@ -10667,6 +10703,15 @@
         "is_brand_query": false
       },
       {
+        "query": "dataloy",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 48.0,
+        "is_brand_query": false
+      },
+      {
         "query": "rebeca minguela",
         "lang": "en",
         "clicks": 0,
@@ -10676,23 +10721,32 @@
         "is_brand_query": false
       }
     ],
-    "/en/posts/app_openweather_part4_extras_ux": [
+    "/en/posts/productivity_stack_2026": [
       {
-        "query": "programmatic weather data integration",
+        "query": "top engineering intelligence platforms 2026",
         "lang": "en",
         "clicks": 0,
         "impressions": 7,
         "ctr_pct": 0.0,
-        "position": 75.6,
+        "position": 90.7,
         "is_brand_query": false
       },
       {
-        "query": "site:datalaria.com/en",
+        "query": "site:datalaria.com",
         "lang": "en",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr_pct": 0.0,
-        "position": 15.5,
+        "position": 26.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 13.0,
         "is_brand_query": true
       }
     ],
@@ -11020,21 +11074,21 @@
     ],
     "/en/posts/carto": [
       {
-        "query": "carto spain",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 6.5,
-        "is_brand_query": false
-      },
-      {
         "query": "carto spanish",
         "lang": "en",
         "clicks": 0,
         "impressions": 6,
         "ctr_pct": 0.0,
         "position": 10.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "carto spain",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 6.6,
         "is_brand_query": false
       },
       {
@@ -11072,6 +11126,15 @@
         "ctr_pct": 0.0,
         "position": 11.0,
         "is_brand_query": false
+      },
+      {
+        "query": "what is carto",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 8.0,
+        "is_brand_query": false
       }
     ],
     "/en/posts/dynamic-bcg-matrix": [
@@ -11083,91 +11146,6 @@
         "ctr_pct": 0.0,
         "position": 3.2,
         "is_brand_query": false
-      }
-    ],
-    "/en/posts/eu_ai_act": [
-      {
-        "query": "eu ai act engineering teams",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 16.5,
-        "is_brand_query": false
-      },
-      {
-        "query": "ai act notariaat",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 21.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "annex iii ai act",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 79.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "eu ai act annex 3",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "eu ai act documentation requirements",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 57.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": true
-      }
-    ],
-    "/en/posts/obs_part4_ingestion": [
-      {
-        "query": "ingestando",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 33.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 27.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 10.3,
-        "is_brand_query": true
       }
     ],
     "/en/posts/onboarding": [
@@ -11253,6 +11231,53 @@
         "is_brand_query": false
       }
     ],
+    "/es/apps/lifeops": [
+      {
+        "query": "fullyops",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 19.7,
+        "is_brand_query": false
+      },
+      {
+        "query": "lifeops",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es/apps",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "lifoopss",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": true
+      }
+    ],
     "/es/apps/snake": [
       {
         "query": "site:datalaria.com",
@@ -11291,6 +11316,53 @@
         "is_brand_query": true
       }
     ],
+    "/es/posts/pgvector_vs_vectordb": [
+      {
+        "query": "grafo de conocimiento vs base de datos vectorial",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr_pct": 0.0,
+        "position": 6.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/es",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 24.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "site:datalaria.com/es/posts",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 23.0,
+        "is_brand_query": true
+      },
+      {
+        "query": "pgvector",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 57.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "postgres vs pgvector",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0,
+        "is_brand_query": false
+      }
+    ],
     "/es/tags/hugh-everett": [
       {
         "query": "hugh everett",
@@ -11322,12 +11394,12 @@
         "is_brand_query": false
       },
       {
-        "query": "l to m2",
+        "query": "dimension conversion",
         "lang": "other",
         "clicks": 0,
         "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 14.0,
+        "position": 25.2,
         "is_brand_query": false
       },
       {
@@ -11337,15 +11409,6 @@
         "impressions": 4,
         "ctr_pct": 0.0,
         "position": 14.2,
-        "is_brand_query": false
-      },
-      {
-        "query": "dimension conversion",
-        "lang": "other",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 17.0,
         "is_brand_query": false
       },
       {
@@ -11511,6 +11574,15 @@
         "is_brand_query": false
       },
       {
+        "query": "l to m2",
+        "lang": "other",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 36.0,
+        "is_brand_query": false
+      },
+      {
         "query": "lm to m2",
         "lang": "other",
         "clicks": 0,
@@ -11625,6 +11697,62 @@
         "is_brand_query": false
       }
     ],
+    "/en/posts/eu_ai_act": [
+      {
+        "query": "eu ai act engineering teams",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 17.4,
+        "is_brand_query": false
+      },
+      {
+        "query": "ai act notariaat",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 19.5,
+        "is_brand_query": false
+      },
+      {
+        "query": "annex iii ai act",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 79.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "eu ai act annex 3",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "eu ai act documentation requirements",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 57.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 7.0,
+        "is_brand_query": true
+      }
+    ],
     "/en/posts/flywire": [
       {
         "query": "flywire founder",
@@ -11688,6 +11816,62 @@
         "ctr_pct": 0.0,
         "position": 29.0,
         "is_brand_query": true
+      }
+    ],
+    "/en/posts/her": [
+      {
+        "query": "her frontier ai",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 7.2,
+        "is_brand_query": false
+      },
+      {
+        "query": "her interface",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 6.8,
+        "is_brand_query": false
+      },
+      {
+        "query": "her artificial intelligence",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 52.3,
+        "is_brand_query": false
+      },
+      {
+        "query": "her movie interface",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "her frontier",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "body of her",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 56.0,
+        "is_brand_query": false
       }
     ],
     "/en/posts/obs_part1_intro": [
@@ -11858,44 +12042,6 @@
         "is_brand_query": true
       }
     ],
-    "/es/apps/lifeops": [
-      {
-        "query": "fullyops",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr_pct": 0.0,
-        "position": 19.6,
-        "is_brand_query": false
-      },
-      {
-        "query": "lifeops",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 3.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "site:datalaria.com/es/apps",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": true
-      },
-      {
-        "query": "site:datalaria.com/es",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": true
-      }
-    ],
     "/es/posts/clarity_ai": [
       {
         "query": "rebeca minguela",
@@ -12019,6 +12165,15 @@
     ],
     "/es/posts/kurt_godel": [
       {
+        "query": "kurt golden",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 6.6,
+        "is_brand_query": false
+      },
+      {
         "query": "kurt gödel",
         "lang": "es",
         "clicks": 0,
@@ -12037,12 +12192,12 @@
         "is_brand_query": false
       },
       {
-        "query": "kurt golden",
+        "query": "kurt godel",
         "lang": "es",
         "clicks": 0,
         "impressions": 4,
         "ctr_pct": 0.0,
-        "position": 6.5,
+        "position": 34.2,
         "is_brand_query": false
       },
       {
@@ -12052,15 +12207,6 @@
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 38.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "kurt godel",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 35.3,
         "is_brand_query": false
       },
       {
@@ -12091,6 +12237,15 @@
         "is_brand_query": true
       },
       {
+        "query": "teorema de completitud de gödel",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 11.5,
+        "is_brand_query": false
+      },
+      {
         "query": "teorema de incompletitud",
         "lang": "es",
         "clicks": 0,
@@ -12115,6 +12270,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 13.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "herr warum",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 2.0,
         "is_brand_query": false
       },
       {
@@ -12163,15 +12327,6 @@
         "is_brand_query": true
       },
       {
-        "query": "teorema de completitud de gödel",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 12.0,
-        "is_brand_query": false
-      },
-      {
         "query": "teorema de godel",
         "lang": "es",
         "clicks": 0,
@@ -12187,6 +12342,17 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 39.0,
+        "is_brand_query": false
+      }
+    ],
+    "/es/tags/pied-piper": [
+      {
+        "query": "pied piper silicon valley",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_pct": 0.0,
+        "position": 13.2,
         "is_brand_query": false
       }
     ],
@@ -12264,62 +12430,6 @@
         "ctr_pct": 0.0,
         "position": 17.0,
         "is_brand_query": true
-      }
-    ],
-    "/en/posts/her": [
-      {
-        "query": "her interface",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr_pct": 0.0,
-        "position": 6.8,
-        "is_brand_query": false
-      },
-      {
-        "query": "her artificial intelligence",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 52.3,
-        "is_brand_query": false
-      },
-      {
-        "query": "her movie interface",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "her frontier",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 9.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "her frontier ai",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 7.0,
-        "is_brand_query": false
-      },
-      {
-        "query": "body of her",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 56.0,
-        "is_brand_query": false
       }
     ],
     "/en/posts/obs_part6_fastapi_server": [
@@ -12456,6 +12566,24 @@
         "ctr_pct": 0.0,
         "position": 7.0,
         "is_brand_query": true
+      },
+      {
+        "query": "flywire peru",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "flywire que es",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
       },
       {
         "query": "que es flyware",
@@ -12599,15 +12727,6 @@
         "ctr_pct": 0.0,
         "position": 25.0,
         "is_brand_query": true
-      },
-      {
-        "query": "autopilot copilot cli",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 11.0,
-        "is_brand_query": false
       },
       {
         "query": "copilot cli autopilot",
@@ -12945,6 +13064,15 @@
         "ctr_pct": 0.0,
         "position": 7.3,
         "is_brand_query": false
+      },
+      {
+        "query": "matrice general electric",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 37.0,
+        "is_brand_query": false
       }
     ],
     "/es/posts/app_openweather_part3_ai_prediction": [
@@ -13119,6 +13247,15 @@
         "is_brand_query": false
       },
       {
+        "query": "happy robot madrid",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 28.0,
+        "is_brand_query": false
+      },
+      {
         "query": "happyrobbot",
         "lang": "es",
         "clicks": 0,
@@ -13267,6 +13404,15 @@
         "ctr_pct": 0.0,
         "position": 7.0,
         "is_brand_query": false
+      },
+      {
+        "query": "sdd vs odd",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 21.0,
+        "is_brand_query": false
       }
     ],
     "/es/tags": [
@@ -13315,17 +13461,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 48.0,
-        "is_brand_query": false
-      }
-    ],
-    "/es/tags/pied-piper": [
-      {
-        "query": "pied piper silicon valley",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 10.7,
         "is_brand_query": false
       }
     ],
@@ -13750,6 +13885,26 @@
         "is_brand_query": false
       }
     ],
+    "/en/posts/oppenheimer": [
+      {
+        "query": "oppenheimer simulator",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 6.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "site:datalaria.com/en/posts",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 27.0,
+        "is_brand_query": true
+      }
+    ],
     "/en/tags/bcg-matrix": [
       {
         "query": "bcg cfs",
@@ -14083,15 +14238,6 @@
         "ctr_pct": 0.0,
         "position": 26.5,
         "is_brand_query": true
-      },
-      {
-        "query": "alan turing oppenheimer",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 1.0,
-        "is_brand_query": false
       }
     ],
     "/es/posts/sop-ingenieria-parte4-enterprise": [
@@ -14154,15 +14300,6 @@
         "is_brand_query": true
       },
       {
-        "query": "wallapop origen",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 10.5,
-        "is_brand_query": false
-      },
-      {
         "query": "evolucion",
         "lang": "es",
         "clicks": 0,
@@ -14178,6 +14315,15 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 3.0,
+        "is_brand_query": false
+      },
+      {
+        "query": "wallapop origen",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 11.0,
         "is_brand_query": false
       }
     ],
@@ -14314,15 +14460,6 @@
         "ctr_pct": 0.0,
         "position": 23.0,
         "is_brand_query": true
-      },
-      {
-        "query": "criptografo",
-        "lang": "es",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 54.0,
-        "is_brand_query": false
       },
       {
         "query": "criptografos",
@@ -14693,6 +14830,15 @@
         "ctr_pct": 100.0,
         "position": 19.0,
         "is_brand_query": false
+      },
+      {
+        "query": "javi lopez magnific",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 9.0,
+        "is_brand_query": false
       }
     ],
     "/apps/conversor/en/mecanica_en": [
@@ -14828,6 +14974,15 @@
     ],
     "/en/posts/evaluating_ai_agents": [
       {
+        "query": "evaluate volaria on custom ai agent capabilities",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
+      {
         "query": "site:datalaria.com/en",
         "lang": "en",
         "clicks": 0,
@@ -14837,7 +14992,27 @@
         "is_brand_query": true
       }
     ],
+    "/en/posts/john-snow": [
+      {
+        "query": "john snow",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 10.0,
+        "is_brand_query": false
+      }
+    ],
     "/en/posts/magnific_ai": [
+      {
+        "query": "how website built",
+        "lang": "en",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 4.0,
+        "is_brand_query": false
+      },
       {
         "query": "magnific founder",
         "lang": "en",
@@ -14930,17 +15105,6 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 9.0,
-        "is_brand_query": true
-      }
-    ],
-    "/en/posts/oppenheimer": [
-      {
-        "query": "site:datalaria.com/en/posts",
-        "lang": "en",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 27.0,
         "is_brand_query": true
       }
     ],
@@ -15220,6 +15384,17 @@
         "ctr_pct": 0.0,
         "position": 12.0,
         "is_brand_query": true
+      }
+    ],
+    "/es/tags/bruce-henderson": [
+      {
+        "query": "bruce henderson",
+        "lang": "es",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 5.0,
+        "is_brand_query": false
       }
     ],
     "/es/tags/devo": [

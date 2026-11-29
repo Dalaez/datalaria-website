@@ -1,17 +1,53 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-11-28T11:29:38.709042+00:00",
+  "generated_at": "2026-11-29T09:09:24.311093+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-11-28T11:29:38.709042+00:00",
-      "articles_count": 216,
-      "matched_assets_count": 107,
-      "total_views": 8993,
+      "last_synced_at": "2026-11-29T09:09:24.311093+00:00",
+      "articles_count": 218,
+      "matched_assets_count": 108,
+      "total_views": 9093,
       "total_reactions": 123,
-      "total_comments": 33,
+      "total_comments": 34,
       "articles": [
+        {
+          "external_id": "5143503",
+          "title": "Edsger Dijkstra: Formal Verification, the Café Algorithm and the Veto on Vibe Coding",
+          "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
+          "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
+          "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
+          "views": 10,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 14,
+          "published_at": "2026-11-29T08:56:49.691Z",
+          "platform": "devto",
+          "asset_id": "edsger_dijkstra",
+          "matched_slug": "edsger_dijkstra",
+          "lang": "en"
+        },
+        {
+          "external_id": "5141250",
+          "title": "Edsger Dijkstra: Verificación Formal, el Algoritmo en un Café y el Veto al Vibe Coding",
+          "slug": "edsger-dijkstra-verificacion-formal-el-algoritmo-en-un-cafe-y-el-veto-al-vibe-coding-4lej",
+          "url": "https://dev.to/datalaria/edsger-dijkstra-verificacion-formal-el-algoritmo-en-un-cafe-y-el-veto-al-vibe-coding-4lej",
+          "canonical_url": "https://datalaria.com/es/posts/edsger_dijkstra/",
+          "views": 40,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 17,
+          "published_at": "2026-11-28T21:19:18.571Z",
+          "platform": "devto",
+          "asset_id": "edsger_dijkstra",
+          "matched_slug": "edsger_dijkstra",
+          "lang": "es"
+        },
         {
           "external_id": "5130347",
           "title": "Safety Stock & Reorder Point (ROP) Engine: Stochastic Convolution, EOQ & IEC 62402 Lifecycle Control",
@@ -22,7 +58,7 @@
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
-          "comments": 1,
+          "comments": 2,
           "reading_time_min": 22,
           "published_at": "2026-11-27T06:51:57.049Z",
           "platform": "devto",
@@ -702,7 +738,7 @@
           "slug": "kurt-godel-the-incompleteness-theorems-the-limits-of-logic-and-can-an-agi-ever-know-everything-4bnn",
           "url": "https://dev.to/datalaria/kurt-godel-the-incompleteness-theorems-the-limits-of-logic-and-can-an-agi-ever-know-everything-4bnn",
           "canonical_url": "https://datalaria.com/en/posts/kurt_godel/",
-          "views": 44,
+          "views": 64,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -954,7 +990,7 @@
           "slug": "ex-machina-the-physical-turing-test-theory-of-mind-and-the-emotional-jailbreak-of-ai-415h",
           "url": "https://dev.to/datalaria/ex-machina-the-physical-turing-test-theory-of-mind-and-the-emotional-jailbreak-of-ai-415h",
           "canonical_url": "https://datalaria.com/en/posts/ex_machina/",
-          "views": 85,
+          "views": 95,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -1026,7 +1062,7 @@
           "slug": "john-von-neumann-the-father-of-computer-architecture-game-theory-and-the-origin-of-the-p17",
           "url": "https://dev.to/datalaria/john-von-neumann-the-father-of-computer-architecture-game-theory-and-the-origin-of-the-p17",
           "canonical_url": "https://datalaria.com/en/posts/john_von_neumann/",
-          "views": 30,
+          "views": 40,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -3150,7 +3186,7 @@
           "slug": "graphext-la-startup-espanola-que-invirtio-7-anos-en-crear-el-formula-1-del-analisis-de-datos-267",
           "url": "https://dev.to/datalaria/graphext-la-startup-espanola-que-invirtio-7-anos-en-crear-el-formula-1-del-analisis-de-datos-267",
           "canonical_url": "https://datalaria.com/es/posts/graphext/",
-          "views": 147,
+          "views": 157,
           "reactions": 1,
           "positive_reactions": 1,
           "public_reactions": 1,
@@ -4569,6 +4605,24 @@
         ]
       }
     },
+    "edsger_dijkstra": {
+      "devto": {
+        "views": 50,
+        "views_es": 40,
+        "views_en": 10,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 2,
+        "external_ids": [
+          "5143503",
+          "5141250"
+        ],
+        "urls": [
+          "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
+          "https://dev.to/datalaria/edsger-dijkstra-verificacion-formal-el-algoritmo-en-un-cafe-y-el-veto-al-vibe-coding-4lej"
+        ]
+      }
+    },
     "eu_ai_act": {
       "devto": {
         "views": 14,
@@ -4607,9 +4661,9 @@
     },
     "ex_machina": {
       "devto": {
-        "views": 145,
+        "views": 155,
         "views_es": 60,
-        "views_en": 85,
+        "views_en": 95,
         "reactions": 0,
         "comments": 1,
         "articles_count": 2,
@@ -4733,8 +4787,8 @@
     },
     "graphext": {
       "devto": {
-        "views": 175,
-        "views_es": 147,
+        "views": 185,
+        "views_es": 157,
         "views_en": 28,
         "reactions": 2,
         "comments": 1,
@@ -5003,9 +5057,9 @@
     },
     "john_von_neumann": {
       "devto": {
-        "views": 52,
+        "views": 62,
         "views_es": 22,
-        "views_en": 30,
+        "views_en": 40,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5057,9 +5111,9 @@
     },
     "kurt_godel": {
       "devto": {
-        "views": 85,
+        "views": 105,
         "views_es": 41,
-        "views_en": 44,
+        "views_en": 64,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5683,7 +5737,7 @@
         "views_es": 0,
         "views_en": 2,
         "reactions": 0,
-        "comments": 1,
+        "comments": 2,
         "articles_count": 2,
         "external_ids": [
           "5130347",
