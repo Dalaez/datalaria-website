@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-11-29T09:09:24Z",
+  "updated_at": "2026-11-29T09:26:27Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2272,6 +2272,16 @@
       "external_url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
       "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
       "published_at_utc": "2026-11-29T08:56:49.691Z"
+    },
+    {
+      "asset_id": "pulse-part4",
+      "slug": "pulse-parte4-ga4-search-console-automatico",
+      "lang": "es",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7532736724758716416",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7532736724758716416/",
+      "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
+      "published_at_utc": "2026-11-29T09:26:27Z"
     }
   ]
 }
