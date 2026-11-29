@@ -389,11 +389,10 @@ entries:
   channels:
   - linkedin
   - x
-  - newsletter
   scheduled_at_utc: '2026-11-29T14:30:00Z'
   status: pending
   executed_at_utc: null
-  notes: 'Ola 2 (T+7h · Apertura USA): EN Native Social'
+  notes: 'Ola 2 (T+7h · Apertura USA): EN Native Social (Brevo desactivado)'
   last_error: null
 - id: pulse-part4-2026-11-29-wave3a-es-devto
   file_path: content/es/posts/pulse-parte4-ga4-search-console-automatico/index.md
