@@ -239,6 +239,7 @@ jobs:
             git add data/editorial/dispatch_queue.yaml
             [ -f data/pulse/private/distribution_ledger.json ] && git add data/pulse/private/distribution_ledger.json
             git commit -m "chore(autopilot): update dispatch_queue.yaml & distribution_ledger.json [skip ci]"
+            git pull --rebase --autostash origin main
             git push origin main
           fi
 
@@ -282,6 +283,7 @@ jobs:
             git config user.email "bot@datalaria.com"
             git add data/pulse/private/distribution_ledger.json
             git commit -m "chore(autopilot): record publication in distribution_ledger.json [skip ci]"
+            git pull --rebase --autostash origin main
             git push origin main
           fi
 

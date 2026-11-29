@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-11-29T11:41:38Z",
+  "updated_at": "2026-11-29T12:42:44Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2282,6 +2282,16 @@
       "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7532736724758716416/",
       "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
       "published_at_utc": "2026-11-29T09:26:27Z"
+    },
+    {
+      "asset_id": "pulse-part4",
+      "slug": "pulse-part4-ga4-search-console-automated",
+      "lang": "en",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7532784305580826624",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7532784305580826624/",
+      "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
+      "published_at_utc": "2026-11-29T12:35:00Z"
     }
   ]
 }
