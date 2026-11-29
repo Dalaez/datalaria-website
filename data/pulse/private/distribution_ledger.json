@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-11-29T12:42:44Z",
+  "updated_at": "2026-11-29T19:42:57Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2292,6 +2292,16 @@
       "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7532784305580826624/",
       "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
       "published_at_utc": "2026-11-29T12:35:00Z"
+    },
+    {
+      "asset_id": "pulse-part4",
+      "slug": "pulse-parte4-ga4-search-console-automatico",
+      "lang": "es",
+      "channel": "devto",
+      "external_id": "5146567",
+      "external_url": "https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
+      "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
+      "published_at_utc": "2026-11-29T19:42:57Z"
     }
   ]
 }
