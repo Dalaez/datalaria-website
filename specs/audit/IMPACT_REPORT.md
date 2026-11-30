@@ -1,7 +1,7 @@
 # 📈 Primera Auditoría Estratégica de Impacto SEO, Tráfico y Monetización (E02)
 
 > **Autor:** [`E02-seo-impact-strategist`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/squad-editorial/E02-seo-impact-strategist.md) · **Célula:** Dirección & Inteligencia Estratégica  
-> **Fecha de Emisión:** 2026-11-30 11:06 UTC  
+> **Fecha de Emisión:** 2026-11-30 13:11 UTC  
 > **Fuentes de Verdad:** `data/pulse/private/index.json` (191 activos), `metrics.json` (GA4 + GSC 30d/prev 30d), `channel_metrics.json` (GA4 Acquisition + KeyEvents), `social_metrics.json` (Dev.to + CoderLegion APIs gratuitas), `distribution_ledger.json`, `gsc_queries.json`, `monthly_metrics.json` (14 meses) y `backlog.yaml`.  
 > **Invariantes:** Cumple estrictamente `INV-PULSE-6`, `INV-PULSE-11`, `INV-PULSE-12` (`ADR-033`, coste `0 €`) y Constitución Art. 1.3 (*Separación Cerebro vs. Músculo Cuantitativo*).
 
@@ -12,18 +12,18 @@
 | Métrica Macro | Valor Cuantitativo Real | Interpretación Estratégica E02 |
 | :--- | :---: | :--- |
 | **Total Activos Consolidados** | **191 activos** | 125 Posts bilingües (`114` publicados, `9` programados, `2` drafts), `10` Apps base y `21` Kits/Suites. |
-| **Tráfico Acumulado Posts (30d)** | **2,301 vistas** | Cuota inglés (EN): **48.8%** · Mediana: **8.5** · $P_{75}$: **22.0**. |
+| **Tráfico Acumulado Posts (30d)** | **2,302 vistas** | Cuota inglés (EN): **48.8%** · Mediana: **8.5** · $P_{75}$: **22.0**. |
 | **Visibilidad Orgánica GSC (30d)** | **25,180 imp. · 146 clics** | CTR medio: **0.58%** · Posición media ponderada: **11.3** · Cuota EN (imp.): **72.1%** · Prev 30d: `13,792` imp. / `69` clics · Marca (`datalaria`): `689` imp. / `0` clics. |
-| **Crecimiento Interanual (YoY)** | **+3089.5%** | De 172 vistas (2025-10) a 5,486 vistas (2026-11). |
+| **Crecimiento Interanual (YoY)** | **+3091.3%** | De 172 vistas (2025-10) a 5,489 vistas (2026-11). |
 | **Quick Wins de CTR / SERP** | **71 oportunidades** | `67` con impresiones reales GSC (`pos 4..20` o `CTR < 2.5%`) + truncamientos SERP. |
 | **Canibalización de Keywords** | **2 alertas** | Consultas GSC donde `>= 2` URLs del mismo idioma compiten por impresiones. |
 | **Huérfanos de Monetización** | **0 posts top** | Posts en el cuartil superior ($P_{75} \ge 22$) sin enlace ni shortcode a Kit/App. |
 | **Score Promedio del Backlog** | **79.7 / 100** | 11 propuestas estratégicas evaluadas por Editorial ROI Score. |
-| **Lectura Doble Capa (`00B` / `ADR-035`)** | **573 ses. externas netas** | Bruto GA4 intacto: `3,525` · Asistentes IA (GEO): **26** · Ruido excluido: `localhost` `136` + spam `67` (`aocr.org`) · Marca real GSC (sin `site:`): `48` imp. / `0` clics (`site:`: `662` imp.). |
+| **Lectura Doble Capa (`00B` / `ADR-035`)** | **573 ses. externas netas** | Bruto GA4 intacto: `3,528` · Asistentes IA (GEO): **26** · Ruido excluido: `localhost` `136` + spam `67` (`aocr.org`) · Marca real GSC (sin `site:`): `48` imp. / `0` clics (`site:`: `662` imp.). |
 
 ```mermaid
 flowchart TD
-    A["114 Artículos Publicados\n(2,301 vistas · 25,180 imp. GSC)"] --> B{"Triaje de Impacto E02"}
+    A["114 Artículos Publicados\n(2,302 vistas · 25,180 imp. GSC)"] --> B{"Triaje de Impacto E02"}
     B --> C["71 Quick Wins de CTR\n(67 oportunidades GSC reales)"]
     B --> D["0 Huérfanos de Monetización\n(Cuartil Superior >= 22 vistas sin Kit)"]
     B --> E["5 Categorías Evaluadas\n(Líder: Estrategia y Operaciones (89.5%))"]
@@ -40,14 +40,14 @@ flowchart TD
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Estrategia y Operaciones** | 19 | 694 (36.5/p) | 38.6% | 1,941 | 13 | 0.67% | 18.3s | 17/19 | **89.5%** | **78.5** |
 | **Pioneros y Referentes** | 14 | 361 (25.8/p) | 56.8% | 9,926 | 51 | 0.51% | 27.8s | 9/14 | **64.3%** | **67.2** |
-| **IA, Ingeniería y Proyectos** | 55 | 917 (16.7/p) | 47.2% | 5,487 | 26 | 0.47% | 19.7s | 30/55 | **54.5%** | **53.7** |
+| **IA, Ingeniería y Proyectos** | 55 | 918 (16.7/p) | 47.3% | 5,487 | 26 | 0.47% | 19.7s | 30/55 | **54.5%** | **53.7** |
 | **Startups** | 14 | 197 (14.1/p) | 69.0% | 5,330 | 40 | 0.75% | 40.5s | 6/14 | **42.9%** | **53.1** |
 | **Cultura Tech y Media** | 12 | 132 (11.0/p) | 60.6% | 2,496 | 16 | 0.64% | 19.1s | 6/12 | **50.0%** | **40.5** |
 
 ### Diagnóstico Estratégico de Categorías:
 1. **Estrategia y Operaciones (Editorial ROI 78.5):** **36.5 vistas/post**, **1,941 impresiones GSC** (CTR **0.67%**), cuota inglés **38.6%** y **89.5%** de cobertura comercial (17/19).
 2. **Pioneros y Referentes (Editorial ROI 67.2):** **25.8 vistas/post**, **9,926 impresiones GSC** (CTR **0.51%**), cuota inglés **56.8%** y **64.3%** de cobertura comercial (9/14).
-3. **IA, Ingeniería y Proyectos (Editorial ROI 53.7):** **16.7 vistas/post**, **5,487 impresiones GSC** (CTR **0.47%**), cuota inglés **47.2%** y **54.5%** de cobertura comercial (30/55).
+3. **IA, Ingeniería y Proyectos (Editorial ROI 53.7):** **16.7 vistas/post**, **5,487 impresiones GSC** (CTR **0.47%**), cuota inglés **47.3%** y **54.5%** de cobertura comercial (30/55).
 
 ---
 
@@ -113,11 +113,11 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | `flashcards-v2.1.0` | `version_upgrade` (v2.1.0) | 2026-11-06 | `published` | 2 | 2026-06-21 | 35 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.1.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `flashcards-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-06 | `published` | 2 | 2026-06-21 | 35 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.3.0` | `version_upgrade` (v3.3.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 26 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.3.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.2.0` | `version_upgrade` (v3.2.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 26 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.2.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.1.0` | `version_upgrade` (v3.1.0) | 2026-11-09 | `published` | 4 | 2025-12-06 | 26 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.1.0 (2026-11-09) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.0.0` | `version_upgrade` (v3.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 26 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 26 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.3.0` | `version_upgrade` (v3.3.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 27 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.3.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.2.0` | `version_upgrade` (v3.2.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 27 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.2.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.1.0` | `version_upgrade` (v3.1.0) | 2026-11-09 | `published` | 4 | 2025-12-06 | 27 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.1.0 (2026-11-09) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.0.0` | `version_upgrade` (v3.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 27 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 27 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.3.0` | `version_upgrade` (v2.3.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.3.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.2.0` | `version_upgrade` (v2.2.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.2.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.1.0` | `version_upgrade` (v2.1.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.1.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
@@ -149,12 +149,12 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | `pack-amfe` | `kit_launch` (v1.0.0) | 2026-11-16 | `published` | 1 | 2026-11-16 | 41 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (41 vistas/30d). |
 | `pack-evm` | `kit_launch` (v1.0.0) | 2026-11-23 | `published` | 1 | 2026-11-23 | 41 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (41 vistas/30d). |
 | `flashcards` | `initial_launch` (v2.1.0) | 2025-10-17 | `published` | 2 | 2026-06-21 | 35 | ✅ Cubierto | Activo cubierto con 2 post(s) en producción (35 vistas/30d). |
+| `weather` | `initial_launch` (v3.3.3) | 2025-10-25 | `published` | 4 | 2025-12-06 | 27 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (27 vistas/30d). |
+| `weather-v1.0.0` | `version_upgrade` (v1.0.0) | 2025-12-06 | `published` | 4 | 2025-12-06 | 27 | ✅ Cubierto | Versión v1.0.0 respaldada por los artículos de la serie. |
+| `weather-v0.3.0` | `version_upgrade` (v0.3.0) | 2025-11-15 | `published` | 4 | 2025-12-06 | 27 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
+| `weather-v0.2.0` | `version_upgrade` (v0.2.0) | 2025-11-08 | `published` | 4 | 2025-12-06 | 27 | ✅ Cubierto | Versión v0.2.0 respaldada por los artículos de la serie. |
+| `weather-v0.1.0` | `version_upgrade` (v0.1.0) | 2025-10-31 | `published` | 4 | 2025-12-06 | 27 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
 | `pack-mckinsey` | `kit_launch` (v1.0.0) | 2026-10-29 | `published` | 1 | 2026-10-29 | 27 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (27 vistas/30d). |
-| `weather` | `initial_launch` (v3.3.3) | 2025-10-25 | `published` | 4 | 2025-12-06 | 26 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (26 vistas/30d). |
-| `weather-v1.0.0` | `version_upgrade` (v1.0.0) | 2025-12-06 | `published` | 4 | 2025-12-06 | 26 | ✅ Cubierto | Versión v1.0.0 respaldada por los artículos de la serie. |
-| `weather-v0.3.0` | `version_upgrade` (v0.3.0) | 2025-11-15 | `published` | 4 | 2025-12-06 | 26 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
-| `weather-v0.2.0` | `version_upgrade` (v0.2.0) | 2025-11-08 | `published` | 4 | 2025-12-06 | 26 | ✅ Cubierto | Versión v0.2.0 respaldada por los artículos de la serie. |
-| `weather-v0.1.0` | `version_upgrade` (v0.1.0) | 2025-10-31 | `published` | 4 | 2025-12-06 | 26 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
 | `lifeops` | `initial_launch` (v1.2.0) | 2026-09-19 | `published` | 6 | 2026-10-28 | 24 | ✅ Cubierto | Activo cubierto con 6 post(s) en producción (24 vistas/30d). |
 | `lifeops-v1.1.1` | `version_upgrade` (v1.1.1) | 2026-10-27 | `published` | 6 | 2026-10-28 | 24 | ✅ Cubierto | Versión v1.1.1 respaldada por los artículos de la serie. |
 | `lifeops-v1.1.0` | `version_upgrade` (v1.1.0) | 2026-10-27 | `published` | 6 | 2026-10-28 | 24 | ✅ Cubierto | Versión v1.1.0 cubierta con artículo propio publicado (app-lifeops_part6_analytics_dashboard_360). |
@@ -197,7 +197,7 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 
 | Canal Canónico | Sesiones 30d | ES / EN | % EN | Δ 30d | Eng. Rate % | Eng. Medio | Eventos Clave | Conv. % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`direct`** | **2,749** | 1323 / 1398 | 51.4% | +156.0% | 23.1% | 9.3s | 7 | 0.25% |
+| **`direct`** | **2,752** | 1324 / 1400 | 51.4% | +156.2% | 23.1% | 9.3s | 7 | 0.25% |
 | **`other`** | **310** | 195 / 113 | 36.7% | +105.3% | 51.9% | 25.3s | 4 | 1.29% |
 | **`google_organic`** | **273** | 145 / 128 | 46.9% | +103.7% | 52.4% | 41.0s | 0 | 0.00% |
 | **`linkedin`** | **84** | 39 / 45 | 53.6% | +42.4% | 79.8% | 11.1s | 0 | 0.00% |
@@ -232,14 +232,14 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave2-en-native` | 438 vs. 116.0 | **+277.6%** | Pico +278% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave2-en-native' con solo 5 sesiones UTM en [linkedin,x]. Verificar UTMs ADR-033 en enlaces compartidos. |
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave3a-es-devto` | 447 vs. 116.0 | **+285.3%** | Pico +285% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave3a-es-devto' con solo 0 sesiones UTM en [devto]. Verificar UTMs ADR-033 en enlaces compartidos. |
 | `dark_social_spike` | 🔴 Alta | `stock-rop-2026-11-26-wave3b-en-syndication` | 447 vs. 116.0 | **+285.3%** | Pico +285% de tráfico (direct) tras despacho 'stock-rop-2026-11-26-wave3b-en-syndication' con solo 0 sesiones UTM en [devto,coderlegion]. Verificar UTMs ADR-033 en enlaces compartidos. |
-| `high_direct_share` | 🟡 Media | `linkedin,x,devto,coderlegion` | 2749 vs. 1074.0 | **+156.0%** | Tráfico directo creció +156% (78.0% del total) mientras atribución social UTM es 5.2%. Auditar enlaces manuales en bio/comentarios. |
+| `high_direct_share` | 🟡 Media | `linkedin,x,devto,coderlegion` | 2752 vs. 1074.0 | **+156.2%** | Tráfico directo creció +156% (78.0% del total) mientras atribución social UTM es 5.2%. Auditar enlaces manuales en bio/comentarios. |
 
 ### 🌐 Embudo Nativo Comunidades Tech & PTR (Dev.to + CoderLegion + LinkedIn Empresa — Coste 0 €)
 
 | Plataforma | Estado Conector | Publicaciones (Emparejadas) | Vistas / Impresiones | Clics / CTR Nativo | Reacciones / Coment. | Sesiones GA4 (30d) | PTR % (Traspaso) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`devto`** | `ok` | 220 (109) | **10,065** | — | 123 / 34 | 1 | **0.01%** |
-| **`coderlegion`** | `ok` | 4 (4) | **180** | — | 0 / 0 | 41 | **22.78%** |
+| **`devto`** | `ok` | 220 (109) | **10,135** | — | 123 / 34 | 1 | **0.01%** |
+| **`coderlegion`** | `ok` | 4 (4) | **183** | — | 0 / 0 | 41 | **22.40%** |
 | **`linkedin_company`** | `unavailable` | 0 (0) | **0** | — | 0 / 0 | 84 | **0.00%** |
 | **`x`** | `standby_zero_cost` | — | *Stand-by 0 €* | — | — | 56 | *Solo GA4+UTM* |
 
@@ -250,7 +250,7 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 
 | Activo / ID | Plataforma | Vistas Nativas | Reacciones / Coment. | Sesiones GA4 | PTR % | Acción Recomendada E06 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| [`edsger_dijkstra`](edsger_dijkstra) | `devto` | **940** | 0 / 0 | 0 | **0.00%** | Fuga de traspaso en devto (940 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`). |
+| [`edsger_dijkstra`](edsger_dijkstra) | `devto` | **1,010** | 0 / 0 | 0 | **0.00%** | Fuga de traspaso en devto (1,010 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`). |
 | [`ia_agents_part7`](ia_agents_part7) | `devto` | **699** | 10 / 1 | 0 | **0.00%** | Fuga de traspaso en devto (699 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`). |
 | [`ia_agents_part6`](ia_agents_part6) | `devto` | **345** | 1 / 1 | 0 | **0.00%** | Fuga de traspaso en devto (345 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`). |
 | [`ia_agents_part9`](ia_agents_part9) | `devto` | **323** | 6 / 0 | 0 | **0.00%** | Fuga de traspaso en devto (323 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`). |

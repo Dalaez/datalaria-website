@@ -1,13 +1,13 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-30T11:06:16.879964Z",
+  "generated_at": "2026-11-30T13:11:53.104884Z",
   "visibility": "private",
   "total_published_posts": 114,
   "total_scheduled_posts": 9,
-  "total_30d_post_views": 2301,
+  "total_30d_post_views": 2302,
   "median_post_views": 8.5,
   "p75_post_views": 22.0,
-  "monthly_growth_yoy_pct": 3089.5,
+  "monthly_growth_yoy_pct": 3091.3,
   "total_30d_gsc_clicks": 146,
   "total_30d_gsc_impressions": 25180,
   "gsc_clicks_prev_30d": 69,
@@ -45,7 +45,7 @@
       "monetized_posts": 9,
       "monetization_coverage_pct": 64.3,
       "editorial_roi_score": 67.2,
-      "social_traction_score": 16.3,
+      "social_traction_score": 16.2,
       "total_gsc_impressions_30d": 9926,
       "total_gsc_clicks_30d": 51,
       "avg_gsc_ctr_pct": 0.51,
@@ -54,9 +54,9 @@
     {
       "category": "IA, Ingeniería y Proyectos",
       "published_posts": 55,
-      "total_views_30d": 917,
+      "total_views_30d": 918,
       "avg_views_per_post": 16.7,
-      "total_users_30d": 448,
+      "total_users_30d": 449,
       "avg_engagement_sec": 19.7,
       "monetized_posts": 30,
       "monetization_coverage_pct": 54.5,
@@ -65,7 +65,7 @@
       "total_gsc_impressions_30d": 5487,
       "total_gsc_clicks_30d": 26,
       "avg_gsc_ctr_pct": 0.47,
-      "en_traffic_share_pct": 47.2
+      "en_traffic_share_pct": 47.3
     },
     {
       "category": "Startups",
@@ -1503,9 +1503,9 @@
       "title_es": "Proyecto Weather Service (Parte 3): Prediciendo el Futuro con IA y OpenWeatherMap",
       "title_en": "Weather Service Project (Part 3): Predicting the Future with AI and OpenWeatherMap",
       "category": "IA, Ingeniería y Proyectos",
-      "ga4_views_30d": 5,
-      "ga4_users_30d": 5,
-      "avg_engagement_sec": 2.0,
+      "ga4_views_30d": 6,
+      "ga4_users_30d": 6,
+      "avg_engagement_sec": 1.7,
       "gsc_impressions_30d": 93,
       "gsc_avg_position": 24.8,
       "gsc_ctr_pct": 0.0,
@@ -1934,7 +1934,7 @@
       "seo_demand_score": 88.0,
       "monetization_fit_score": 95.0,
       "ecosystem_synergy_score": 91.0,
-      "social_traction_score": 16.3,
+      "social_traction_score": 16.2,
       "editorial_roi_score": 79.9,
       "rationale_es": "Ranking #1 Pioneros y Referentes (Mercator/E02). Conexión directa con Suite 3 (PERT/EVM/Stock) y pack-obs."
     },
@@ -1947,7 +1947,7 @@
       "seo_demand_score": 86.0,
       "monetization_fit_score": 92.0,
       "ecosystem_synergy_score": 94.0,
-      "social_traction_score": 16.3,
+      "social_traction_score": 16.2,
       "editorial_roi_score": 78.9,
       "rationale_es": "Ranking #2 Pioneros y Referentes (Mercator/E02). Caballo de Troya editorial ideal para el sábado previo al lanzamiento de Datalaria Helix (19 Ene)."
     },
@@ -1973,7 +1973,7 @@
       "seo_demand_score": 95.0,
       "monetization_fit_score": 86.0,
       "ecosystem_synergy_score": 80.0,
-      "social_traction_score": 16.3,
+      "social_traction_score": 16.2,
       "editorial_roi_score": 77.5,
       "rationale_es": "Ranking #3 Pioneros y Referentes (Mercator/E02). Demanda masiva EN/ES con puente hacia Suite 2 (DAR/RICE/Business Case) y Datalaria Apex."
     },
@@ -1999,7 +1999,7 @@
       "seo_demand_score": 85.0,
       "monetization_fit_score": 75.0,
       "ecosystem_synergy_score": 82.0,
-      "social_traction_score": 16.3,
+      "social_traction_score": 16.2,
       "editorial_roi_score": 71.1,
       "rationale_es": "Perfil biográfico y matemático de alta atracción con puente pedagógico hacia Mazo Mágico (Flashcards AI) y la Suite SDD."
     }
@@ -2043,7 +2043,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v3.3.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2057,7 +2057,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v3.2.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2071,7 +2071,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v3.1.0 (2026-11-09) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2085,7 +2085,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v3.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2099,7 +2099,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v2.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2538,20 +2538,6 @@
       "recommended_scriba_action": "Activo cubierto con 2 post(s) en producción (35 vistas/30d)."
     },
     {
-      "asset_id": "pack-mckinsey",
-      "asset_type": "kit",
-      "version": "v1.0.0",
-      "release_type": "kit_launch",
-      "title_es": "Matriz McKinsey / GE (3x3 Atractivo vs Fuerza)",
-      "publish_date": "2026-10-29",
-      "status": "published",
-      "linked_posts_count": 1,
-      "latest_post_date": "2026-10-29",
-      "editorial_views_30d": 27,
-      "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (27 vistas/30d)."
-    },
-    {
       "asset_id": "weather",
       "asset_type": "app",
       "version": "v3.3.3",
@@ -2561,9 +2547,9 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 4 post(s) en producción (26 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 4 post(s) en producción (27 vistas/30d)."
     },
     {
       "asset_id": "weather-v1.0.0",
@@ -2575,7 +2561,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v1.0.0 respaldada por los artículos de la serie."
     },
@@ -2589,7 +2575,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v0.3.0 respaldada por los artículos de la serie."
     },
@@ -2603,7 +2589,7 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v0.2.0 respaldada por los artículos de la serie."
     },
@@ -2617,9 +2603,23 @@
       "status": "published",
       "linked_posts_count": 4,
       "latest_post_date": "2025-12-06",
-      "editorial_views_30d": 26,
+      "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v0.1.0 respaldada por los artículos de la serie."
+    },
+    {
+      "asset_id": "pack-mckinsey",
+      "asset_type": "kit",
+      "version": "v1.0.0",
+      "release_type": "kit_launch",
+      "title_es": "Matriz McKinsey / GE (3x3 Atractivo vs Fuerza)",
+      "publish_date": "2026-10-29",
+      "status": "published",
+      "linked_posts_count": 1,
+      "latest_post_date": "2026-10-29",
+      "editorial_views_30d": 27,
+      "editorial_coverage_status": "covered",
+      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (27 vistas/30d)."
     },
     {
       "asset_id": "lifeops",
@@ -2995,18 +2995,18 @@
   "channel_summary": [
     {
       "channel": "direct",
-      "sessions_30d": 2749,
-      "sessions_es_30d": 1323,
-      "sessions_en_30d": 1398,
+      "sessions_30d": 2752,
+      "sessions_es_30d": 1324,
+      "sessions_en_30d": 1400,
       "en_share_pct": 51.4,
-      "users_30d": 2321,
+      "users_30d": 2324,
       "engaged_sessions_30d": 635,
       "engagement_rate_pct": 23.1,
       "avg_engagement_sec": 9.3,
       "key_events_30d": 7,
       "conversion_rate_pct": 0.25,
       "sessions_prev_30d": 1074,
-      "trend_30d_pct": 156.0
+      "trend_30d_pct": 156.2
     },
     {
       "channel": "other",
@@ -3280,9 +3280,9 @@
       "alert_type": "high_direct_share",
       "dispatch_id": null,
       "channel_expected": "linkedin,x,devto,coderlegion",
-      "direct_sessions_current": 2749,
+      "direct_sessions_current": 2752,
       "direct_sessions_baseline": 1074.0,
-      "spike_pct": 156.0,
+      "spike_pct": 156.2,
       "severity": "medium",
       "recommended_action": "Tráfico directo creció +156% (78.0% del total) mientras atribución social UTM es 5.2%. Auditar enlaces manuales en bio/comentarios."
     }
@@ -3291,10 +3291,10 @@
     "devto": {
       "platform": "devto",
       "status": "ok",
-      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
+      "last_synced_at": "2026-11-30T13:11:51.879792+00:00",
       "articles_count": 220,
       "matched_assets_count": 109,
-      "native_views": 10065,
+      "native_views": 10135,
       "native_reactions": 123,
       "native_comments": 34,
       "ga4_sessions_30d": 1,
@@ -3303,14 +3303,14 @@
     "coderlegion": {
       "platform": "coderlegion",
       "status": "ok",
-      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
+      "last_synced_at": "2026-11-30T13:11:51.879792+00:00",
       "articles_count": 4,
       "matched_assets_count": 4,
-      "native_views": 180,
+      "native_views": 183,
       "native_reactions": 0,
       "native_comments": 0,
       "ga4_sessions_30d": 41,
-      "ptr_pct": 22.78
+      "ptr_pct": 22.4
     },
     "linkedin_company": {
       "platform": "linkedin_company",
@@ -3345,12 +3345,12 @@
       "slug": "edsger_dijkstra",
       "title_es": "Edsger Dijkstra: Verificación Formal, el Algoritmo en un Café y su Veto al Vibe Coding",
       "platform": "devto",
-      "native_views": 940,
+      "native_views": 1010,
       "native_reactions": 0,
       "native_comments": 0,
       "ga4_sessions_30d": 0,
       "ptr_pct": 0.0,
-      "recommended_action": "Fuga de traspaso en devto (940 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`)."
+      "recommended_action": "Fuga de traspaso en devto (1,010 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`)."
     },
     {
       "asset_id": "ia_agents_part7",
@@ -3404,8 +3404,8 @@
   "canonical_shield_alerts": [],
   "silent_releases_count": 15,
   "net_external_traffic_summary": {
-    "total_gross_sessions_30d": 3525,
-    "direct_sessions_30d": 2749,
+    "total_gross_sessions_30d": 3528,
+    "direct_sessions_30d": 2752,
     "net_external_sessions_30d": 573,
     "noise_local_sessions_30d": 136,
     "noise_spam_sessions_30d": 67,

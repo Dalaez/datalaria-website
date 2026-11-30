@@ -1863,11 +1863,11 @@
     ]
   },
   "app_openweather_part3_ai_prediction": {
-    "ga4_views_30d": 5,
-    "ga4_users_30d": 5,
+    "ga4_views_30d": 6,
+    "ga4_users_30d": 6,
     "ga4_engagement_sec": 10.0,
     "ga4_views_es_30d": 2,
-    "ga4_views_en_30d": 3,
+    "ga4_views_en_30d": 4,
     "ga4_views_prev_30d": 7,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 93,
@@ -6384,11 +6384,11 @@
     ]
   },
   "flashcards": {
-    "ga4_views_30d": 14,
-    "ga4_users_30d": 6,
+    "ga4_views_30d": 15,
+    "ga4_users_30d": 7,
     "ga4_engagement_sec": 308.0,
     "ga4_views_es_30d": 11,
-    "ga4_views_en_30d": 3,
+    "ga4_views_en_30d": 4,
     "ga4_views_prev_30d": 1,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 5,
@@ -6428,11 +6428,11 @@
     ]
   },
   "flashcards-v2.1.0": {
-    "ga4_views_30d": 14,
-    "ga4_users_30d": 6,
+    "ga4_views_30d": 15,
+    "ga4_users_30d": 7,
     "ga4_engagement_sec": 308.0,
     "ga4_views_es_30d": 11,
-    "ga4_views_en_30d": 3,
+    "ga4_views_en_30d": 4,
     "ga4_views_prev_30d": 1,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 5,
@@ -6472,11 +6472,11 @@
     ]
   },
   "flashcards-v2.0.0": {
-    "ga4_views_30d": 14,
-    "ga4_users_30d": 6,
+    "ga4_views_30d": 15,
+    "ga4_users_30d": 7,
     "ga4_engagement_sec": 308.0,
     "ga4_views_es_30d": 11,
-    "ga4_views_en_30d": 3,
+    "ga4_views_en_30d": 4,
     "ga4_views_prev_30d": 1,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 5,
