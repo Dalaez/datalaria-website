@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-11-30T07:08:18Z",
+  "updated_at": "2026-11-30T07:28:03Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2322,6 +2322,16 @@
       "external_url": "https://coderlegion.com/posts/36696",
       "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
       "published_at_utc": "2026-11-30T06:57:03Z"
+    },
+    {
+      "asset_id": "operational-control-pmbok-quantitative-framework",
+      "slug": "control-operativo-pmbok-framework-cuantitativo",
+      "lang": "es",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7533069317987434496",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7533069317987434496/",
+      "canonical_url": "https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/",
+      "published_at_utc": "2026-11-30T07:28:03Z"
     }
   ]
 }
