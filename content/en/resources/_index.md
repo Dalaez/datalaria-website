@@ -848,12 +848,12 @@ Details ℹ️
 
       <article class="savings-tier-card">
         <div class="savings-tier-badge savings-badge-b2b">Teams &amp; PMOs</div>
-        <h3 class="savings-tier-name">Team / B2B License</h3>
-        <div class="savings-tier-price">99€ – 149€ <span>/ 5 to 20 seats</span></div>
+        <h3 class="savings-tier-name">Team License · Mega Bundle</h3>
+        <div class="savings-tier-price">99€ – 149€ <span>/ 5 to 20 users</span></div>
         <ul class="savings-tier-list">
-          <li>Shared internal use across your team or PMO</li>
-          <li>12 months of updates + VAT/VIES invoice</li>
-          <li>Applies to Mega Bundle or Software/AI Kits</li>
+          <li>Full Mega Bundle (13 kits) in 1 single .ZIP</li>
+          <li>PDF License Certificate + VAT/VIES &amp; PO invoice</li>
+          <li>No installation or macros · 12 months updates</li>
         </ul>
         <a href="#b2b-team-license" class="btn-kit-info savings-tier-btn">View Team Licenses ↓</a>
       </article>
@@ -863,15 +863,15 @@ Details ℹ️
   <!-- B2B TEAM / CORPORATE LICENSE TIER (99€ - 149€ · Direct form) -->
   <section class="b2b-license-banner" id="b2b-team-license" aria-labelledby="b2b-license-heading">
     <div class="b2b-license-content">
-      <span class="b2b-license-pill">🏢 Multi-Seat B2B Licenses · Zero Subscriptions</span>
-      <h2 id="b2b-license-heading">Rolling out Datalaria kits across your team, PMO, or consultancy?</h2>
+      <span class="b2b-license-pill">🏢 Multi-User B2B Licenses · One-Time Payment · Zero Setup</span>
+      <h2 id="b2b-license-heading">Using Datalaria kits across your team, PMO, or consultancy?</h2>
       <p>
-        Avoid fragmented expense reports and pass corporate IT security effortlessly (0 VBA macros). We offer a <strong>Team License (up to 5 seats · 99 €)</strong> and a <strong>Corporate License (up to 20 seats · 149 €)</strong> as a one-time payment with EU VAT/VIES invoicing, PO support, and 12 months of updates. Already bought a single pack? Your post-purchase email unlocks an exclusive <strong>20% upgrade credit</strong> toward Suites or the Mega Bundle.
+        Share the <strong>full Mega Bundle (13 kits)</strong> or our Software/AI Kits across your company's SharePoint, Teams, or Drive with zero IT friction (0 VBA macros). We deliver <strong>1 single .ZIP archive</strong> together with a <strong>B2B PDF License Certificate</strong>, EU VAT/VIES or PO invoicing, and 12 months of updates: <strong>Team License (up to 5 users · 99 €)</strong> or <strong>Corporate License (up to 20 users · 149 €)</strong> as a one-time payment (no subscriptions, no server installation). Already bought a single pack? Your post-purchase email unlocks an exclusive <strong>20% upgrade credit</strong>.
       </p>
       <div class="b2b-license-tiers-inline">
-        <div class="b2b-tier-chip"><strong>Team (5 seats):</strong> 99 € one-time</div>
-        <div class="b2b-tier-chip"><strong>Corporate / PMO (20 seats):</strong> 149 € one-time</div>
-        <div class="b2b-tier-chip"><strong>B2B Billing:</strong> VAT / VIES + PO</div>
+        <div class="b2b-tier-chip"><strong>Team · Mega Bundle (5 users):</strong> 99 € one-time</div>
+        <div class="b2b-tier-chip"><strong>Corporate / PMO (20 users):</strong> 149 € one-time</div>
+        <div class="b2b-tier-chip"><strong>Digital delivery:</strong> 1 .ZIP + PDF License + VAT/VIES &amp; PO</div>
       </div>
     </div>
     <div class="b2b-license-actions">
@@ -890,9 +890,9 @@ Details ℹ️
     </div>
     <div class="catalog-faq-list">
       <details class="catalog-faq-item">
-        <summary>What license comes with an individual purchase vs. a Team License (99 €–149 €)?</summary>
+        <summary>What license comes with an individual purchase and how does the Team License (99 €–149 €) work?</summary>
         <div class="catalog-faq-body">
-          <p>Each individual purchase (Kit, Suite, or 39 € Mega Bundle) grants a perpetual license for <strong>1 professional</strong> (you may present outputs to clients and executive boards). If you need to share editable source files internally with 2–5 colleagues, select the <strong>Team License (99 €)</strong>; for PMOs, departments, or consultancies up to 20 seats, select the <strong>Corporate License (149 €)</strong>.</p>
+          <p>Each individual purchase (Kit, Suite, or 39 € Mega Bundle) grants a perpetual license for <strong>1 professional</strong> (you may present outputs to clients and executive boards). If you want to share editable source files of the <strong>full Mega Bundle</strong> internally with 2–5 colleagues on your company SharePoint/Drive, choose the <strong>Team License (99 €)</strong>; for PMOs, departments, or consultancies up to 20 users, choose the <strong>Corporate License (149 €)</strong>. You receive <strong>1 single .ZIP package</strong>, a <strong>commercial PDF License Certificate</strong> issued to your company, and a deductible VAT/VIES invoice (no technical deployment or 1-on-1 setup required).</p>
         </div>
       </details>
       <details class="catalog-faq-item">
@@ -1370,7 +1370,7 @@ Details ℹ️
       "Safety Stock Model with customer service levels, stochastic demand and reorder points"
     ],
     "checkoutUrl": "https://datalaria.lemonsqueezy.com/checkout/buy/ee578b8e-29d6-4361-ba19-4b0b5abfd89a?embed=1",
-    "guideUrl": "",
+    "guideUrl": "/en/posts/operational-control-pmbok-quantitative-framework/",
     "previewImg": "/images/recursos/suite-03-preview-en.png"
   },
   "software": {

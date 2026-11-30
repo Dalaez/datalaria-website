@@ -848,12 +848,12 @@ Detalles ℹ️
 
       <article class="savings-tier-card">
         <div class="savings-tier-badge savings-badge-b2b">Equipos &amp; PMOs</div>
-        <h3 class="savings-tier-name">Licencia Equipo / B2B</h3>
-        <div class="savings-tier-price">99€ – 149€ <span>/ 5 a 20 asientos</span></div>
+        <h3 class="savings-tier-name">Licencia Equipo · Mega Bundle</h3>
+        <div class="savings-tier-price">99€ – 149€ <span>/ 5 a 20 usuarios</span></div>
         <ul class="savings-tier-list">
-          <li>Uso interno compartido en equipo o PMO</li>
-          <li>12 meses de actualizaciones + factura VIES</li>
-          <li>Aplica a Mega Bundle o Kits Software/IA</li>
+          <li>Mega Bundle completo (13 kits) en 1 solo .ZIP</li>
+          <li>Certificado PDF de licencia + factura VIES/PO</li>
+          <li>Sin instalación ni macros · 12 meses de updates</li>
         </ul>
         <a href="#b2b-team-license" class="btn-kit-info savings-tier-btn">Ver Licencias Equipo ↓</a>
       </article>
@@ -863,15 +863,15 @@ Detalles ℹ️
   <!-- TIER LICENCIA EQUIPO / CORPORATIVA B2B (99€ - 149€ · Formulario directo) -->
   <section class="b2b-license-banner" id="b2b-team-license" aria-labelledby="b2b-license-heading">
     <div class="b2b-license-content">
-      <span class="b2b-license-pill">🏢 Licencias Multi-Asiento B2B · Sin Suscripciones</span>
-      <h2 id="b2b-license-heading">¿Despliegas los kits en tu equipo, PMO o consultora?</h2>
+      <span class="b2b-license-pill">🏢 Licencias Multi-Usuario B2B · Pago Único · Sin Instalación</span>
+      <h2 id="b2b-license-heading">¿Vas a usar los kits con tu equipo, PMO o consultora?</h2>
       <p>
-        Evita compras fragmentadas y cumple con auditoría corporativa IT (0 macros VBA). Ofrecemos <strong>Licencia Equipo (hasta 5 usuarios · 99 €)</strong> y <strong>Licencia Corporativa (hasta 20 usuarios · 149 €)</strong> en pago único con factura VIES, orden de compra (PO) y 12 meses de actualizaciones. ¿Ya compraste un kit individual? Al recibir tu correo post-compra desbloqueas además un <strong>20% de crédito cross-sell</strong> hacia Suites o Mega Bundle.
+        Comparte el <strong>Mega Bundle completo (13 kits)</strong> o nuestros Kits Software/IA en el SharePoint, Teams o Drive de tu empresa sin bloqueos IT (0 macros VBA). Entregamos <strong>1 único archivo .ZIP</strong> acompañado de <strong>Certificado PDF de Licencia B2B</strong>, factura con IVA/VIES u orden de compra (PO) y 12 meses de actualizaciones: <strong>Licencia Equipo (hasta 5 usuarios · 99 €)</strong> o <strong>Licencia Corporativa (hasta 20 usuarios · 149 €)</strong> en pago único (sin suscripciones ni despliegue en servidores). ¿Ya compraste un kit individual? Tu correo post-compra incluye un <strong>20% de crédito cross-sell</strong>.
       </p>
       <div class="b2b-license-tiers-inline">
-        <div class="b2b-tier-chip"><strong>Equipo (5 asientos):</strong> 99 € pago único</div>
-        <div class="b2b-tier-chip"><strong>Corporativa / PMO (20 asientos):</strong> 149 € pago único</div>
-        <div class="b2b-tier-chip"><strong>Factura B2B:</strong> IVA / VIES + PO</div>
+        <div class="b2b-tier-chip"><strong>Equipo · Mega Bundle (5 usuarios):</strong> 99 € pago único</div>
+        <div class="b2b-tier-chip"><strong>Corporativa / PMO (20 usuarios):</strong> 149 € pago único</div>
+        <div class="b2b-tier-chip"><strong>Entrega digital:</strong> 1 .ZIP + Certificado PDF + Factura VIES/PO</div>
       </div>
     </div>
     <div class="b2b-license-actions">
@@ -890,9 +890,9 @@ Detalles ℹ️
     </div>
     <div class="catalog-faq-list">
       <details class="catalog-faq-item">
-        <summary>¿Qué licencia incluye cada compra individual y cuándo necesito Licencia Equipo (99 €–149 €)?</summary>
+        <summary>¿Qué licencia incluye cada compra individual y cómo funciona la Licencia Equipo (99 €–149 €)?</summary>
         <div class="catalog-faq-body">
-          <p>Cada compra individual (Kit, Suite o Mega Bundle 39 €) otorga licencia perpetua para <strong>1 profesional</strong> (puedes usar los resultados en clientes o comités directivos). Si necesitas compartir los archivos editables internamente con 2–5 compañeros, elige la <strong>Licencia Equipo (99 €)</strong>; para PMOs, áreas completas o consultoras de hasta 20 personas, la <strong>Licencia Corporativa (149 €)</strong>.</p>
+          <p>Cada compra individual (Kit, Suite o Mega Bundle 39 €) otorga licencia perpetua para <strong>1 profesional</strong> (puedes presentar los resultados ante clientes o comités directivos). Si quieres compartir los archivos editables del <strong>Mega Bundle completo</strong> internamente con 2–5 compañeros en vuestro SharePoint/Drive, elige la <strong>Licencia Equipo (99 €)</strong>; para PMOs, áreas completas o consultoras de hasta 20 personas, la <strong>Licencia Corporativa (149 €)</strong>. Recibirás <strong>1 único paquete .ZIP</strong>, un <strong>Certificado PDF de licencia comercial</strong> a nombre de tu empresa y factura deducible IVA/VIES (sin instalación técnica ni soporte 1-a-1).</p>
         </div>
       </details>
       <details class="catalog-faq-item">
@@ -1370,7 +1370,7 @@ Detalles ℹ️
       "Modelo de Stock de Seguridad con nivel de servicio, demanda estocástica y punto de pedido"
     ],
     "checkoutUrl": "https://datalaria.lemonsqueezy.com/checkout/buy/ee578b8e-29d6-4361-ba19-4b0b5abfd89a?embed=1",
-    "guideUrl": "",
+    "guideUrl": "/es/posts/control-operativo-pmbok-framework-cuantitativo/",
     "previewImg": "/images/recursos/suite-03-preview-es.png"
   },
   "software": {
