@@ -1,0 +1,81 @@
+es:
+  x:
+    hook: 'Gestionar proyectos con Gantt estáticos, RACI decorativos y stock a ojo destruye el margen operativo: así conectamos 5 motores PMBOK e industriales en un sistema cuantitativo.'
+    thread:
+    - '1/5 La paradoja de operaciones es universal: planes estratégicos brillantes que colapsan al aterrizar por culpa de estimaciones deterministas y silos entre equipos, finanzas y almacén.'
+    - '2/5 Pilar 1 y 2 (Gobernanza y Prevención): RACI cuantitativa con unicidad estricta de Accountable (ΣA=1) y saturación de FTEs, acoplada a matriz AMFE AIAG-VDA con NPR = S × O × D y CER.'
+    - '3/5 Pilar 3 y 4 (Plazos y Finanzas): PERT estocástico de 3 puntos (Distribución Beta + CLT) para dimensionar buffers Z-Score al 95 %, y EVM Curva S (CPI, SPI, EAC) para detectar sobrecostes antes del cierre.'
+    - '4/5 Pilar 5 (Capital Circulante): Stock de Seguridad APICS con doble variabilidad de demanda y Lead Time: SS = Z·√(L·σ_d² + d²·σ_L²), liberando liquidez sin sufrir roturas.'
+    - '5/5 Guía metodológica completa del Framework Operativo de 5 Pilares (Suite 03): https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/'
+    hashtags:
+    - Operaciones
+    - PMBOK
+    - SupplyChain
+    - PMO
+    web_intent_url: https://x.com/intent/tweet?text=Gestionar+proyectos+con+Gantt+est%C3%A1ticos%2C+RACI+decorativos+y+stock+a+ojo+destruye+el+margen+operativo%3A+as%C3%AD+conectamos+5+motores+PMBOK+e+industriales+en+un+sistema+cuantitativo.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fcontrol-operativo-pmbok-framework-cuantitativo%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dcontrol-operativo-pmbok-framework-cuantitativo%26utm_content%3Des_thread&hashtags=Operaciones%2CPMBOK%2CSupplyChain%2CPMO
+  linkedin:
+    text: 'La mayoría de proyectos estratégicos no fracasan por falta de visión: se gripan en la ejecución diaria por gestionar operaciones con herramientas cualitativas y desconectadas.
+
+
+      Un informe contable dice que vas al 50 % de gasto y 50 % de plazo, pero oculta que solo has completado el 30 % del avance físico real.
+
+
+      Cinco pilares matemáticos que unificamos en el nuevo Framework Operativo de Suite 03: 👇
+
+
+      ⚙️ RACI Cuantitativa & AMFE: unicidad de Accountable (ΣA=1), saturación de FTEs y prioridad de riesgo NPR (ISO 31000 / AIAG-VDA).
+
+
+      📊 PERT Estocástico & EVM Curva S: buffers probabilísticos con Z-Score y previsión EAC = BAC / CPI antes de agotar la caja.
+
+
+      📦 Stock de Seguridad & ROP dinámico: doble variabilidad demanda/plazo para liberar capital circulante sin roturas de línea.
+
+
+      📖 Lee la guía metodológica completa (Suite 03 Control Operativo): https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/
+
+
+      💬 ¿Cuál de estos cinco pilares (gobernanza, riesgos, plazos, EVM o inventario) sufre más fricción hoy en tu operativa?'
+    hashtags:
+    - ControlOperativo
+    - PMBOK
+    - SupplyChain
+    - PMO
+    - OperationsManagement
+  newsletter:
+    archetype: direct_framework
+    subject: '5 pilares cuantitativos para gobernar plazos, costes y stock sin macros VBA'
+    preheader: 'Cómo conectar RACI, AMFE, PERT, EVM Curva S y Stock de Seguridad en un motor operativo unificado (Suite 03).'
+    hook_paragraphs:
+    - 'Casi todos los comités de operaciones sufren la misma fractura: planes ambiciosos que encallan por fechas deterministas, RACI decorativos donde nadie firma y presupuestos ciegos al avance físico.'
+    - 'En esta guía maestra conectamos los cinco estándares internacionales (PMBOK 7, AIAG-VDA, ANSI/EIA-748 y APICS) en un circuito cerrado auditado con Excel nativo, decks 16:9 y guías PDF.'
+    insights_60s:
+    - 'Gobernanza y Prevención: unicidad de Accountable (ΣA=1) con mapa de saturación FTE y AMFE cuantitativo (NPR + ratio CER coste-efectividad).'
+    - 'Certidumbre de Plazos y Finanzas: agregación PERT en ruta crítica (CLT + Z-Score) conectada a la Curva S de Valor Ganado (CPI, SPI, EAC).'
+    - 'Liquidez en Almacén: dimensionamiento APICS de doble variabilidad que en el caso industrial libera +233.750 € de capital circulante.'
+    secondary_cta_label: 'Explorar Suite 03 Control Operativo (22 €)'
+    secondary_cta_url: https://datalaria.com/es/recursos/?utm_source=newsletter&utm_medium=email&utm_campaign=suite03-launch#suite-03
+    ps_referral_text: 'Si trabajas con directores de PMO, compras o supply chain, reenvíales esta arquitectura de 5 pilares.'
+  devto:
+    enabled: true
+    title: 'Control Operativo y PMBOK Cuantitativo: El Framework de 5 Pilares para Operaciones'
+    description: 'Cómo conectar Matriz RACI cuantitativa, AMFE/FMEA, PERT estocástico, EVM Curva S y Stock de Seguridad APICS en un sistema operativo auditable.'
+    tags:
+    - operations
+    - projectmanagement
+    - supplychain
+    - analytics
+    canonical_url: https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/
+    published: true
+  coderlegion:
+    enabled: false
+    title: 'Control Operativo y PMBOK Cuantitativo: El Framework de 5 Pilares para Operaciones'
+    description: 'Cómo conectar Matriz RACI cuantitativa, AMFE/FMEA, PERT estocástico, EVM Curva S y Stock de Seguridad APICS en un sistema operativo auditable.'
+    tags:
+    - operations
+    - projectmanagement
+    - supplychain
+    - analytics
+    canonical_url: https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/
+    published: true
+    category: 2

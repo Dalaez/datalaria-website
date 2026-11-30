@@ -1,0 +1,81 @@
+en:
+  x:
+    hook: 'Static Gantt charts, ornamental RACI tables, and rule-of-thumb buffers silently erode operating margin. Here is how we unified 5 PMBOK and APICS engines into one closed loop.'
+    thread:
+    - '1/5 Most strategic plans stall in execution because teams manage governance, risk, schedules, project financials, and inventory in disconnected qualitative spreadsheets.'
+    - '2/5 Pillars 1 & 2 (Governance & Reliability): Quantitative RACI enforcing single Accountable (ΣA=1) and FTE saturation, paired with AIAG-VDA FMEA (RPN = S × O × D and control CER).'
+    - '3/5 Pillars 3 & 4 (Schedule & Financials): Stochastic 3-point PERT (Beta + CLT) for 95% Z-score project buffers, feeding ANSI/EIA-748 EVM S-Curves (CPI, SPI, EAC).'
+    - '4/5 Pillar 5 (Working Capital): Dual-volatility APICS Safety Stock & ROP: SS = Z·√(L·σ_d² + d²·σ_L²), cutting dormant warehouse capital while preventing line stockouts.'
+    - '5/5 Read the full 5-pillar methodological hub for COOs and PMO leaders (Suite 03): https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/'
+    hashtags:
+    - Operations
+    - PMBOK
+    - SupplyChain
+    - PMO
+    web_intent_url: https://x.com/intent/tweet?text=Static+Gantt+charts%2C+ornamental+RACI+tables%2C+and+rule-of-thumb+buffers+silently+erode+operating+margin.+Here+is+how+we+unified+5+PMBOK+and+APICS+engines+into+one+closed+loop.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Foperational-control-pmbok-quantitative-framework%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Doperational-control-pmbok-quantitative-framework%26utm_content%3Den_thread&hashtags=Operations%2CPMBOK%2CSupplyChain%2CPMO
+  linkedin:
+    text: 'Strategic initiatives rarely fail in the boardroom—they stall in frontline execution because organizations run operations on disconnected, qualitative spreadsheets.
+
+
+      Accrual accounting can report 50% budget spent at 50% timeline while physical earned value lags at 30%.
+
+
+      Here is the 5-Pillar Quantitative Operational Engine we codified for COOs and PMO leaders (Suite 03): 👇
+
+
+      ⚙️ Quantitative RACI & AIAG-VDA FMEA: enforce single Accountability (ΣA=1), spot >105% FTE bottlenecks, and rank failure modes by RPN and CER.
+
+
+      📊 Stochastic PERT & EVM S-Curve: replace deterministic deadlines with Beta Z-score buffers and early EAC = BAC / CPI overrun alerts.
+
+
+      📦 Dynamic Safety Stock & ROP: model demand and lead-time variance jointly to release trapped working capital without stockouts.
+
+
+      📖 Read the complete 5-pillar framework guide: https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/
+
+
+      💬 Which of the five pillars (governance, FMEA, schedule buffers, EVM, or inventory) causes the biggest execution bottleneck in your team?'
+    hashtags:
+    - OperationalControl
+    - PMBOK
+    - SupplyChain
+    - PMO
+    - ProjectManagement
+  newsletter:
+    archetype: direct_framework
+    subject: '5 quantitative pillars to govern schedules, capex, and safety stock'
+    preheader: 'Unify RACI workload balancing, AIAG-VDA FMEA, 3-point PERT, EVM S-Curves, and dynamic ROP in one zero-VBA engine.'
+    hook_paragraphs:
+    - 'Almost every operations committee hits the same wall: single-point schedules devoured by Parkinson Law, diffused RACI ownership, and budgets blind to real physical progress.'
+    - 'In this master guide we connect PMI PMBOK 7th Edition, AIAG-VDA FMEA, ANSI/EIA-748 EVM, and APICS Safety Stock into one closed-loop operational control system.'
+    insights_60s:
+    - 'Governance & Risk: single-Accountable RACI checksums (ΣA=1) with FTE saturation bands plus FMEA RPN and Cost-Effectiveness Ratio (CER).'
+    - 'Schedule & Financial Control: Central Limit Theorem PERT buffers (Z-score) linked to EVM CPI/SPI efficiency and stochastic EAC closeout forecasts.'
+    - 'Working Capital Release: dual-volatility Safety Stock & ROP sizing demonstrated in an industrial case releasing +$233,750 in cash flow.'
+    secondary_cta_label: 'Explore Suite 03 Operations Control (22 €)'
+    secondary_cta_url: https://datalaria.com/en/resources/?utm_source=newsletter&utm_medium=email&utm_campaign=suite03-launch#suite-03
+    ps_referral_text: 'Know a COO, PMO lead, or supply chain director battling silent overruns? Forward this 5-pillar blueprint.'
+  devto:
+    enabled: true
+    title: 'Quantitative Operational Control & PMBOK: The 5-Pillar Framework for COOs'
+    description: 'How to unify Quantitative RACI, AIAG-VDA FMEA, Stochastic 3-Point PERT, EVM S-Curves, and Dynamic Safety Stock into a single zero-VBA operational engine.'
+    tags:
+    - operations
+    - projectmanagement
+    - supplychain
+    - analytics
+    canonical_url: https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/
+    published: true
+  coderlegion:
+    enabled: true
+    title: 'Quantitative Operational Control & PMBOK: The 5-Pillar Framework for COOs'
+    description: 'Unifying Quantitative RACI, AIAG-VDA FMEA, Stochastic 3-Point PERT, EVM S-Curves, and Dynamic Safety Stock into a single audited operational control engine.'
+    tags:
+    - operations
+    - projectmanagement
+    - supplychain
+    - analytics
+    canonical_url: https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/
+    published: true
+    category: 2

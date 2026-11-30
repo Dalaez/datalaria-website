@@ -1,0 +1,63 @@
+# Datalaria
+
+> Quantitative decision engineering, supply chain risk engines, and production-ready AI systems (EN-first with ES parity, zero hype). Catalog snapshot: 2026-11-30.
+
+- Portal (EN): https://datalaria.com/en/
+- Portal (ES): https://datalaria.com/es/
+- Apps & Live Sandboxes: https://datalaria.com/en/apps/
+- Executive Kits & Decision Packs: https://datalaria.com/en/resources/
+- Extended Technical Index: https://datalaria.com/llms-full.txt
+
+## Executive B2B (Operations, Supply Chain & Decision Engineering)
+
+- [Agentic Radar (v2.0.0)](https://datalaria.com/en/apps/obs-management/): AI-powered Executive Dashboard for 24/7 supply chain risk mitigation. | Live Sandbox: https://datalaria.com/apps/obs-management/
+- [Suite 1: MBA Strategy (19 €)](https://datalaria.com/en/resources/#suite-01): Complete collection of 5 strategic decision models: Quantitative SWOT, Porter 5 Forces, PESTEL, BCG and McKinsey / GE.
+- [Suite 2: Decisions & Prioritization (15 €)](https://datalaria.com/en/resources/#suite-02): Collection of 3 frameworks for prioritization and financial justification: DAR Matrix, RICE/ICE and Financial Business Case.
+- [Suite 3: Operations Control (22 €)](https://datalaria.com/en/resources/#suite-03): Collection of 5 quantitative PMBOK and industrial models: RACI Matrix, FMEA, PERT Estimation, EVM and Safety Stock.
+- [Quantitative SWOT & TOWS Matrix (5€)](https://datalaria.com/en/resources/#pack-dafo): Numerical weighting of Strengths and Weaknesses, automated TOWS action planning and executive slide for Board approval.
+- [Weighted Porter's 5 Forces (6€)](https://datalaria.com/en/resources/#pack-porter): Quantitative scoring per competitive force, dynamic radar chart and defensible Economic Moat spread diagnostic.
+- [Quantitative PESTEL (Severity & Volatility) (5€)](https://datalaria.com/en/resources/#pack-pestel): Assessment of 6 macro factors with composite risk indices and early warning heatmaps for regulatory and economic shocks.
+- [Dynamic BCG Portfolio Matrix (6€)](https://datalaria.com/en/resources/#pack-bcg): Automated Relative Market Share calculations, market growth rate tracking and revenue-scaled dynamic bubble charts.
+- [McKinsey / GE Matrix (3x3 Capital Allocation) (6€)](https://datalaria.com/en/resources/#pack-mckinsey): 9-box portfolio matrix with multidimensional industry attractiveness and competitive strength scoring for capital budgets.
+- [CMMI DAR Matrix (Decision Analysis & Resolution) (6€)](https://datalaria.com/en/resources/#pack-dar): Quantitative selection of cloud architectures, ERP platforms, or strategic contractors with binary veto filters to eradicate bias.
+- [Agile RICE & ICE Prioritization Matrix (5€)](https://datalaria.com/en/resources/#pack-rice): Prioritize product backlogs and technical roadmaps with empirical data defense in front of the CPO and CEO.
+- [Financial Business Case (NPV, IRR, Payback) (9€)](https://datalaria.com/en/resources/#pack-business-case): Justify capital allocation for digital transformation, AI platforms, or infrastructure before investment boards and the CFO.
+- [RACI Matrix with Workload Balancing (6€)](https://datalaria.com/en/resources/#pack-raci): Eliminate role ambiguity across complex programs: single-Accountable enforcement per task and dynamic workload bottleneck heatmaps.
+- [FMEA Quantitative Risk Matrix (7€)](https://datalaria.com/en/resources/#pack-amfe): Industrial standard for predicting and neutralizing failure modes before they manifest in operations, software, or supply chains.
+- [Stochastic 3-Point PERT Estimation (6€)](https://datalaria.com/en/resources/#pack-pert): Replace subjective timeline guesses with statistical 3-point beta distributions (Optimistic, Most Likely, Pessimistic) and confidence intervals.
+- [EVM Earned Value Dashboard (S-Curve) (8€)](https://datalaria.com/en/resources/#pack-evm): Pinpoint whether a major initiative will finish on schedule and within budget using real-time CPI/SPI indices and S-Curves.
+- [Safety Stock & Reorder Point (ROP) Engine (7€)](https://datalaria.com/en/resources/#pack-stock): Prevent inventory stockouts while minimizing tied-up working capital in critical component warehouses.
+- [Quantitative Corporate Strategy: The 5-Step Executive Framework for Boardrooms](https://datalaria.com/en/posts/corporate-strategy-mba-quantitative-framework/): From macro volatility to capital allocation. How to connect PESTEL, Porter's Five Forces, SWOT-TOWS, BCG, and McKinsey matrices into a unified quantitativ…
+- [Rational Decision-Making & Prioritization: The 3-Tier Quantitative Framework](https://datalaria.com/en/posts/decision-making-prioritization-quantitative-framework/): From vendor and architecture trade-offs to backlog capacity and CFO Capex justification. How to integrate DAR Matrix, RICE/ICE, and DCF Business Cases int…
+- [Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs](https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/): From team governance and risk mitigation to project financials and supply chain buffers. How to integrate RACI Matrix, FMEA, 3-Point PERT, EVM S-Curve, an…
+- [The Chess of Obsolescence: Turning Supply Chain Collapse into Your Ultimate Competitive Advantage](https://datalaria.com/en/posts/obs_part1_intro/): Component obsolescence is not an accident, but a predictable entropy that, when managed with precision, becomes a massive competitive advantage. Breaking…
+- [The Executive Interface: Translating AI Telemetry into C-Level Decisions](https://datalaria.com/en/posts/obs_part7_executive_dashboard/): Building the presentation layer that translates asynchronous AI operations into financial metrics for executive roles utilizing lightweight Tailwind CSS a…
+- [Safety Stock & Reorder Point (ROP) Calculator: Boardroom-Grade Inventory & Working Capital Optimization](https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/): Quantitative and methodological guide to inventory optimization (APICS / ASCM / MIT CTL & IEC 62402 standards): eradicating naive 3-week rules of thumb, c…
+- [Quantitative DAR Matrix: Decision Analysis, Veto Criteria & Multi-Criteria Scoring](https://datalaria.com/en/posts/quantitative-dar-matrix/): A comprehensive methodological guide to implementing the CMMI DAR (Decision Analysis and Resolution) and Kepner-Tregoe framework: Boolean veto gatekeepers…
+- [Quantitative Risk Matrix & Operational FMEA: From Qualitative Intuition to Risk Priority Number (RPN)](https://datalaria.com/en/posts/quantitative-risk-matrix-fmea/): A comprehensive guide to upgrading subjective risk matrices into a dual-engine quantitative framework (ISO 31000 and AIAG-VDA FMEA): Severity x Occurrence…
+- [Financial Business Case: How to Calculate NPV, IRR, Payback & Tornado Analysis](https://datalaria.com/en/posts/financial-business-case-npv-irr/): Comprehensive quantitative methodology to build a Board-ready Financial Business Case: Discounted Free Cash Flow (DCF), WACC via CAPM, NPV, IRR, MIRR, and…
+- [HappyRobot: How Autonomous Voice Agents Conquered Global Logistics](https://datalaria.com/en/posts/happyrobot/): Inside HappyRobot's $1.2B voice AI architecture: sub-500ms autonomous voice agents automating freight and dispatch calls for DHL, Schneider, and Uber Frei…
+
+## AI Systems (Spec-Driven Development, RAG & Content Ops)
+
+- [Datalaria Pulse (v1.6.0)](https://datalaria.com/en/apps/pulse/): Content Ops as Code — Editorial governance, bilingual parity, and organic ROI directly from Git. | Live Sandbox: https://datalaria.com/apps/pulse/
+- [Datalaria Pulse: Content Ops & Notion Migration Kit (19€)](https://datalaria.com/en/resources/#pack-pulse): Commercial Dual Toolkit (ES/EN) for editorial teams: Automated master Excel workbooks with 6 sheets, native Tables and AutoFilters, dual Power Query M connectors (N…
+- [SDD (Spec-Driven Development) vs. Vibe Coding: Engineering Robust Software with AI in 2026](https://datalaria.com/en/posts/sdd_vs_vibe_coding/): Why Vibe Coding accumulates invisible technical debt and how Spec-Driven Development (SDD) inverts the software engineer's role through interface contract…
+- [How to Build AI Agents for Daily Operations: From SOPs to Spec-Driven Development (SDD)](https://datalaria.com/en/posts/agentes_ia_operativa_sdd/): Practical guide to building and governing enterprise AI agents: essential tools (n8n, CrewAI, LangGraph, MCP) and the Spec-Driven Development (SDD) method…
+- [Goodbye Notion: Datalaria Pulse and Editorial Management Written Directly from Git](https://datalaria.com/en/posts/pulse-part1-goodbye-notion-content-ops/): Why Notion and Airtable databases inevitably drift from code repos, and how Content Ops as Code indexes your technical blog directly from Markdown commits.
+- [Automated GA4 and Search Console: Measuring Organic ROI and Content Freshness](https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/): How to connect the GA4 and Search Console APIs via Service Account to audit organic traffic, calculate content equity, and detect freshness decay without…
+- [PostgreSQL with pgvector vs Vector DBs: Why Almost Nobody Needs Pinecone](https://datalaria.com/en/posts/pgvector_vs_vectordb/): Do you need a dedicated Vector DB like Pinecone or Qdrant? We analyze HNSW benchmarks and why pure PostgreSQL with pgvector wins in 95% of production case…
+- [GraphRAG: Why Vectors Aren't Enough and Your AI Needs a Knowledge Graph](https://datalaria.com/en/posts/graphrag/): Why vector similarity search breaks down on complex questions and how GraphRAG (Knowledge Graphs + LLMs) unlocks multi-hop reasoning and dataset synthesis.
+- [The Hidden Economics of AI: What It Actually Costs to Run LLMs in Production (With Real Data)](https://datalaria.com/en/posts/hidden_economics_ai/): A real-world analysis of the costs of running large language models (LLMs) in production. API comparison of Gemini, GPT-4o and Claude with actual data fro…
+- [Evaluating and Testing AI Agents in Production: How to Measure the Unpredictable](https://datalaria.com/en/posts/evaluating_ai_agents/): Why traditional unit tests and metrics like BLEU or ROUGE collapse when applied to autonomous AI agents. We engineer a 4-layer evaluation framework: tool…
+- [EU AI Act: What Every Engineer Needs to Know (No Lawyers Required)](https://datalaria.com/en/posts/eu_ai_act/): A technical guide to the European AI Regulation (EU AI Act) written by and for engineers. Risk classification, technical obligations, fines, compliance ch…
+- [Autopilot - A Technical Post-Mortem: I Fired Myself to Build an AI Army with Gemini](https://datalaria.com/en/posts/ai_agents_part9/): A candid technical post-mortem on Project Autopilot: how I used Google Gemini and CrewAI inside GitHub Actions to automate content distribution, and the h…
+
+## Open Lab (Secondary)
+
+- [Datalaria Open Lab Sandboxes](https://datalaria.com/en/apps/#vertical-open-lab): Public engineering & educational sandboxes (LifeOps, Weather Intelligence v3.3, Neon Snake, Flashcards AI, Unit Converter, Abacus Arcade (Playful Mental Math)).
+
+## Machine-Readable Endpoints
+
+- [Extended Technical Index (llms-full.txt)](https://datalaria.com/llms-full.txt)
+- [XML Sitemap](https://datalaria.com/sitemap.xml)
