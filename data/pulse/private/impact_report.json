@@ -1,13 +1,13 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-30T07:08:19.152641Z",
+  "generated_at": "2026-11-30T11:06:16.879964Z",
   "visibility": "private",
   "total_published_posts": 114,
   "total_scheduled_posts": 9,
-  "total_30d_post_views": 2294,
+  "total_30d_post_views": 2301,
   "median_post_views": 8.5,
   "p75_post_views": 22.0,
-  "monthly_growth_yoy_pct": 3075.0,
+  "monthly_growth_yoy_pct": 3089.5,
   "total_30d_gsc_clicks": 146,
   "total_30d_gsc_impressions": 25180,
   "gsc_clicks_prev_30d": 69,
@@ -22,13 +22,13 @@
     {
       "category": "Estrategia y Operaciones",
       "published_posts": 19,
-      "total_views_30d": 690,
-      "avg_views_per_post": 36.3,
-      "total_users_30d": 288,
-      "avg_engagement_sec": 18.6,
+      "total_views_30d": 694,
+      "avg_views_per_post": 36.5,
+      "total_users_30d": 292,
+      "avg_engagement_sec": 18.3,
       "monetized_posts": 17,
       "monetization_coverage_pct": 89.5,
-      "editorial_roi_score": 78.6,
+      "editorial_roi_score": 78.5,
       "social_traction_score": 49.8,
       "total_gsc_impressions_30d": 1941,
       "total_gsc_clicks_30d": 13,
@@ -38,25 +38,25 @@
     {
       "category": "Pioneros y Referentes",
       "published_posts": 14,
-      "total_views_30d": 359,
-      "avg_views_per_post": 25.6,
-      "total_users_30d": 273,
-      "avg_engagement_sec": 27.5,
+      "total_views_30d": 361,
+      "avg_views_per_post": 25.8,
+      "total_users_30d": 274,
+      "avg_engagement_sec": 27.8,
       "monetized_posts": 9,
       "monetization_coverage_pct": 64.3,
-      "editorial_roi_score": 66.9,
-      "social_traction_score": 16.7,
+      "editorial_roi_score": 67.2,
+      "social_traction_score": 16.3,
       "total_gsc_impressions_30d": 9926,
       "total_gsc_clicks_30d": 51,
       "avg_gsc_ctr_pct": 0.51,
-      "en_traffic_share_pct": 57.1
+      "en_traffic_share_pct": 56.8
     },
     {
       "category": "IA, Ingeniería y Proyectos",
       "published_posts": 55,
-      "total_views_30d": 916,
+      "total_views_30d": 917,
       "avg_views_per_post": 16.7,
-      "total_users_30d": 447,
+      "total_users_30d": 448,
       "avg_engagement_sec": 19.7,
       "monetized_posts": 30,
       "monetization_coverage_pct": 54.5,
@@ -233,9 +233,9 @@
       "title_es": "Claude Shannon: El Hombre que Convirtió el Mundo en Bits y Definió el Futuro de la IA",
       "title_en": "Claude Shannon: The Man Who Turned the World into Bits and Defined the Future of AI",
       "category": "Pioneros y Referentes",
-      "ga4_views_30d": 28,
-      "ga4_users_30d": 22,
-      "avg_engagement_sec": 24.7,
+      "ga4_views_30d": 30,
+      "ga4_users_30d": 23,
+      "avg_engagement_sec": 28.0,
       "gsc_impressions_30d": 1148,
       "gsc_avg_position": 12.9,
       "gsc_ctr_pct": 0.7,
@@ -422,9 +422,9 @@
       "title_es": "Matriz RACI Cuantitativa: Balance de Carga Operativa, Unicidad de Accountable y Detección de Cuellos de Botella",
       "title_en": "Quantitative RACI Matrix: Operational Workload Balancing, Single Accountability & Bottleneck Detection",
       "category": "Estrategia y Operaciones",
-      "ga4_views_30d": 41,
-      "ga4_users_30d": 15,
-      "avg_engagement_sec": 20.4,
+      "ga4_views_30d": 42,
+      "ga4_users_30d": 16,
+      "avg_engagement_sec": 19.1,
       "gsc_impressions_30d": 28,
       "gsc_avg_position": 7.9,
       "gsc_ctr_pct": 0.0,
@@ -433,7 +433,7 @@
         "Longitud de título no óptima (111 caracteres; ideal: 35-95)"
       ],
       "opportunity_type": "serp_snippet_truncation",
-      "priority_score": 30.5,
+      "priority_score": 31.0,
       "recommended_title_es": "Matriz RACI Cuantitativa: Balance de Carga Operativa, Unicidad de Accountable y Detección de",
       "recommended_title_en": "Quantitative RACI Matrix: Operational Workload Balancing, Single Accountability & Bottleneck",
       "recommended_desc_es": "Guía metodológica y cuantitativa para transformar la matriz RACI tradicional en un motor dinámico de control operativo: principio de Accountable único, cálculo de saturación por rol, semáforos de riesgo de burnout y plan de rebalanceo C-Level.",
@@ -1032,6 +1032,29 @@
       "top_query": "datalaria.com"
     },
     {
+      "id": "operational-control-pmbok-quantitative-framework",
+      "slug": "control-operativo-pmbok-framework-cuantitativo",
+      "title_es": "Control Operativo & PMBOK Cuantitativo: El Framework Integral de 5 Pilares para Directores de Operaciones",
+      "title_en": "Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs",
+      "category": "Estrategia y Operaciones",
+      "ga4_views_30d": 22,
+      "ga4_users_30d": 3,
+      "avg_engagement_sec": 276.0,
+      "gsc_impressions_30d": 0,
+      "gsc_avg_position": 0.0,
+      "gsc_ctr_pct": 0.0,
+      "seo_score": 80,
+      "seo_issues": [
+        "Longitud de título no óptima (105 caracteres; ideal: 35-95)"
+      ],
+      "opportunity_type": "serp_snippet_truncation",
+      "priority_score": 21.0,
+      "recommended_title_es": "Control Operativo & PMBOK Cuantitativo: El Framework Integral de 5 Pilares para Directores de",
+      "recommended_title_en": "Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs",
+      "recommended_desc_es": "De la gobernanza de personas al control de costes y la cadena de suministro. Guía metodológica para conectar la Matriz RACI, AMFE/FMEA, Estimación PERT, EVM Curva S y Stock de Seguridad en un sistema unificado de ejecución.",
+      "top_query": null
+    },
+    {
       "id": "multiverse_computing",
       "slug": "multiverse_computing",
       "title_es": "Multiverse Computing: La Startup Española que Comprime la IA con Física Cuántica",
@@ -1051,29 +1074,6 @@
       "recommended_title_en": "Multiverse Computing: The Spanish Startup Compressing AI with Quantum Physics",
       "recommended_desc_es": "Análisis estratégico de Multiverse Computing, la startup española que aplica matemáticas de física cuántica (Redes de Tensores) para comprimir modelos LLM en hardware clásico y reducir costes.",
       "top_query": "multiverse computing"
-    },
-    {
-      "id": "operational-control-pmbok-quantitative-framework",
-      "slug": "control-operativo-pmbok-framework-cuantitativo",
-      "title_es": "Control Operativo & PMBOK Cuantitativo: El Framework Integral de 5 Pilares para Directores de Operaciones",
-      "title_en": "Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs",
-      "category": "Estrategia y Operaciones",
-      "ga4_views_30d": 20,
-      "ga4_users_30d": 1,
-      "avg_engagement_sec": 828.0,
-      "gsc_impressions_30d": 0,
-      "gsc_avg_position": 0.0,
-      "gsc_ctr_pct": 0.0,
-      "seo_score": 80,
-      "seo_issues": [
-        "Longitud de título no óptima (105 caracteres; ideal: 35-95)"
-      ],
-      "opportunity_type": "serp_snippet_truncation",
-      "priority_score": 20.0,
-      "recommended_title_es": "Control Operativo & PMBOK Cuantitativo: El Framework Integral de 5 Pilares para Directores de",
-      "recommended_title_en": "Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs",
-      "recommended_desc_es": "De la gobernanza de personas al control de costes y la cadena de suministro. Guía metodológica para conectar la Matriz RACI, AMFE/FMEA, Estimación PERT, EVM Curva S y Stock de Seguridad en un sistema unificado de ejecución.",
-      "top_query": null
     },
     {
       "id": "app_openweather_part2_frontend",
@@ -1410,9 +1410,9 @@
       "title_es": "Calculadora de Stock de Seguridad & ROP: Optimización de Inventario y Working Capital de Grado Consejo de Administración",
       "title_en": "Safety Stock & Reorder Point (ROP) Calculator: Boardroom-Grade Inventory & Working Capital Optimization",
       "category": "Estrategia y Operaciones",
-      "ga4_views_30d": 92,
-      "ga4_users_30d": 7,
-      "avg_engagement_sec": 31.4,
+      "ga4_views_30d": 93,
+      "ga4_users_30d": 8,
+      "avg_engagement_sec": 27.5,
       "gsc_impressions_30d": 79,
       "gsc_avg_position": 18.3,
       "gsc_ctr_pct": 0.0,
@@ -1934,8 +1934,8 @@
       "seo_demand_score": 88.0,
       "monetization_fit_score": 95.0,
       "ecosystem_synergy_score": 91.0,
-      "social_traction_score": 16.7,
-      "editorial_roi_score": 80.0,
+      "social_traction_score": 16.3,
+      "editorial_roi_score": 79.9,
       "rationale_es": "Ranking #1 Pioneros y Referentes (Mercator/E02). Conexión directa con Suite 3 (PERT/EVM/Stock) y pack-obs."
     },
     {
@@ -1947,8 +1947,8 @@
       "seo_demand_score": 86.0,
       "monetization_fit_score": 92.0,
       "ecosystem_synergy_score": 94.0,
-      "social_traction_score": 16.7,
-      "editorial_roi_score": 79.0,
+      "social_traction_score": 16.3,
+      "editorial_roi_score": 78.9,
       "rationale_es": "Ranking #2 Pioneros y Referentes (Mercator/E02). Caballo de Troya editorial ideal para el sábado previo al lanzamiento de Datalaria Helix (19 Ene)."
     },
     {
@@ -1973,8 +1973,8 @@
       "seo_demand_score": 95.0,
       "monetization_fit_score": 86.0,
       "ecosystem_synergy_score": 80.0,
-      "social_traction_score": 16.7,
-      "editorial_roi_score": 77.6,
+      "social_traction_score": 16.3,
+      "editorial_roi_score": 77.5,
       "rationale_es": "Ranking #3 Pioneros y Referentes (Mercator/E02). Demanda masiva EN/ES con puente hacia Suite 2 (DAR/RICE/Business Case) y Datalaria Apex."
     },
     {
@@ -1999,8 +1999,8 @@
       "seo_demand_score": 85.0,
       "monetization_fit_score": 75.0,
       "ecosystem_synergy_score": 82.0,
-      "social_traction_score": 16.7,
-      "editorial_roi_score": 71.2,
+      "social_traction_score": 16.3,
+      "editorial_roi_score": 71.1,
       "rationale_es": "Perfil biográfico y matemático de alta atracción con puente pedagógico hacia Mazo Mágico (Flashcards AI) y la Suite SDD."
     }
   ],
@@ -2015,7 +2015,7 @@
       "status": "published",
       "linked_posts_count": 2,
       "latest_post_date": "2026-06-21",
-      "editorial_views_30d": 33,
+      "editorial_views_30d": 35,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v2.1.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2029,7 +2029,7 @@
       "status": "published",
       "linked_posts_count": 2,
       "latest_post_date": "2026-06-21",
-      "editorial_views_30d": 33,
+      "editorial_views_30d": 35,
       "editorial_coverage_status": "silent_release_alert",
       "recommended_scriba_action": "Alerta de release silenciosa: versión v2.0.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0."
     },
@@ -2309,9 +2309,9 @@
       "status": "published",
       "linked_posts_count": 22,
       "latest_post_date": "2026-11-30",
-      "editorial_views_30d": 482,
+      "editorial_views_30d": 485,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 22 post(s) en producción (482 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 22 post(s) en producción (485 vistas/30d)."
     },
     {
       "asset_id": "obs-management-v2.0.0",
@@ -2323,7 +2323,7 @@
       "status": "published",
       "linked_posts_count": 22,
       "latest_post_date": "2026-11-30",
-      "editorial_views_30d": 482,
+      "editorial_views_30d": 485,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v2.0.0 respaldada por los artículos de la serie."
     },
@@ -2337,7 +2337,7 @@
       "status": "published",
       "linked_posts_count": 22,
       "latest_post_date": "2026-11-30",
-      "editorial_views_30d": 482,
+      "editorial_views_30d": 485,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v1.0.1 respaldada por los artículos de la serie."
     },
@@ -2351,9 +2351,9 @@
       "status": "published",
       "linked_posts_count": 8,
       "latest_post_date": "2026-11-29",
-      "editorial_views_30d": 423,
+      "editorial_views_30d": 424,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 8 post(s) en producción (423 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 8 post(s) en producción (424 vistas/30d)."
     },
     {
       "asset_id": "pulse-v1.6.0",
@@ -2365,7 +2365,7 @@
       "status": "published",
       "linked_posts_count": 8,
       "latest_post_date": "2026-11-29",
-      "editorial_views_30d": 423,
+      "editorial_views_30d": 424,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v1.6.0 respaldada por los artículos de la serie."
     },
@@ -2379,7 +2379,7 @@
       "status": "published",
       "linked_posts_count": 8,
       "latest_post_date": "2026-11-29",
-      "editorial_views_30d": 423,
+      "editorial_views_30d": 424,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v1.5.0 respaldada por los artículos de la serie."
     },
@@ -2393,9 +2393,9 @@
       "status": "published",
       "linked_posts_count": 5,
       "latest_post_date": "2026-11-29",
-      "editorial_views_30d": 374,
+      "editorial_views_30d": 375,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (374 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (375 vistas/30d)."
     },
     {
       "asset_id": "suite-02",
@@ -2407,9 +2407,9 @@
       "status": "published",
       "linked_posts_count": 5,
       "latest_post_date": "2026-11-08",
-      "editorial_views_30d": 210,
+      "editorial_views_30d": 212,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (210 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (212 vistas/30d)."
     },
     {
       "asset_id": "pack-business-case",
@@ -2449,9 +2449,9 @@
       "status": "published",
       "linked_posts_count": 1,
       "latest_post_date": "2026-11-26",
-      "editorial_views_30d": 92,
+      "editorial_views_30d": 93,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (92 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (93 vistas/30d)."
     },
     {
       "asset_id": "pack-rice",
@@ -2491,9 +2491,9 @@
       "status": "published",
       "linked_posts_count": 1,
       "latest_post_date": "2026-11-12",
-      "editorial_views_30d": 41,
+      "editorial_views_30d": 42,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (41 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (42 vistas/30d)."
     },
     {
       "asset_id": "pack-amfe",
@@ -2533,9 +2533,9 @@
       "status": "published",
       "linked_posts_count": 2,
       "latest_post_date": "2026-06-21",
-      "editorial_views_30d": 33,
+      "editorial_views_30d": 35,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 2 post(s) en producción (33 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 2 post(s) en producción (35 vistas/30d)."
     },
     {
       "asset_id": "pack-mckinsey",
@@ -2762,6 +2762,20 @@
       "recommended_scriba_action": "Versión v0.1.0 respaldada por los artículos de la serie."
     },
     {
+      "asset_id": "suite-03",
+      "asset_type": "suite",
+      "version": "v1.0.0",
+      "release_type": "kit_launch",
+      "title_es": "Pack Suite 3: Control Operativo",
+      "publish_date": "2026-11-30",
+      "status": "published",
+      "linked_posts_count": 1,
+      "latest_post_date": "2026-11-30",
+      "editorial_views_30d": 22,
+      "editorial_coverage_status": "covered",
+      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (22 vistas/30d)."
+    },
+    {
       "asset_id": "pack-dafo",
       "asset_type": "kit",
       "version": "v1.0.0",
@@ -2774,20 +2788,6 @@
       "editorial_views_30d": 21,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (21 vistas/30d)."
-    },
-    {
-      "asset_id": "suite-03",
-      "asset_type": "suite",
-      "version": "v1.0.0",
-      "release_type": "kit_launch",
-      "title_es": "Pack Suite 3: Control Operativo",
-      "publish_date": "2026-11-30",
-      "status": "published",
-      "linked_posts_count": 1,
-      "latest_post_date": "2026-11-30",
-      "editorial_views_30d": 20,
-      "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (20 vistas/30d)."
     },
     {
       "asset_id": "pack-pert",
@@ -2995,48 +2995,48 @@
   "channel_summary": [
     {
       "channel": "direct",
-      "sessions_30d": 2732,
-      "sessions_es_30d": 1314,
-      "sessions_en_30d": 1390,
+      "sessions_30d": 2749,
+      "sessions_es_30d": 1323,
+      "sessions_en_30d": 1398,
       "en_share_pct": 51.4,
-      "users_30d": 2304,
-      "engaged_sessions_30d": 632,
+      "users_30d": 2321,
+      "engaged_sessions_30d": 635,
       "engagement_rate_pct": 23.1,
-      "avg_engagement_sec": 9.4,
+      "avg_engagement_sec": 9.3,
       "key_events_30d": 7,
-      "conversion_rate_pct": 0.26,
+      "conversion_rate_pct": 0.25,
       "sessions_prev_30d": 1074,
-      "trend_30d_pct": 154.4
+      "trend_30d_pct": 156.0
     },
     {
       "channel": "other",
-      "sessions_30d": 305,
-      "sessions_es_30d": 190,
+      "sessions_30d": 310,
+      "sessions_es_30d": 195,
       "sessions_en_30d": 113,
-      "en_share_pct": 37.3,
-      "users_30d": 180,
-      "engaged_sessions_30d": 155,
-      "engagement_rate_pct": 50.8,
-      "avg_engagement_sec": 23.1,
+      "en_share_pct": 36.7,
+      "users_30d": 182,
+      "engaged_sessions_30d": 161,
+      "engagement_rate_pct": 51.9,
+      "avg_engagement_sec": 25.3,
       "key_events_30d": 4,
-      "conversion_rate_pct": 1.31,
+      "conversion_rate_pct": 1.29,
       "sessions_prev_30d": 151,
-      "trend_30d_pct": 102.0
+      "trend_30d_pct": 105.3
     },
     {
       "channel": "google_organic",
-      "sessions_30d": 272,
-      "sessions_es_30d": 144,
+      "sessions_30d": 273,
+      "sessions_es_30d": 145,
       "sessions_en_30d": 128,
-      "en_share_pct": 47.1,
-      "users_30d": 195,
-      "engaged_sessions_30d": 142,
-      "engagement_rate_pct": 52.2,
-      "avg_engagement_sec": 40.7,
+      "en_share_pct": 46.9,
+      "users_30d": 196,
+      "engaged_sessions_30d": 143,
+      "engagement_rate_pct": 52.4,
+      "avg_engagement_sec": 41.0,
       "key_events_30d": 0,
       "conversion_rate_pct": 0.0,
       "sessions_prev_30d": 134,
-      "trend_30d_pct": 103.0
+      "trend_30d_pct": 103.7
     },
     {
       "channel": "linkedin",
@@ -3280,21 +3280,21 @@
       "alert_type": "high_direct_share",
       "dispatch_id": null,
       "channel_expected": "linkedin,x,devto,coderlegion",
-      "direct_sessions_current": 2732,
+      "direct_sessions_current": 2749,
       "direct_sessions_baseline": 1074.0,
-      "spike_pct": 154.4,
+      "spike_pct": 156.0,
       "severity": "medium",
-      "recommended_action": "Tráfico directo creció +154% (78.0% del total) mientras atribución social UTM es 5.2%. Auditar enlaces manuales en bio/comentarios."
+      "recommended_action": "Tráfico directo creció +156% (78.0% del total) mientras atribución social UTM es 5.2%. Auditar enlaces manuales en bio/comentarios."
     }
   ],
   "social_platform_summary": {
     "devto": {
       "platform": "devto",
       "status": "ok",
-      "last_synced_at": "2026-11-30T07:08:18.121849+00:00",
+      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
       "articles_count": 220,
       "matched_assets_count": 109,
-      "native_views": 9873,
+      "native_views": 10065,
       "native_reactions": 123,
       "native_comments": 34,
       "ga4_sessions_30d": 1,
@@ -3303,14 +3303,14 @@
     "coderlegion": {
       "platform": "coderlegion",
       "status": "ok",
-      "last_synced_at": "2026-11-30T07:08:18.121849+00:00",
+      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
       "articles_count": 4,
       "matched_assets_count": 4,
-      "native_views": 161,
+      "native_views": 180,
       "native_reactions": 0,
       "native_comments": 0,
       "ga4_sessions_30d": 41,
-      "ptr_pct": 25.47
+      "ptr_pct": 22.78
     },
     "linkedin_company": {
       "platform": "linkedin_company",
@@ -3345,12 +3345,12 @@
       "slug": "edsger_dijkstra",
       "title_es": "Edsger Dijkstra: Verificación Formal, el Algoritmo en un Café y su Veto al Vibe Coding",
       "platform": "devto",
-      "native_views": 760,
+      "native_views": 940,
       "native_reactions": 0,
       "native_comments": 0,
       "ga4_sessions_30d": 0,
       "ptr_pct": 0.0,
-      "recommended_action": "Fuga de traspaso en devto (760 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`)."
+      "recommended_action": "Fuga de traspaso en devto (940 vistas nativas, solo 0 sesiones GA4 · PTR 0.00%): insertar en el primer 25% del post sindicado un CTA interactivo al Sandbox/Calculadora en vivo (`utm_content=inline_sandbox_cta`)."
     },
     {
       "asset_id": "ia_agents_part7",
@@ -3404,10 +3404,10 @@
   "canonical_shield_alerts": [],
   "silent_releases_count": 15,
   "net_external_traffic_summary": {
-    "total_gross_sessions_30d": 3502,
-    "direct_sessions_30d": 2732,
-    "net_external_sessions_30d": 572,
-    "noise_local_sessions_30d": 131,
+    "total_gross_sessions_30d": 3525,
+    "direct_sessions_30d": 2749,
+    "net_external_sessions_30d": 573,
+    "noise_local_sessions_30d": 136,
     "noise_spam_sessions_30d": 67,
     "noise_spam_sources": [
       "aocr.org"

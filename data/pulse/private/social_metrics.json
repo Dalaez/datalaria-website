@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-11-30T07:08:18.121849+00:00",
+  "generated_at": "2026-11-30T11:06:16.014964+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-11-30T07:08:18.121849+00:00",
+      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
       "articles_count": 220,
       "matched_assets_count": 109,
-      "total_views": 9873,
+      "total_views": 10065,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
@@ -36,7 +36,7 @@
           "slug": "google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "url": "https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
-          "views": 40,
+          "views": 50,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -54,7 +54,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 720,
+          "views": 900,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -324,7 +324,7 @@
           "slug": "adios-notion-datalaria-pulse-o-la-gestion-editorial-desde-git-5c2o",
           "url": "https://dev.to/datalaria/adios-notion-datalaria-pulse-o-la-gestion-editorial-desde-git-5c2o",
           "canonical_url": "https://datalaria.com/es/posts/pulse-parte1-adios-notion-content-ops/",
-          "views": 20,
+          "views": 22,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -3976,10 +3976,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-11-30T07:08:18.121849+00:00",
+      "last_synced_at": "2026-11-30T11:06:16.014964+00:00",
       "articles_count": 4,
       "matched_assets_count": 4,
-      "total_views": 161,
+      "total_views": 180,
       "total_reactions": 0,
       "total_comments": 0,
       "articles": [
@@ -4005,7 +4005,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36135",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 60,
+          "views": 61,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4037,7 +4037,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 5,
+          "views": 23,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4659,9 +4659,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 760,
+        "views": 940,
         "views_es": 40,
-        "views_en": 720,
+        "views_en": 900,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5559,8 +5559,8 @@
     },
     "pulse-part1": {
       "devto": {
-        "views": 30,
-        "views_es": 20,
+        "views": 32,
+        "views_es": 22,
         "views_en": 10,
         "reactions": 0,
         "comments": 0,
@@ -5611,9 +5611,9 @@
         ]
       },
       "coderlegion": {
-        "views": 60,
+        "views": 61,
         "views_es": 0,
-        "views_en": 60,
+        "views_en": 61,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5627,8 +5627,8 @@
     },
     "pulse-part4": {
       "devto": {
-        "views": 50,
-        "views_es": 40,
+        "views": 60,
+        "views_es": 50,
         "views_en": 10,
         "reactions": 0,
         "comments": 0,
@@ -5643,9 +5643,9 @@
         ]
       },
       "coderlegion": {
-        "views": 5,
+        "views": 23,
         "views_es": 0,
-        "views_en": 5,
+        "views_en": 23,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
