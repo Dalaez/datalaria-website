@@ -1,17 +1,53 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-11-30T13:11:51.879792+00:00",
+  "generated_at": "2026-12-01T20:41:26.876552+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-11-30T13:11:51.879792+00:00",
-      "articles_count": 220,
-      "matched_assets_count": 109,
-      "total_views": 10135,
+      "last_synced_at": "2026-12-01T20:41:26.876552+00:00",
+      "articles_count": 222,
+      "matched_assets_count": 110,
+      "total_views": 10965,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
+        {
+          "external_id": "5160336",
+          "title": "Quantitative Operational Control & PMBOK: The 5-Pillar Framework for COOs",
+          "slug": "quantitative-operational-control-pmbok-the-5-pillar-framework-for-coos-1j07",
+          "url": "https://dev.to/datalaria/quantitative-operational-control-pmbok-the-5-pillar-framework-for-coos-1j07",
+          "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
+          "views": 0,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 34,
+          "published_at": "2026-12-01T14:59:49.169Z",
+          "platform": "devto",
+          "asset_id": "operational-control-pmbok-quantitative-framework",
+          "matched_slug": "control-operativo-pmbok-framework-cuantitativo",
+          "lang": "en"
+        },
+        {
+          "external_id": "5157257",
+          "title": "Control Operativo y PMBOK Cuantitativo: El Framework de 5 Pilares para Operaciones",
+          "slug": "control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7",
+          "url": "https://dev.to/datalaria/control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7",
+          "canonical_url": "https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/",
+          "views": 0,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 41,
+          "published_at": "2026-12-01T06:55:26.628Z",
+          "platform": "devto",
+          "asset_id": "operational-control-pmbok-quantitative-framework",
+          "matched_slug": "control-operativo-pmbok-framework-cuantitativo",
+          "lang": "es"
+        },
         {
           "external_id": "5149640",
           "title": "Automated GA4 and Search Console: Measuring Organic ROI and Content Freshness",
@@ -54,7 +90,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 970,
+          "views": 1760,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -198,7 +234,7 @@
           "slug": "from-front-matter-to-index-pydantic-v2-esen-parity-and-github-actions-1bh0",
           "url": "https://dev.to/datalaria/from-front-matter-to-index-pydantic-v2-esen-parity-and-github-actions-1bh0",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part2-pydantic-indexer-bilingual-parity-ci/",
-          "views": 0,
+          "views": 10,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -396,7 +432,7 @@
           "slug": "autopilot-20-from-crewai-to-pydantic-v2-and-universal-markdown-syndication-2hlf",
           "url": "https://dev.to/datalaria/autopilot-20-from-crewai-to-pydantic-v2-and-universal-markdown-syndication-2hlf",
           "canonical_url": "https://datalaria.com/en/posts/autopilot-part10-scriba-syndication-pulse-bridge/",
-          "views": 10,
+          "views": 20,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -918,7 +954,7 @@
           "slug": "ravenpack-from-news-analytics-in-marbella-to-wall-streets-quantitative-brain-and-autonomous-1dd7",
           "url": "https://dev.to/datalaria/ravenpack-from-news-analytics-in-marbella-to-wall-streets-quantitative-brain-and-autonomous-1dd7",
           "canonical_url": "https://datalaria.com/en/posts/ravenpack/",
-          "views": 80,
+          "views": 90,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -3744,7 +3780,7 @@
           "slug": "aprendiendo-con-ia-notebooklm-de-un-libro-a-una-plataforma-de-aprendizaje-multimedia-3eh4",
           "url": "https://dev.to/datalaria/aprendiendo-con-ia-notebooklm-de-un-libro-a-una-plataforma-de-aprendizaje-multimedia-3eh4",
           "canonical_url": "https://datalaria.com/es/posts/notebooklm-sql/",
-          "views": 79,
+          "views": 89,
           "reactions": 1,
           "positive_reactions": 1,
           "public_reactions": 1,
@@ -3976,12 +4012,12 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-11-30T13:11:51.879792+00:00",
-      "articles_count": 4,
-      "matched_assets_count": 4,
-      "total_views": 183,
+      "last_synced_at": "2026-12-01T20:41:26.876552+00:00",
+      "articles_count": 5,
+      "matched_assets_count": 5,
+      "total_views": 244,
       "total_reactions": 0,
-      "total_comments": 0,
+      "total_comments": 1,
       "articles": [
         {
           "external_id": "35848",
@@ -3989,7 +4025,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/35848",
           "canonical_url": "https://datalaria.com/en/posts/earned-value-management-evm-dashboard/",
-          "views": 47,
+          "views": 51,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4005,7 +4041,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36135",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 61,
+          "views": 65,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4021,7 +4057,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 49,
+          "views": 54,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4037,14 +4073,30 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 26,
+          "views": 43,
           "reactions": 0,
-          "comments": 0,
+          "comments": 1,
           "reading_time_min": 0,
           "published_at": "2026-11-30T06:57:03Z",
           "platform": "coderlegion",
           "asset_id": "pulse-part4",
           "matched_slug": "pulse-parte4-ga4-search-console-automatico",
+          "lang": "en"
+        },
+        {
+          "external_id": "36886",
+          "title": "Quantitative Operational Control & PMBOK: The 5-Pillar Framework for COOs",
+          "slug": "",
+          "url": "https://coderlegion.com/posts/36886",
+          "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
+          "views": 31,
+          "reactions": 0,
+          "comments": 0,
+          "reading_time_min": 0,
+          "published_at": "2026-12-01T14:59:49Z",
+          "platform": "coderlegion",
+          "asset_id": "operational-control-pmbok-quantitative-framework",
+          "matched_slug": "control-operativo-pmbok-framework-cuantitativo",
           "lang": "en"
         }
       ]
@@ -4393,9 +4445,9 @@
     },
     "autopilot-part10-scriba-pulse-bridge": {
       "devto": {
-        "views": 50,
+        "views": 60,
         "views_es": 40,
-        "views_en": 10,
+        "views_en": 20,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -4625,9 +4677,9 @@
         ]
       },
       "coderlegion": {
-        "views": 47,
+        "views": 51,
         "views_es": 0,
-        "views_en": 47,
+        "views_en": 51,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -4659,9 +4711,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 1010,
+        "views": 1800,
         "views_es": 40,
-        "views_en": 970,
+        "views_en": 1760,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5361,8 +5413,8 @@
     },
     "notebooklm-sql": {
       "devto": {
-        "views": 193,
-        "views_es": 79,
+        "views": 203,
+        "views_es": 89,
         "views_en": 114,
         "reactions": 1,
         "comments": 1,
@@ -5503,6 +5555,38 @@
         ]
       }
     },
+    "operational-control-pmbok-quantitative-framework": {
+      "devto": {
+        "views": 0,
+        "views_es": 0,
+        "views_en": 0,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 2,
+        "external_ids": [
+          "5160336",
+          "5157257"
+        ],
+        "urls": [
+          "https://dev.to/datalaria/quantitative-operational-control-pmbok-the-5-pillar-framework-for-coos-1j07",
+          "https://dev.to/datalaria/control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7"
+        ]
+      },
+      "coderlegion": {
+        "views": 31,
+        "views_es": 0,
+        "views_en": 31,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "36886"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/36886"
+        ]
+      }
+    },
     "oppenheimer": {
       "devto": {
         "views": 90,
@@ -5577,9 +5661,9 @@
     },
     "pulse-part2": {
       "devto": {
-        "views": 0,
+        "views": 10,
         "views_es": 0,
-        "views_en": 0,
+        "views_en": 10,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5611,9 +5695,9 @@
         ]
       },
       "coderlegion": {
-        "views": 61,
+        "views": 65,
         "views_es": 0,
-        "views_en": 61,
+        "views_en": 65,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5643,11 +5727,11 @@
         ]
       },
       "coderlegion": {
-        "views": 26,
+        "views": 43,
         "views_es": 0,
-        "views_en": 26,
+        "views_en": 43,
         "reactions": 0,
-        "comments": 0,
+        "comments": 1,
         "articles_count": 1,
         "external_ids": [
           "36696"
@@ -5767,9 +5851,9 @@
     },
     "ravenpack": {
       "devto": {
-        "views": 92,
+        "views": 102,
         "views_es": 12,
-        "views_en": 80,
+        "views_en": 90,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5819,9 +5903,9 @@
         ]
       },
       "coderlegion": {
-        "views": 49,
+        "views": 54,
         "views_es": 0,
-        "views_en": 49,
+        "views_en": 54,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,

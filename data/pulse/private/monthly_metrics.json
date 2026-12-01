@@ -2,8 +2,8 @@
   {
     "year_month": "202510",
     "month": "2025-10",
-    "views": 172,
-    "users": 107
+    "views": 171,
+    "users": 106
   },
   {
     "year_month": "202511",
@@ -104,9 +104,15 @@
   {
     "year_month": "202611",
     "month": "2026-11",
-    "views": 5489,
-    "users": 2389,
-    "gsc_clicks": 155,
-    "gsc_impressions": 26643
+    "views": 5539,
+    "users": 2414,
+    "gsc_clicks": 161,
+    "gsc_impressions": 27868
+  },
+  {
+    "year_month": "202612",
+    "month": "2026-12",
+    "views": 54,
+    "users": 52
   }
 ]

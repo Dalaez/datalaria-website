@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-01T14:59:52Z",
+  "updated_at": "2026-12-01T20:41:27Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2351,27 +2351,27 @@
       "external_id": "5157257",
       "external_url": "https://dev.to/datalaria/control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7",
       "canonical_url": "https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/",
-      "published_at_utc": "2026-12-01T06:55:26Z"
+      "published_at_utc": "2026-12-01T06:55:26.628Z"
     },
     {
       "asset_id": "operational-control-pmbok-quantitative-framework",
-      "slug": "operational-control-pmbok-quantitative-framework",
+      "slug": "control-operativo-pmbok-framework-cuantitativo",
       "lang": "en",
       "channel": "devto",
       "external_id": "5160336",
       "external_url": "https://dev.to/datalaria/quantitative-operational-control-pmbok-the-5-pillar-framework-for-coos-1j07",
       "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-      "published_at_utc": "2026-12-01T14:59:49Z"
+      "published_at_utc": "2026-12-01T14:59:49.169Z"
     },
     {
       "asset_id": "operational-control-pmbok-quantitative-framework",
-      "slug": "operational-control-pmbok-quantitative-framework",
+      "slug": "control-operativo-pmbok-framework-cuantitativo",
       "lang": "en",
       "channel": "coderlegion",
       "external_id": "36886",
-      "external_url": null,
+      "external_url": "https://coderlegion.com/posts/36886",
       "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-      "published_at_utc": "2026-12-01T14:59:52Z"
+      "published_at_utc": "2026-12-01T14:59:49Z"
     }
   ]
 }
