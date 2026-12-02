@@ -1,9 +1,9 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T07:03:20.689543Z",
+  "generated_at": "2026-12-02T13:50:12.824211Z",
   "visibility": "private",
   "total_published_posts": 115,
-  "total_scheduled_posts": 8,
+  "total_scheduled_posts": 16,
   "total_30d_post_views": 2264,
   "median_post_views": 8.0,
   "p75_post_views": 22.0,
@@ -1962,6 +1962,19 @@
   ],
   "prioritized_backlog": [
     {
+      "id": "idea-llm-agent-harness-car-analogy",
+      "title_es": "Por Qué un LLM Sin Harness Es un Motor V12 Sin Volante ni Frenos: Production Agent Harnesses",
+      "title_en": "Why an LLM Without a Harness Is a V12 Engine Without Steering or Brakes: Production Agent Harnesses",
+      "category": "IA, Ingeniería y Proyectos",
+      "target_kit_or_app": "helix",
+      "seo_demand_score": 93.0,
+      "monetization_fit_score": 98.0,
+      "ecosystem_synergy_score": 99.0,
+      "social_traction_score": 47.0,
+      "editorial_roi_score": 88.8,
+      "rationale_es": "Pieza insignia #1 de pre-calentamiento para Datalaria Helix (12 Ene) y Pro Harness (79 €). Analogía automovilística de altísima viralidad en LinkedIn/X/HN sin romper el embargo INV-AUTO-6."
+    },
+    {
       "id": "idea-claude-subagents-sdd-contracts",
       "title_es": "Anatomía de un Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic",
       "title_en": "Anatomy of a Subagent Squad with Veto Power: From Fragile Prompts to Pydantic Contracts",
@@ -2011,7 +2024,7 @@
       "ecosystem_synergy_score": 88.0,
       "social_traction_score": 19.4,
       "editorial_roi_score": 81.1,
-      "rationale_es": "Ranking #2 Startups Internacionales (Mercator/E02). Máximo volumen EN para preparar la Waitlist de Datalaria Helix (19 Ene)."
+      "rationale_es": "Ranking #2 Startups Internacionales (Mercator/E02). Máximo volumen EN para preparar la Waitlist de Datalaria Helix (12 Ene)."
     },
     {
       "id": "idea-pareto-multiobjective-portfolio",
@@ -2063,7 +2076,7 @@
       "ecosystem_synergy_score": 94.0,
       "social_traction_score": 6.0,
       "editorial_roi_score": 77.4,
-      "rationale_es": "Ranking #2 Pioneros y Referentes (Mercator/E02). Caballo de Troya editorial ideal para el sábado previo al lanzamiento de Datalaria Helix (19 Ene)."
+      "rationale_es": "Ranking #2 Pioneros y Referentes (Mercator/E02). Caballo de Troya editorial ideal para el sábado previo al lanzamiento de Datalaria Helix (12 Ene)."
     },
     {
       "id": "idea-little-law-kingman-ops",
@@ -2142,7 +2155,7 @@
       "title_es": "Weather Intelligence v3.3 (v3.3.0): Weather Intelligence v3.3: Motor de Crecimiento (Tarjetas PNG, Widgets Embebibles, Explorador SEO 168 Ciudades y Resumen Semanal Scriba)",
       "publish_date": "2026-11-13",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "silent_release_alert",
@@ -2156,7 +2169,7 @@
       "title_es": "Weather Intelligence v3.3 (v3.2.0): Weather Intelligence v3.2: Buscador de Destinos y Comparador de Clima Gemelo",
       "publish_date": "2026-11-13",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "silent_release_alert",
@@ -2170,7 +2183,7 @@
       "title_es": "Weather Intelligence v3.3 (v3.1.0): Weather Intelligence v3.1: Diagnóstico '¿Es normal?', Warming Stripes, Marcador IA vs OWM y Explicabilidad ML",
       "publish_date": "2026-11-09",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "silent_release_alert",
@@ -2184,7 +2197,7 @@
       "title_es": "Weather Intelligence v3.3 (v3.0.0): Weather Intelligence v3.0: Data Truth Pipeline, Focus Mode, PWA Offline y Resiliencia Upstream",
       "publish_date": "2026-11-08",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "silent_release_alert",
@@ -2198,7 +2211,7 @@
       "title_es": "Weather Intelligence v3.3 (v2.0.0): Weather Intelligence v2.0: Estacionalidad de Fourier, Laboratorio ML, Confort Outdoor y Cockpit en 3 Vistas",
       "publish_date": "2026-11-08",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "silent_release_alert",
@@ -2350,13 +2363,13 @@
       "version": "v1.0.0",
       "release_type": "kit_launch",
       "title_es": "Datalaria Helix: Kit SDD & Escuadrón de 12 Agentes IA",
-      "publish_date": "2027-01-19",
+      "publish_date": "2027-01-12",
       "status": "scheduled",
       "linked_posts_count": 5,
       "latest_post_date": "2026-11-11",
       "editorial_views_30d": 189,
       "editorial_coverage_status": "scheduled_coverage",
-      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19."
+      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12."
     },
     {
       "asset_id": "suite-sdd",
@@ -2364,13 +2377,13 @@
       "version": "v1.0.0",
       "release_type": "kit_launch",
       "title_es": "Datalaria Helix: Suite SDD & Escuadrón de 12 Agentes IA",
-      "publish_date": "2027-01-19",
+      "publish_date": "2027-01-12",
       "status": "scheduled",
       "linked_posts_count": 3,
       "latest_post_date": "2026-11-11",
       "editorial_views_30d": 188,
       "editorial_coverage_status": "scheduled_coverage",
-      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19."
+      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12."
     },
     {
       "asset_id": "mega-bundle",
@@ -2392,13 +2405,13 @@
       "version": "v1.0.0",
       "release_type": "initial_launch",
       "title_es": "Datalaria Helix",
-      "publish_date": "2027-01-19",
+      "publish_date": "2027-01-12",
       "status": "scheduled",
       "linked_posts_count": 5,
       "latest_post_date": null,
       "editorial_views_30d": 4,
       "editorial_coverage_status": "scheduled_coverage",
-      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19."
+      "recommended_scriba_action": "Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12."
     },
     {
       "asset_id": "obs-management",
@@ -2408,11 +2421,11 @@
       "title_es": "Radar de Obsolescencia",
       "publish_date": "2026-05-17",
       "status": "published",
-      "linked_posts_count": 22,
+      "linked_posts_count": 25,
       "latest_post_date": "2026-11-30",
       "editorial_views_30d": 479,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 22 post(s) en producción (479 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 25 post(s) en producción (479 vistas/30d)."
     },
     {
       "asset_id": "obs-management-v2.0.0",
@@ -2422,7 +2435,7 @@
       "title_es": "Radar de Obsolescencia (v2.0.0): Executive Risk Cockpit Zero-CDN, Motor BOM/LTB determinista y PWA Offline",
       "publish_date": "2026-11-22",
       "status": "published",
-      "linked_posts_count": 22,
+      "linked_posts_count": 25,
       "latest_post_date": "2026-11-30",
       "editorial_views_30d": 479,
       "editorial_coverage_status": "covered",
@@ -2436,7 +2449,7 @@
       "title_es": "Radar de Obsolescencia (v1.0.1): Aislamiento SDD, firewall de static/ y modo Sandbox determinista 24/7",
       "publish_date": "2026-10-24",
       "status": "published",
-      "linked_posts_count": 22,
+      "linked_posts_count": 25,
       "latest_post_date": "2026-11-30",
       "editorial_views_30d": 479,
       "editorial_coverage_status": "covered",
@@ -2450,11 +2463,11 @@
       "title_es": "Datalaria Pulse",
       "publish_date": "2026-11-18",
       "status": "published",
-      "linked_posts_count": 8,
+      "linked_posts_count": 9,
       "latest_post_date": "2026-12-02",
       "editorial_views_30d": 426,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 8 post(s) en producción (426 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 9 post(s) en producción (426 vistas/30d)."
     },
     {
       "asset_id": "pulse-v1.6.0",
@@ -2464,7 +2477,7 @@
       "title_es": "Datalaria Pulse (v1.6.0): Músculo de Ingresos Privado (Lemon Squeezy + Brevo), INV-PULSE-13 y Panel Ingresos & Funnel",
       "publish_date": "2026-11-24",
       "status": "published",
-      "linked_posts_count": 8,
+      "linked_posts_count": 9,
       "latest_post_date": "2026-12-02",
       "editorial_views_30d": 426,
       "editorial_coverage_status": "covered",
@@ -2478,7 +2491,7 @@
       "title_es": "Datalaria Pulse (v1.5.0): Telemetría Omnicanal Coste 0 €, Modo Dual LinkedIn Empresa, Panel Canales & Editorial ROI Score v2",
       "publish_date": "2026-11-23",
       "status": "published",
-      "linked_posts_count": 8,
+      "linked_posts_count": 9,
       "latest_post_date": "2026-12-02",
       "editorial_views_30d": 426,
       "editorial_coverage_status": "covered",
@@ -2506,11 +2519,11 @@
       "title_es": "Pack Suite 2: Decisiones",
       "publish_date": "2026-11-08",
       "status": "published",
-      "linked_posts_count": 5,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-11-08",
       "editorial_views_30d": 208,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (208 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 7 post(s) en producción (208 vistas/30d)."
     },
     {
       "asset_id": "pack-business-case",
@@ -2646,11 +2659,11 @@
       "title_es": "Pack Suite 3: Control Operativo",
       "publish_date": "2026-11-30",
       "status": "published",
-      "linked_posts_count": 1,
+      "linked_posts_count": 3,
       "latest_post_date": "2026-11-30",
       "editorial_views_30d": 27,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (27 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 3 post(s) en producción (27 vistas/30d)."
     },
     {
       "asset_id": "weather",
@@ -2660,11 +2673,11 @@
       "title_es": "Weather Intelligence v3.3",
       "publish_date": "2025-10-25",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 4 post(s) en producción (24 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 5 post(s) en producción (24 vistas/30d)."
     },
     {
       "asset_id": "weather-v1.0.0",
@@ -2674,7 +2687,7 @@
       "title_es": "Weather Intelligence v3.3 (v1.0.0): Lanzamiento final con mapa interactivo Leaflet, soporte bilingüe y optimizaciones UX",
       "publish_date": "2025-12-06",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "covered",
@@ -2688,7 +2701,7 @@
       "title_es": "Weather Intelligence v3.3 (v0.3.0): Módulo de Machine Learning con Scikit-Learn y comparativa vs OpenWeatherMap 5D",
       "publish_date": "2025-11-15",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "covered",
@@ -2702,7 +2715,7 @@
       "title_es": "Weather Intelligence v3.3 (v0.2.0): Dashboard interactivo frontend con Chart.js y PapaParse",
       "publish_date": "2025-11-08",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "covered",
@@ -2716,7 +2729,7 @@
       "title_es": "Weather Intelligence v3.3 (v0.1.0): Motor recolector backend en Python y pipeline automatizado con GitHub Actions",
       "publish_date": "2025-10-31",
       "status": "published",
-      "linked_posts_count": 4,
+      "linked_posts_count": 5,
       "latest_post_date": "2025-12-06",
       "editorial_views_30d": 24,
       "editorial_coverage_status": "covered",
@@ -2772,11 +2785,11 @@
       "title_es": "LifeOps",
       "publish_date": "2026-09-19",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 6 post(s) en producción (22 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 7 post(s) en producción (22 vistas/30d)."
     },
     {
       "asset_id": "lifeops-v1.1.1",
@@ -2786,7 +2799,7 @@
       "title_es": "LifeOps (v1.1.1): Caché instantánea SWR, banner de sincronización Cold-Start en primer plano y auto-rango temporal",
       "publish_date": "2026-10-27",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
@@ -2800,7 +2813,7 @@
       "title_es": "LifeOps (v1.1.0): Motor Analítico 360° interactivo, comparativas inter-periodo (Δ%) y mapa de consistencia",
       "publish_date": "2026-10-27",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
@@ -2814,7 +2827,7 @@
       "title_es": "LifeOps (v1.0.1): Aislamiento SDD, corrección SEC-1 y suite de verificación automatizada",
       "publish_date": "2026-10-24",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
@@ -2828,7 +2841,7 @@
       "title_es": "LifeOps (v0.4.0): Rediseño responsive, bottom navigation y modales táctiles",
       "publish_date": "2026-08-31",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
@@ -2842,7 +2855,7 @@
       "title_es": "LifeOps (v0.3.0): Bitácora cronológica de comentarios JSONB en tareas Kanban",
       "publish_date": "2026-08-30",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",
@@ -2856,7 +2869,7 @@
       "title_es": "LifeOps (v0.1.0): Arquitectura base inicial e integración full-stack",
       "publish_date": "2026-08-29",
       "status": "published",
-      "linked_posts_count": 6,
+      "linked_posts_count": 7,
       "latest_post_date": "2026-10-28",
       "editorial_views_30d": 22,
       "editorial_coverage_status": "covered",

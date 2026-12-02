@@ -1,6 +1,6 @@
 # Datalaria
 
-> Quantitative decision engineering, supply chain risk engines, and production-ready AI systems (EN-first with ES parity, zero hype). Catalog snapshot: 2026-11-30.
+> Quantitative decision engineering, supply chain risk engines, and production-ready AI systems (EN-first with ES parity, zero hype). Catalog snapshot: 2026-12-02.
 
 - Portal (EN): https://datalaria.com/en/
 - Portal (ES): https://datalaria.com/es/

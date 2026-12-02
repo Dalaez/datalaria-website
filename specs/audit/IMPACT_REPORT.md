@@ -1,8 +1,8 @@
 # 📈 Primera Auditoría Estratégica de Impacto SEO, Tráfico y Monetización (E02)
 
 > **Autor:** [`E02-seo-impact-strategist`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/squad-editorial/E02-seo-impact-strategist.md) · **Célula:** Dirección & Inteligencia Estratégica  
-> **Fecha de Emisión:** 2026-12-02 07:03 UTC  
-> **Fuentes de Verdad:** `data/pulse/private/index.json` (191 activos), `metrics.json` (GA4 + GSC 30d/prev 30d), `channel_metrics.json` (GA4 Acquisition + KeyEvents), `social_metrics.json` (Dev.to + CoderLegion APIs gratuitas), `distribution_ledger.json`, `gsc_queries.json`, `monthly_metrics.json` (15 meses) y `backlog.yaml`.  
+> **Fecha de Emisión:** 2026-12-02 13:50 UTC  
+> **Fuentes de Verdad:** `data/pulse/private/index.json` (208 activos), `metrics.json` (GA4 + GSC 30d/prev 30d), `channel_metrics.json` (GA4 Acquisition + KeyEvents), `social_metrics.json` (Dev.to + CoderLegion APIs gratuitas), `distribution_ledger.json`, `gsc_queries.json`, `monthly_metrics.json` (15 meses) y `backlog.yaml`.  
 > **Invariantes:** Cumple estrictamente `INV-PULSE-6`, `INV-PULSE-11`, `INV-PULSE-12` (`ADR-033`, coste `0 €`) y Constitución Art. 1.3 (*Separación Cerebro vs. Músculo Cuantitativo*).
 
 ---
@@ -11,14 +11,14 @@
 
 | Métrica Macro | Valor Cuantitativo Real | Interpretación Estratégica E02 |
 | :--- | :---: | :--- |
-| **Total Activos Consolidados** | **191 activos** | 125 Posts bilingües (`115` publicados, `8` programados, `2` drafts), `10` Apps base y `21` Kits/Suites. |
+| **Total Activos Consolidados** | **208 activos** | 142 Posts bilingües (`115` publicados, `16` programados, `2` drafts), `10` Apps base y `21` Kits/Suites. |
 | **Tráfico Acumulado Posts (30d)** | **2,264 vistas** | Cuota inglés (EN): **49.1%** · Mediana: **8.0** · $P_{75}$: **22.0**. |
 | **Visibilidad Orgánica GSC (30d)** | **25,125 imp. · 149 clics** | CTR medio: **0.59%** · Posición media ponderada: **11.5** · Cuota EN (imp.): **72.1%** · Prev 30d: `13,905` imp. / `71` clics · Marca (`datalaria`): `689` imp. / `0` clics. |
 | **Crecimiento Interanual (YoY)** | **+3216.8%** | De 167 vistas (2025-10) a 5,539 vistas (2026-11). |
 | **Quick Wins de CTR / SERP** | **75 oportunidades** | `69` con impresiones reales GSC (`pos 4..20` o `CTR < 2.5%`) + truncamientos SERP. |
 | **Canibalización de Keywords** | **2 alertas** | Consultas GSC donde `>= 2` URLs del mismo idioma compiten por impresiones. |
 | **Huérfanos de Monetización** | **0 posts top** | Posts en el cuartil superior ($P_{75} \ge 22$) sin enlace ni shortcode a Kit/App. |
-| **Score Promedio del Backlog** | **78.9 / 100** | 11 propuestas estratégicas evaluadas por Editorial ROI Score. |
+| **Score Promedio del Backlog** | **79.7 / 100** | 12 propuestas estratégicas evaluadas por Editorial ROI Score. |
 | **Lectura Doble Capa (`00B` / `ADR-035`)** | **561 ses. externas netas** | Bruto GA4 intacto: `3,411` · Asistentes IA (GEO): **24** · Ruido excluido: `localhost` `136` + spam `67` (`aocr.org`) · Marca real GSC (sin `site:`): `48` imp. / `0` clics (`site:`: `662` imp.). |
 
 ```mermaid
@@ -90,17 +90,18 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 
 | Pos. | ID de Idea | Título Propuesto | Categoría | Target de Negocio | SEO | Mon. | Sin. | Editorial ROI |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **#1** | `idea-claude-subagents-sdd-contracts` | Anatomía de un Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic | IA, Ingeniería y Proyectos | `helix` | 92 | 96 | 98 | **87.6** |
-| **#2** | `idea-startup-altana-ai-supply-chain` | Altana AI: El Grafo de Conocimiento Global que Detecta Riesgos en Cadenas de Suministro | Startups | `pack-obs` | 88 | 98 | 96 | **82.3** |
-| **#3** | `idea-monte-carlo-capex-risk` | Simulación de Monte Carlo en Excel y Python para Business Cases: Más Allá del VAN Determinista | Estrategia y Operaciones | `pack-business-case` | 82 | 95 | 88 | **81.5** |
-| **#4** | `idea-startup-anysphere-cursor-sdd` | Anysphere (Cursor): Ingeniería de Software Agéntica, Ventanas de Contexto y Código Spec-First | Startups | `helix` | 96 | 90 | 88 | **81.1** |
-| **#5** | `idea-pareto-multiobjective-portfolio` | Frontera Eficiente de Pareto en Priorización de Producto: Combinando RICE, DAR y Presupuesto | Estrategia y Operaciones | `suite-02` | 78 | 92 | 90 | **79.6** |
-| **#6** | `idea-pioneer-goldratt-theory-of-constraints` | Eliyahu Goldratt: Teoría de las Restricciones (La Meta), Cuellos de Botella y Throughput Operativo | Pioneros y Referentes | `suite-03` | 88 | 95 | 91 | **78.4** |
-| **#7** | `idea-startup-linear-product-ops` | Linear: Product Ops de Alta Velocidad, Flujos Zero-Bloat y Priorización Cuantitativa | Startups | `suite-02` | 89 | 88 | 88 | **78.1** |
-| **#8** | `idea-pioneer-fred-brooks-mythical-man-month` | Frederick P. Brooks: The Mythical Man-Month, Complejidad Esencial y por qué el SDD Gana al Vibe Coding | Pioneros y Referentes | `helix` | 86 | 92 | 94 | **77.4** |
-| **#9** | `idea-little-law-kingman-ops` | Ley de Little y Fórmula de Kingman en Operaciones: Por Qué Tu Backlog Colapsa al 85% de Carga | Estrategia y Operaciones | `suite-03` | 75 | 88 | 85 | **76.3** |
-| **#10** | `idea-pioneer-kahneman-system1-system2` | Daniel Kahneman: Sistema 1 vs. Sistema 2, Sesgos Cognitivos y Matrices Cuantitativas de Decisión | Pioneros y Referentes | `suite-02` | 95 | 86 | 80 | **76.0** |
-| **#11** | `idea-claude-shannon-information-theory` | Claude Shannon: El Padre de la Teoría de la Información, la Entropía en LLMs y el Malabarista del Bell Labs | Pioneros y Referentes | `flashcards` | 85 | 75 | 82 | **69.6** |
+| **#1** | `idea-llm-agent-harness-car-analogy` | Por Qué un LLM Sin Harness Es un Motor V12 Sin Volante ni Frenos: Production Agent Harnesses | IA, Ingeniería y Proyectos | `helix` | 93 | 98 | 99 | **88.8** |
+| **#2** | `idea-claude-subagents-sdd-contracts` | Anatomía de un Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic | IA, Ingeniería y Proyectos | `helix` | 92 | 96 | 98 | **87.6** |
+| **#3** | `idea-startup-altana-ai-supply-chain` | Altana AI: El Grafo de Conocimiento Global que Detecta Riesgos en Cadenas de Suministro | Startups | `pack-obs` | 88 | 98 | 96 | **82.3** |
+| **#4** | `idea-monte-carlo-capex-risk` | Simulación de Monte Carlo en Excel y Python para Business Cases: Más Allá del VAN Determinista | Estrategia y Operaciones | `pack-business-case` | 82 | 95 | 88 | **81.5** |
+| **#5** | `idea-startup-anysphere-cursor-sdd` | Anysphere (Cursor): Ingeniería de Software Agéntica, Ventanas de Contexto y Código Spec-First | Startups | `helix` | 96 | 90 | 88 | **81.1** |
+| **#6** | `idea-pareto-multiobjective-portfolio` | Frontera Eficiente de Pareto en Priorización de Producto: Combinando RICE, DAR y Presupuesto | Estrategia y Operaciones | `suite-02` | 78 | 92 | 90 | **79.6** |
+| **#7** | `idea-pioneer-goldratt-theory-of-constraints` | Eliyahu Goldratt: Teoría de las Restricciones (La Meta), Cuellos de Botella y Throughput Operativo | Pioneros y Referentes | `suite-03` | 88 | 95 | 91 | **78.4** |
+| **#8** | `idea-startup-linear-product-ops` | Linear: Product Ops de Alta Velocidad, Flujos Zero-Bloat y Priorización Cuantitativa | Startups | `suite-02` | 89 | 88 | 88 | **78.1** |
+| **#9** | `idea-pioneer-fred-brooks-mythical-man-month` | Frederick P. Brooks: The Mythical Man-Month, Complejidad Esencial y por qué el SDD Gana al Vibe Coding | Pioneros y Referentes | `helix` | 86 | 92 | 94 | **77.4** |
+| **#10** | `idea-little-law-kingman-ops` | Ley de Little y Fórmula de Kingman en Operaciones: Por Qué Tu Backlog Colapsa al 85% de Carga | Estrategia y Operaciones | `suite-03` | 75 | 88 | 85 | **76.3** |
+| **#11** | `idea-pioneer-kahneman-system1-system2` | Daniel Kahneman: Sistema 1 vs. Sistema 2, Sesgos Cognitivos y Matrices Cuantitativas de Decisión | Pioneros y Referentes | `suite-02` | 95 | 86 | 80 | **76.0** |
+| **#12** | `idea-claude-shannon-information-theory` | Claude Shannon: El Padre de la Teoría de la Información, la Entropía en LLMs y el Malabarista del Bell Labs | Pioneros y Referentes | `flashcards` | 85 | 75 | 82 | **69.6** |
 
 ---
 
@@ -113,11 +114,11 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | `flashcards-v2.1.0` | `version_upgrade` (v2.1.0) | 2026-11-06 | `published` | 2 | 2026-06-21 | 36 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.1.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `flashcards-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-06 | `published` | 2 | 2026-06-21 | 36 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-06) posterior al último post (2026-06-21); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.3.0` | `version_upgrade` (v3.3.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.3.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.2.0` | `version_upgrade` (v3.2.0) | 2026-11-13 | `published` | 4 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.2.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.1.0` | `version_upgrade` (v3.1.0) | 2026-11-09 | `published` | 4 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.1.0 (2026-11-09) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v3.0.0` | `version_upgrade` (v3.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
-| `weather-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-08 | `published` | 4 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.3.0` | `version_upgrade` (v3.3.0) | 2026-11-13 | `published` | 5 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.3.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.2.0` | `version_upgrade` (v3.2.0) | 2026-11-13 | `published` | 5 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.2.0 (2026-11-13) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.1.0` | `version_upgrade` (v3.1.0) | 2026-11-09 | `published` | 5 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.1.0 (2026-11-09) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v3.0.0` | `version_upgrade` (v3.0.0) | 2026-11-08 | `published` | 5 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v3.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
+| `weather-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-08 | `published` | 5 | 2025-12-06 | 24 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-08) posterior al último post (2025-12-06); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.3.0` | `version_upgrade` (v2.3.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.3.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.2.0` | `version_upgrade` (v2.2.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.2.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `snake-v2.1.0` | `version_upgrade` (v2.1.0) | 2026-11-07 | `published` | 1 | 2026-02-14 | 23 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.1.0 (2026-11-07) posterior al último post (2026-02-14); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
@@ -128,18 +129,18 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | `maths-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-05 | `published` | 1 | 2025-09-11 | 0 | 🔴 Alerta Silenciosa | Alerta de release silenciosa: versión v2.0.0 (2026-11-05) posterior al último post (2025-09-11); encargar a E03 nuevo post o destacar en Brevo Newsletter 2.0. |
 | `reading` | `initial_launch` (v1.1.0) | 2026-12-16 | `scheduled` | 0 | Ninguno | 0 | 🟡 Lanzamiento Pendiente | Lanzamiento programado el 2026-12-16: coordinar con E01/E03 redacción anticipada de tutorial o post guía. |
 | `pack-obs` | `kit_launch` (v2.0.0) | 2026-12-09 | `scheduled` | 0 | Ninguno | 0 | 🟡 Lanzamiento Pendiente | Lanzamiento programado el 2026-12-09: coordinar con E01/E03 redacción anticipada de tutorial o post guía. |
-| `pack-sdd` | `kit_launch` (v1.0.0) | 2027-01-19 | `scheduled` | 5 | 2026-11-11 | 189 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19. |
-| `suite-sdd` | `kit_launch` (v1.0.0) | 2027-01-19 | `scheduled` | 3 | 2026-11-11 | 188 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19. |
+| `pack-sdd` | `kit_launch` (v1.0.0) | 2027-01-12 | `scheduled` | 5 | 2026-11-11 | 189 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12. |
+| `suite-sdd` | `kit_launch` (v1.0.0) | 2027-01-12 | `scheduled` | 3 | 2026-11-11 | 188 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12. |
 | `mega-bundle` | `kit_launch` (v1.0.0) | 2026-12-03 | `scheduled` | 1 | Ninguno | 29 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2026-12-03. |
-| `helix` | `initial_launch` (v1.0.0) | 2027-01-19 | `scheduled` | 5 | Ninguno | 4 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-19. |
-| `obs-management` | `initial_launch` (v2.0.0) | 2026-05-17 | `published` | 22 | 2026-11-30 | 479 | ✅ Cubierto | Activo cubierto con 22 post(s) en producción (479 vistas/30d). |
-| `obs-management-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-22 | `published` | 22 | 2026-11-30 | 479 | ✅ Cubierto | Versión v2.0.0 respaldada por los artículos de la serie. |
-| `obs-management-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 22 | 2026-11-30 | 479 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
-| `pulse` | `initial_launch` (v1.6.0) | 2026-11-18 | `published` | 8 | 2026-12-02 | 426 | ✅ Cubierto | Activo cubierto con 8 post(s) en producción (426 vistas/30d). |
-| `pulse-v1.6.0` | `version_upgrade` (v1.6.0) | 2026-11-24 | `published` | 8 | 2026-12-02 | 426 | ✅ Cubierto | Versión v1.6.0 respaldada por los artículos de la serie. |
-| `pulse-v1.5.0` | `version_upgrade` (v1.5.0) | 2026-11-23 | `published` | 8 | 2026-12-02 | 426 | ✅ Cubierto | Versión v1.5.0 respaldada por los artículos de la serie. |
+| `helix` | `initial_launch` (v1.0.0) | 2027-01-12 | `scheduled` | 5 | Ninguno | 4 | 🟢 Cobertura Programada | Campaña programada: coordinar con E06 sindicación omnicanal para el estreno el 2027-01-12. |
+| `obs-management` | `initial_launch` (v2.0.0) | 2026-05-17 | `published` | 25 | 2026-11-30 | 479 | ✅ Cubierto | Activo cubierto con 25 post(s) en producción (479 vistas/30d). |
+| `obs-management-v2.0.0` | `version_upgrade` (v2.0.0) | 2026-11-22 | `published` | 25 | 2026-11-30 | 479 | ✅ Cubierto | Versión v2.0.0 respaldada por los artículos de la serie. |
+| `obs-management-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 25 | 2026-11-30 | 479 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
+| `pulse` | `initial_launch` (v1.6.0) | 2026-11-18 | `published` | 9 | 2026-12-02 | 426 | ✅ Cubierto | Activo cubierto con 9 post(s) en producción (426 vistas/30d). |
+| `pulse-v1.6.0` | `version_upgrade` (v1.6.0) | 2026-11-24 | `published` | 9 | 2026-12-02 | 426 | ✅ Cubierto | Versión v1.6.0 respaldada por los artículos de la serie. |
+| `pulse-v1.5.0` | `version_upgrade` (v1.5.0) | 2026-11-23 | `published` | 9 | 2026-12-02 | 426 | ✅ Cubierto | Versión v1.5.0 respaldada por los artículos de la serie. |
 | `pack-pulse` | `kit_launch` (v1.0.0) | 2026-11-18 | `published` | 5 | 2026-11-29 | 377 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (377 vistas/30d). |
-| `suite-02` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 5 | 2026-11-08 | 208 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (208 vistas/30d). |
+| `suite-02` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 7 | 2026-11-08 | 208 | ✅ Cubierto | Activo cubierto con 7 post(s) en producción (208 vistas/30d). |
 | `pack-business-case` | `kit_launch` (v1.0.0) | 2026-11-08 | `published` | 4 | 2026-11-21 | 150 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (150 vistas/30d). |
 | `pack-stock` | `kit_launch` (v1.0.0) | 2026-11-26 | `published` | 1 | 2026-11-26 | 97 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (97 vistas/30d). |
 | `pack-rice` | `kit_launch` (v1.0.0) | 2026-11-05 | `published` | 1 | 2026-11-05 | 78 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (78 vistas/30d). |
@@ -149,22 +150,22 @@ $$\text{Editorial ROI Score} = 0.40 \times \text{Demanda SEO} + 0.35 \times \tex
 | `pack-amfe` | `kit_launch` (v1.0.0) | 2026-11-16 | `published` | 1 | 2026-11-16 | 42 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (42 vistas/30d). |
 | `pack-evm` | `kit_launch` (v1.0.0) | 2026-11-23 | `published` | 1 | 2026-11-23 | 41 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (41 vistas/30d). |
 | `flashcards` | `initial_launch` (v2.1.0) | 2025-10-17 | `published` | 2 | 2026-06-21 | 36 | ✅ Cubierto | Activo cubierto con 2 post(s) en producción (36 vistas/30d). |
-| `suite-03` | `kit_launch` (v1.0.0) | 2026-11-30 | `published` | 1 | 2026-11-30 | 27 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (27 vistas/30d). |
-| `weather` | `initial_launch` (v3.3.3) | 2025-10-25 | `published` | 4 | 2025-12-06 | 24 | ✅ Cubierto | Activo cubierto con 4 post(s) en producción (24 vistas/30d). |
-| `weather-v1.0.0` | `version_upgrade` (v1.0.0) | 2025-12-06 | `published` | 4 | 2025-12-06 | 24 | ✅ Cubierto | Versión v1.0.0 respaldada por los artículos de la serie. |
-| `weather-v0.3.0` | `version_upgrade` (v0.3.0) | 2025-11-15 | `published` | 4 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
-| `weather-v0.2.0` | `version_upgrade` (v0.2.0) | 2025-11-08 | `published` | 4 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.2.0 respaldada por los artículos de la serie. |
-| `weather-v0.1.0` | `version_upgrade` (v0.1.0) | 2025-10-31 | `published` | 4 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
+| `suite-03` | `kit_launch` (v1.0.0) | 2026-11-30 | `published` | 3 | 2026-11-30 | 27 | ✅ Cubierto | Activo cubierto con 3 post(s) en producción (27 vistas/30d). |
+| `weather` | `initial_launch` (v3.3.3) | 2025-10-25 | `published` | 5 | 2025-12-06 | 24 | ✅ Cubierto | Activo cubierto con 5 post(s) en producción (24 vistas/30d). |
+| `weather-v1.0.0` | `version_upgrade` (v1.0.0) | 2025-12-06 | `published` | 5 | 2025-12-06 | 24 | ✅ Cubierto | Versión v1.0.0 respaldada por los artículos de la serie. |
+| `weather-v0.3.0` | `version_upgrade` (v0.3.0) | 2025-11-15 | `published` | 5 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
+| `weather-v0.2.0` | `version_upgrade` (v0.2.0) | 2025-11-08 | `published` | 5 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.2.0 respaldada por los artículos de la serie. |
+| `weather-v0.1.0` | `version_upgrade` (v0.1.0) | 2025-10-31 | `published` | 5 | 2025-12-06 | 24 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
 | `snake` | `initial_launch` (v2.3.1) | 2026-02-14 | `published` | 1 | 2026-02-14 | 23 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (23 vistas/30d). |
 | `snake-v0.5.0` | `version_upgrade` (v0.5.0) | 2026-02-01 | `published` | 1 | 2026-02-14 | 23 | ✅ Cubierto | Versión v0.5.0 respaldada por los artículos de la serie. |
 | `snake-v0.1.0` | `version_upgrade` (v0.1.0) | 2026-01-20 | `published` | 1 | 2026-02-14 | 23 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
-| `lifeops` | `initial_launch` (v1.2.0) | 2026-09-19 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Activo cubierto con 6 post(s) en producción (22 vistas/30d). |
-| `lifeops-v1.1.1` | `version_upgrade` (v1.1.1) | 2026-10-27 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.1.1 respaldada por los artículos de la serie. |
-| `lifeops-v1.1.0` | `version_upgrade` (v1.1.0) | 2026-10-27 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.1.0 cubierta con artículo propio publicado (app-lifeops_part6_analytics_dashboard_360). |
-| `lifeops-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
-| `lifeops-v0.4.0` | `version_upgrade` (v0.4.0) | 2026-08-31 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.4.0 respaldada por los artículos de la serie. |
-| `lifeops-v0.3.0` | `version_upgrade` (v0.3.0) | 2026-08-30 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
-| `lifeops-v0.1.0` | `version_upgrade` (v0.1.0) | 2026-08-29 | `published` | 6 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
+| `lifeops` | `initial_launch` (v1.2.0) | 2026-09-19 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Activo cubierto con 7 post(s) en producción (22 vistas/30d). |
+| `lifeops-v1.1.1` | `version_upgrade` (v1.1.1) | 2026-10-27 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.1.1 respaldada por los artículos de la serie. |
+| `lifeops-v1.1.0` | `version_upgrade` (v1.1.0) | 2026-10-27 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.1.0 cubierta con artículo propio publicado (app-lifeops_part6_analytics_dashboard_360). |
+| `lifeops-v1.0.1` | `version_upgrade` (v1.0.1) | 2026-10-24 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v1.0.1 respaldada por los artículos de la serie. |
+| `lifeops-v0.4.0` | `version_upgrade` (v0.4.0) | 2026-08-31 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.4.0 respaldada por los artículos de la serie. |
+| `lifeops-v0.3.0` | `version_upgrade` (v0.3.0) | 2026-08-30 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.3.0 respaldada por los artículos de la serie. |
+| `lifeops-v0.1.0` | `version_upgrade` (v0.1.0) | 2026-08-29 | `published` | 7 | 2026-10-28 | 22 | ✅ Cubierto | Versión v0.1.0 respaldada por los artículos de la serie. |
 | `pack-mckinsey` | `kit_launch` (v1.0.0) | 2026-10-29 | `published` | 1 | 2026-10-29 | 22 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (22 vistas/30d). |
 | `pack-dafo` | `kit_launch` (v1.0.0) | 2026-10-19 | `published` | 1 | 2026-10-13 | 19 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (19 vistas/30d). |
 | `pack-pert` | `kit_launch` (v1.0.0) | 2026-11-19 | `published` | 1 | 2026-11-19 | 19 | ✅ Cubierto | Activo cubierto con 1 post(s) en producción (19 vistas/30d). |
@@ -270,4 +271,4 @@ Consultas reales de Search Console donde `>= 2` URLs del mismo idioma compiten p
 2. **Relevo a `E05-content-monetizer`:** Resolver los **0 huérfanos de monetización** actuales e impulsar la cobertura en categorías con alta tracción orgánica y bajo ratio comercial.
 3. **Relevo a `E06-social-syndicator`:** Reciclar los **0 ganadores ocultos por canal**, corregir las **5 fugas de traspaso PTR**, revisar las **0 alertas del escudo canónico** y auditar las **17 alertas de Dark Social** garantizando UTMs `ADR-033`.
 4. **Relevo a `E01-editorial-orchestrator` / `E03-technical-writer`:** Atender las **15 alertas de releases silenciosas** y resolver las **2 alertas de canibalización** en el calendario de las Oleadas Semanales.
-5. **Priorización en Backlog (`data/editorial/backlog.yaml`):** Lanzar `idea-claude-subagents-sdd-contracts` (ROI 87.6) y `idea-startup-altana-ai-supply-chain` (ROI 82.3).
+5. **Priorización en Backlog (`data/editorial/backlog.yaml`):** Lanzar `idea-llm-agent-harness-car-analogy` (ROI 88.8) y `idea-claude-subagents-sdd-contracts` (ROI 87.6).
