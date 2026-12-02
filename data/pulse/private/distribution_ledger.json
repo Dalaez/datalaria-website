@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-02T13:38:05Z",
+  "updated_at": "2026-12-02T13:56:14Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2382,6 +2382,16 @@
       "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7533789211800285184/",
       "canonical_url": "https://datalaria.com/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos/",
       "published_at_utc": "2026-12-02T07:08:39Z"
+    },
+    {
+      "asset_id": "pulse-part5",
+      "slug": "pulse-part5-excel-kit-notion-migration-teams",
+      "lang": "en",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7533891780010749952",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7533891780010749952/",
+      "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
+      "published_at_utc": "2026-12-02T13:56:14Z"
     }
   ]
 }
