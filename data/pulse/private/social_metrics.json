@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-02T07:03:19.559772+00:00",
+  "generated_at": "2026-12-02T18:25:42.196455+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-02T07:03:19.559772+00:00",
+      "last_synced_at": "2026-12-02T18:25:42.196455+00:00",
       "articles_count": 222,
       "matched_assets_count": 110,
-      "total_views": 11095,
+      "total_views": 11325,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
@@ -90,7 +90,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 1880,
+          "views": 2110,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -4012,10 +4012,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-02T07:03:19.559772+00:00",
+      "last_synced_at": "2026-12-02T18:25:42.196455+00:00",
       "articles_count": 5,
       "matched_assets_count": 5,
-      "total_views": 266,
+      "total_views": 286,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4057,7 +4057,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 56,
+          "views": 57,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4073,7 +4073,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 44,
+          "views": 49,
           "reactions": 0,
           "comments": 1,
           "reading_time_min": 0,
@@ -4089,7 +4089,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36886",
           "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-          "views": 50,
+          "views": 64,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4711,9 +4711,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 1920,
+        "views": 2150,
         "views_es": 40,
-        "views_en": 1880,
+        "views_en": 2110,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5573,9 +5573,9 @@
         ]
       },
       "coderlegion": {
-        "views": 50,
+        "views": 64,
         "views_es": 0,
-        "views_en": 50,
+        "views_en": 64,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5727,9 +5727,9 @@
         ]
       },
       "coderlegion": {
-        "views": 44,
+        "views": 49,
         "views_es": 0,
-        "views_en": 44,
+        "views_en": 49,
         "reactions": 0,
         "comments": 1,
         "articles_count": 1,
@@ -5903,9 +5903,9 @@
         ]
       },
       "coderlegion": {
-        "views": 56,
+        "views": 57,
         "views_es": 0,
-        "views_en": 56,
+        "views_en": 57,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
