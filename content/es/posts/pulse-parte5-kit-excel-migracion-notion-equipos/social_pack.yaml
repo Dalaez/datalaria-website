@@ -19,42 +19,26 @@ es:
     - Excel
     - Notion
     - Automation
-    web_intent_url: https://x.com/intent/tweet?text=Los+desarrolladores+viven+en+Git+pero+redactores+y+SEOs+prefieren+Notion+o+Excel%3A+c%C3%B3mo+tender+un+puente+bidireccional+en+5+minutos+con+Power+Query+M+y+un+migrador+CLI.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fpulse-parte5-kit-excel-migracion-notion-equipos%2F&hashtags=ContentOps%2CExcel%2CNotion%2CAutomation
+    web_intent_url: https://x.com/intent/tweet?text=Los+desarrolladores+viven+en+Git+pero+redactores+y+SEOs+prefieren+Notion+o+Excel%3A+c%C3%B3mo+tender+un+puente+bidireccional+en+5+minutos+con+Power+Query+M+y+un+migrador+CLI.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fpulse-parte5-kit-excel-migracion-notion-equipos%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dpulse-parte5-kit-excel-migracion-notion-equipos%26utm_content%3Des_hook&hashtags=ContentOps%2CExcel%2CNotion%2CAutomation
   linkedin:
-    text: 'Uno de los mayores conflictos en empresas tecnológicas ocurre en la frontera
-      entre dos culturas: los ingenieros que habitan en Git y los redactores que viven
-      en Notion o Excel.
+    text: |-
+      🔀 Uno de los mayores conflictos en empresas tecnológicas ocurre en la frontera entre dos culturas: los ingenieros que habitan en Git y los redactores que viven en Notion o Excel.
 
+      Obligar a un equipo de marketing o redacción técnica a clonar repositorios y resolver conflictos de merge en Git suele terminar en resistencia o fracaso.
 
-      Obligar a un equipo de marketing o redacción técnica a clonar repositorios y
-      resolver conflictos de merge en Git suele terminar en resistencia o fracaso.
+      En la entrega final de la serie Datalaria Pulse mostramos cómo construir un puente bidireccional sin imponer herramientas: 👇
 
+      ⚡ Migración Notion en 5 minutos: script CLI en Python que transforma bases de datos exportadas de Notion en YAML o libros Excel estructurados.
 
-      En la entrega final de la serie Datalaria Pulse mostramos cómo construir un
-      puente bidireccional sin imponer herramientas: 👇
+      📊 Plantilla Maestra Excel con Power Query M: libro de 6 hojas con taxonomía, Kanban y dashboard que se actualiza en 1 clic contra el repositorio Git.
 
+      🤖 Visión Pulse Pro con Supabase y Agentes IA: persistencia en PostgreSQL con Row-Level Security para orquestar una fábrica editorial autónoma.
 
-      🛠️ Migración Notion en 5 minutos: script CLI en Python que transforma bases
-      de datos exportadas de Notion en YAML o libros Excel estructurados.
-
-
-      🛠️ Plantilla Maestra Excel con Power Query M: libro de 6 hojas con taxonomía,
-      Kanban y dashboard que se actualiza en 1 clic contra el repositorio Git.
-
-
-      🛠️ Visión Pulse Pro con Supabase y Agentes IA: persistencia en PostgreSQL con
-      Row-Level Security para orquestar una fábrica editorial autónoma.
-
-
-      Cuando la ingeniería y la redacción comparten contratos de datos claros, la
-      velocidad editorial se multiplica sin comprometer el rigor técnico.
-
+      🚀 Cuando la ingeniería y la redacción comparten contratos de datos claros, la velocidad editorial se multiplica sin comprometer el rigor técnico.
 
       📖 Descubre cómo conectar a tus equipos con el Kit de Content Ops: https://datalaria.com/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos/
 
-
-      💬 ¿Cómo resuelves en tu empresa la colaboración entre desarrolladores en Git
-      y equipos editoriales o de marketing?'
+      💬 ¿Cómo resuelves en tu empresa la colaboración entre desarrolladores en Git y equipos editoriales o de marketing?
     hashtags:
     - ContentOps
     - Excel
@@ -85,7 +69,7 @@ es:
     ps_referral_text: Si colaboras con directores de marketing o consultores editoriales,
       este kit les solucionará la gobernanza de contenidos.
   devto:
-    enabled: false
+    enabled: true
     title: 'Gestión Editorial para Equipos SEO y Marketing: de Notion a Excel en 5
       Minutos'
     description: 'Cómo resolver la brecha entre redactores, SEOs y desarrolladores:
@@ -96,7 +80,7 @@ es:
     - contentops
     - automation
     canonical_url: https://datalaria.com/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos/
-    published: false
+    published: true
   coderlegion:
     enabled: false
     title: 'Gestión Editorial para Equipos SEO y Marketing: de Notion a Excel en 5

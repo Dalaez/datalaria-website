@@ -20,41 +20,26 @@ en:
     - Excel
     - Notion
     - Automation
-    web_intent_url: https://x.com/intent/tweet?text=Engineers+want+Git+while+marketing+lives+in+Notion+or+Excel%3A+how+to+build+a+bi-directional+bridge+in+5+minutes+using+Power+Query+M+and+a+Python+CLI.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fpulse-part5-excel-kit-notion-migration-teams%2F&hashtags=ContentOps%2CExcel%2CNotion%2CAutomation
+    web_intent_url: https://x.com/intent/tweet?text=Engineers+want+Git+while+marketing+lives+in+Notion+or+Excel%3A+how+to+build+a+bi-directional+bridge+in+5+minutes+using+Power+Query+M+and+a+Python+CLI.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fpulse-part5-excel-kit-notion-migration-teams%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dpulse-part5-excel-kit-notion-migration-teams%26utm_content%3Den_hook&hashtags=ContentOps%2CExcel%2CNotion%2CAutomation
   linkedin:
-    text: 'One of the most persistent organizational frictions in technology companies
-      occurs right at the cultural border between software engineers and content marketers.
+    text: |-
+      🔀 One of the most persistent organizational frictions in technology companies occurs right at the cultural border between software engineers and content marketers.
 
+      Forcing technical writers and SEO strategists to clone Git repositories and resolve merge conflicts inevitably breeds friction and resistance.
 
-      Forcing technical writers and SEO strategists to clone Git repositories and
-      resolve merge conflicts inevitably breeds friction and resistance.
+      In the final installment of the Datalaria Pulse series, we show how to engineer a bi-directional bridge without imposing foreign tools: 👇
 
+      ⚡ 5-minute Notion migration: a deterministic Python CLI engine that converts exported Notion CSV databases into clean YAML or structured Excel workbooks.
 
-      In the final installment of the Datalaria Pulse series, we show how to engineer
-      a bi-directional bridge without imposing foreign tools: 👇
+      📊 Master Excel Template with Power Query M: a 6-sheet operational workbook with Kanban and Dashboard tabs syncing in 1 click against your Git repository.
 
+      🤖 Pulse Pro cloud architecture: multi-tenant PostgreSQL persistence on Supabase Cloud with Row-Level Security powering an autonomous AI agent factory.
 
-      🛠️ 5-minute Notion migration: a deterministic Python CLI engine that converts
-      exported Notion CSV databases into clean YAML or structured Excel workbooks.
-
-
-      🛠️ Master Excel Template with Power Query M: a 6-sheet operational workbook
-      with Kanban and Dashboard tabs syncing in 1 click against your Git repository.
-
-
-      🛠️ Pulse Pro cloud architecture: multi-tenant PostgreSQL persistence on Supabase
-      Cloud with Row-Level Security powering an autonomous AI agent factory.
-
-
-      When engineering and content teams share structured data contracts, publication
-      velocity multiplies without sacrificing technical rigor.
-
+      🚀 When engineering and content teams share structured data contracts, publication velocity multiplies without sacrificing technical rigor.
 
       📖 Discover how to bridge your teams with the Content Ops Kit: https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/
 
-
-      💬 How does your organization bridge collaboration between engineers working
-      in Git and marketing or editorial teams?'
+      💬 How does your organization bridge collaboration between engineers working in Git and marketing or editorial teams?
     hashtags:
     - ContentOps
     - Excel

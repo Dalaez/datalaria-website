@@ -453,3 +453,38 @@ entries:
   executed_at_utc: '2026-12-01T14:13:01Z'
   notes: 'Ola 3B (T+22h Día +1): Dev.to EN + CoderLegion EN'
   last_error: null
+- id: pulse-part5-2026-12-02-wave2-en-native
+  file_path: content/en/posts/pulse-part5-excel-kit-notion-migration-teams/index.md
+  lang: en
+  wave: 2_en_native
+  channels:
+  - linkedin
+  - x
+  scheduled_at_utc: '2026-12-02T14:30:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 2 (T+7h · Apertura USA): EN Native Social (Brevo desactivado)'
+  last_error: null
+- id: pulse-part5-2026-12-02-wave3a-es-devto
+  file_path: content/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos/index.md
+  lang: es
+  wave: 3a_es_syndication
+  channels:
+  - devto
+  scheduled_at_utc: '2026-12-02T19:30:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 3A (T+12h): Dev.to ES con ventaja de indexación canónica'
+  last_error: null
+- id: pulse-part5-2026-12-02-wave3b-en-syndication
+  file_path: content/en/posts/pulse-part5-excel-kit-notion-migration-teams/index.md
+  lang: en
+  wave: 3b_en_syndication
+  channels:
+  - devto
+  - coderlegion
+  scheduled_at_utc: '2026-12-03T05:30:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 3B (T+22h Día +1): Dev.to EN + CoderLegion EN'
+  last_error: null

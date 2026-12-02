@@ -62,7 +62,7 @@ Con este artículo culminamos el despliegue de la serie **Datalaria Pulse**, con
 
 El enfoque de Datalaria Pulse se apoya en los cuatro pilares fundamentales de la metodología de ingeniería de Datalaria:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_dual_mode_architecture.png" alt="Arquitectura Dual-Mode de Datalaria Pulse: Kit Standalone, Supabase Pro Cloud y Fábrica Autónoma con Agentes de IA" >}}
 flowchart TD
     subgraph STANDALONE ["1. Nivel Standalone (Local y Autónomo)"]
         NOTION["Notion / Airtable (Export CSV)"] --> MIG["migrate_notion.py (Normalizador 5 min)"]
@@ -306,7 +306,7 @@ CREATE POLICY user_schedule_isolation ON pulse.content_schedule
 
 La verdadera potencia de *Content Ops as Code* se manifiesta al incorporar **agentes inteligentes de codificación** (como Google Antigravity con modelos Gemini Argon, o Claude Code) en la cadena de producción de contenidos:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_ai_factory_sequence.png" alt="Diagrama de secuencia de la Fábrica Editorial Autónoma con Agentes de IA en el bucle SDD" >}}
 sequenceDiagram
     autonumber
     actor Editor as Director Editorial

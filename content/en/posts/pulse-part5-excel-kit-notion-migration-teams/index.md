@@ -62,7 +62,7 @@ This publication marks the successful completion of **Datalaria Pulse**, establi
 
 The architectural philosophy of Datalaria Pulse is firmly grounded in the quantitative principles that govern the entire Datalaria portal:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_dual_mode_architecture.png" alt="Datalaria Pulse Dual-Mode Architecture: Standalone Kit, Supabase Pro Cloud, and Autonomous AI Agent Factory" >}}
 flowchart TD
     subgraph STANDALONE ["1. Standalone Tier (Local and Autonomous)"]
         NOTION["Notion / Airtable (CSV Export)"] --> MIG["migrate_notion.py (5-min Normalizer)"]
@@ -305,7 +305,7 @@ CREATE POLICY user_schedule_isolation ON pulse.content_schedule
 
 The true transformational power of *Content Ops as Code* is unlocked when **autonomous agentic coding assistants** (such as Google Antigravity powered by Gemini Argon, or Claude Code) are integrated into the editorial pipeline:
 
-{{< mermaid >}}
+{{< mermaid image="pulse_ai_factory_sequence.png" alt="Sequence diagram of the Autonomous Editorial Factory with AI Agents in the SDD Loop" >}}
 sequenceDiagram
     autonumber
     actor Editor as Editorial Director
