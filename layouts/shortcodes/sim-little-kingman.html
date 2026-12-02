@@ -1,0 +1,574 @@
+{{- /* Shortcode: sim-little-kingman.html — Validate-First Embedded Mini-Simulator (ADR-038 · SPEC-PORTAL-SIM-EMBED v1.1.0) */ -}}
+{{- $isES := eq .Page.Language.Lang "es" -}}
+{{- $lang := cond $isES "es" "en" -}}
+{{- $uid := .Get "id" | default (printf "dl-sim-lk-%d" .Ordinal) -}}
+{{- $checkoutUrl := .Get "checkout_url" | default "https://datalaria.lemonsqueezy.com/checkout/buy/ee578b8e-29d6-4361-ba19-4b0b5abfd89a?embed=1" -}}
+{{- $guideUrl := .Get "guide_url" | default (cond $isES "/es/posts/estimacion-pert-3-puntos/" "/en/posts/pert-3-point-estimation/") -}}
+
+<section class="dl-sim" id="{{ $uid }}" data-sim-id="little_kingman_queues" data-lang="{{ $lang }}" aria-label="{{ if $isES }}Simulador interactivo de Ley de Little y Fórmula de Kingman{{ else }}Interactive Little's Law and Kingman's Formula Simulator{{ end }}">
+  <div class="dl-sim-head">
+    <div class="dl-sim-head-top">
+      <span class="dl-sim-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+        {{ if $isES }}Mini-Simulador Interactivo · Colas &amp; WIP{{ else }}Interactive Mini-Simulator · Queues &amp; WIP{{ end }}
+      </span>
+      <span class="dl-sim-meta" data-lk="timing">{{ if $isES }}Motor VUT + Little · Zero-CDN{{ else }}VUT + Little Engine · Zero-CDN{{ end }}</span>
+    </div>
+    <h3 class="dl-sim-title">
+      {{ if $isES }}Comprueba en vivo dónde colapsa tu backlog (Ley de Little &amp; Kingman){{ else }}Stress-Test Your Backlog Live (Little's Law &amp; Kingman VUT){{ end }}
+    </h3>
+    <p class="dl-sim-sub">
+      {{ if $isES }}Mueve la carga (&rho;), el tamaño de lote (t&#8347;) o las urgencias (c&#8336;&sup2;, c&#8347;&sup2;) y observa cómo se dispara la espera al cruzar el 85 %.{{ else }}Adjust utilization (&rho;), batch size (t&#8347;), or arrival/service variability (c&#8336;&sup2;, c&#8347;&sup2;) to watch queue wait explode past 85%.{{ end }}
+    </p>
+  </div>
+
+  <div class="dl-sim-presets" role="group" aria-label="{{ if $isES }}Escenarios preconfigurados{{ else }}Preset scenarios{{ end }}">
+    <button type="button" class="dl-sim-preset-btn" data-preset="base" aria-pressed="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 17V9"></path><path d="M15 17v-5"></path></svg>
+      <span>{{ if $isES }}Colapso al 85 % (Artículo){{ else }}85% Collapse (Article Base){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-preset="lean" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ if $isES }}Palancas Lean (75 % · Lote 2h){{ else }}Lean Levers (75% · 2h Batch){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn" data-preset="chaos" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span>{{ if $isES }}Caos &amp; Urgencias (90 % · CV&sup2;=2){{ else }}Chaos &amp; Expedites (90% · CV&sup2;=2){{ end }}</span>
+    </button>
+  </div>
+
+  <div class="dl-sim-kpis" aria-live="polite">
+    <div class="dl-sim-kpi" data-kpi="u">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Factor Kingman (U){{ else }}Kingman Factor (U){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-lk="u-factor">5,67x</span>
+      <span class="dl-sim-kpi-note" data-lk="v-factor">V = 1,00</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="wq" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Espera en Cola (W&#8346;){{ else }}Queue Wait (W&#8346;){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-lk="wq-hours">22,7 h</span>
+      <span class="dl-sim-kpi-note" data-lk="ts-note">{{ if $isES }}Trabajo real: 4,0 h{{ else }}Hands-on work: 4.0 h{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="w" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Lead Time Total (W){{ else }}Total Lead Time (W){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-lk="w-hours">26,7 h</span>
+      <span class="dl-sim-kpi-note" data-lk="ratio-note">{{ if $isES }}6,7x tiempo útil{{ else }}6.7x hands-on time{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="wip">
+      <span class="dl-sim-kpi-label">{{ if $isES }}WIP en Curso (Little L){{ else }}Active WIP (Little L){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-lk="wip-tasks">5,7</span>
+      <span class="dl-sim-kpi-note" data-lk="throughput-note">{{ if $isES }}8,5 tareas / sem{{ else }}8.5 tasks / wk{{ end }}</span>
+    </div>
+  </div>
+
+  <div class="dl-sim-sg-banner" data-lk="lean-banner" data-active="false" role="status">
+    <span data-lk="lean-text"></span>
+    <strong data-lk="lean-saved"></strong>
+  </div>
+
+  <div class="dl-sim-chart-wrap">
+    <div class="dl-sim-chart-legend">
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch base"></span>{{ if $isES }}Curva actual (W&#8346; vs &rho;){{ else }}Active curve (W&#8346; vs &rho;){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch neg"></span>{{ if $isES }}Zona de colapso (&rho; &ge; 85 %){{ else }}Collapse zone (&rho; &ge; 85%){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch pos"></span>{{ if $isES }}Zona saludable (&le; 75 %){{ else }}Healthy buffer (&le; 75%){{ end }}</span>
+    </div>
+    <div class="dl-sim-canvas-box">
+      <canvas class="dl-sim-canvas" data-lk="canvas" role="img" aria-label="{{ if $isES }}Curva exponencial de espera en cola según utilización de Kingman{{ else }}Exponential queue wait curve versus utilization from Kingman formula{{ end }}"></canvas>
+    </div>
+  </div>
+
+  <div class="dl-sim-controls">
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-rho">{{ if $isES }}Utilización del Equipo (&rho;){{ else }}Team Utilization (&rho;){{ end }}</label>
+        <span class="dl-sim-val" data-lk="out-rho">85 %</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-rho" type="range" min="30" max="96" step="1" value="85" data-param="rhoPct">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-ts">{{ if $isES }}Tamaño de Lote / Servicio (t&#8347;){{ else }}Batch / Service Time (t&#8347;){{ end }}</label>
+        <span class="dl-sim-val" data-lk="out-ts">4,0 h</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-ts" type="range" min="0.5" max="24" step="0.5" value="4" data-param="tsHours">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-ca2">{{ if $isES }}Variabilidad Llegadas (c&#8336;&sup2;){{ else }}Arrival Variability (c&#8336;&sup2;){{ end }}</label>
+        <span class="dl-sim-val" data-lk="out-ca2">1,0</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-ca2" type="range" min="0.1" max="3.0" step="0.1" value="1.0" data-param="ca2">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-cs2">{{ if $isES }}Variabilidad Servicio (c&#8347;&sup2;){{ else }}Service Variability (c&#8347;&sup2;){{ end }}</label>
+        <span class="dl-sim-val" data-lk="out-cs2">1,0</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-cs2" type="range" min="0.1" max="3.0" step="0.1" value="1.0" data-param="cs2">
+    </div>
+  </div>
+
+  <div class="dl-sim-footer">
+    <p class="dl-sim-diagnosis" data-lk="diagnosis"></p>
+    <div class="dl-sim-footer-actions">
+      <a href="{{ $checkoutUrl }}"
+         class="dl-sim-cta-btn lemonsqueezy-button"
+         data-lk="cta-btn"
+         data-product-name="{{ if $isES }}Pack Suite 3: Control Operativo & PMBOK (5 Modelos){{ else }}Suite 03 Pack: Operational Control & PMBOK (5 Models){{ end }}"
+         target="_blank"
+         rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        <span>{{ if $isES }}Suite 03 PMBOK + RACI · 22 €{{ else }}Suite 03 PMBOK + RACI · €22{{ end }}</span>
+      </a>
+      <a href="{{ $guideUrl }}" class="dl-sim-secondary-link" data-lk="guide-link">
+        {{ if $isES }}o Pack PERT (6 €) →{{ else }}or PERT Pack (€6) →{{ end }}
+      </a>
+    </div>
+  </div>
+</section>
+
+{{- if not ($.Page.Scratch.Get "dl_sim_lk_script_loaded") -}}
+{{- $.Page.Scratch.Set "dl_sim_lk_script_loaded" true -}}
+<script>
+(function () {
+  'use strict';
+
+  function clamp(v, lo, hi) {
+    return v < lo ? lo : (v > hi ? hi : v);
+  }
+
+  function runLittleKingman(params) {
+    var rhoPct = clamp(Number(params.rhoPct !== undefined ? params.rhoPct : 85), 30, 96);
+    var tsHours = clamp(Number(params.tsHours !== undefined ? params.tsHours : 4.0), 0.5, 24.0);
+    var ca2 = clamp(Number(params.ca2 !== undefined ? params.ca2 : 1.0), 0.1, 3.0);
+    var cs2 = clamp(Number(params.cs2 !== undefined ? params.cs2 : 1.0), 0.1, 3.0);
+
+    var rho = rhoPct / 100.0;
+    var v = (ca2 + cs2) / 2.0;
+    var u = rho / (1.0 - rho);
+    var wq = v * u * tsHours;
+    var w = wq + tsHours;
+    var lambdaPerHour = rho / tsHours;
+    var lambdaPerWeek = lambdaPerHour * 40.0;
+    var wip = lambdaPerHour * w;
+    var wipQueue = lambdaPerHour * wq;
+    var waitMultiplier = w / tsHours;
+
+    // Reference article base case (rho=85%, ts=4h, ca2=1, cs2=1)
+    var baseWq = (0.85 / 0.15) * 4.0;
+    var baseW = baseWq + 4.0;
+    var leadReductionPct = ((baseW - w) / baseW) * 100.0;
+
+    return {
+      rhoPct: rhoPct,
+      rho: rho,
+      tsHours: tsHours,
+      ca2: ca2,
+      cs2: cs2,
+      v: v,
+      u: u,
+      wq: wq,
+      w: w,
+      lambdaPerHour: lambdaPerHour,
+      lambdaPerWeek: lambdaPerWeek,
+      wip: wip,
+      wipQueue: wipQueue,
+      waitMultiplier: waitMultiplier,
+      baseW: baseW,
+      leadReductionPct: leadReductionPct
+    };
+  }
+
+  window.__dlSimLittleKingmanEngine = {
+    runLittleKingman: runLittleKingman
+  };
+
+  function trackSimEvent(eventName, params) {
+    try {
+      var payload = Object.assign({ transport_type: 'beacon' }, params || {});
+      try {
+        var aiRef = window.sessionStorage.getItem('dl_ai_referrer');
+        if (aiRef && !payload.ai_referrer) payload.ai_referrer = aiRef;
+      } catch (e) {}
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, payload);
+      } else if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push(Object.assign({ event: eventName }, payload));
+      }
+    } catch (err) {}
+  }
+
+  function fmtNum(val, isES, decimals) {
+    var d = decimals === undefined ? 1 : decimals;
+    var s = val.toFixed(d);
+    return isES ? s.replace('.', ',') : s;
+  }
+
+  function drawHockeyStick(canvas, res, isES) {
+    if (!canvas) return;
+    var box = canvas.parentElement;
+    var cssW = Math.max(260, Math.floor((box && box.clientWidth) || 560));
+    var cssH = Math.max(180, Math.floor((box && box.clientHeight) || 210));
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    if (canvas.width !== cssW * dpr || canvas.height !== cssH * dpr) {
+      canvas.width = cssW * dpr;
+      canvas.height = cssH * dpr;
+    }
+
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+
+    var style = window.getComputedStyle(canvas.closest('.dl-sim') || document.body);
+    var colorPos = style.getPropertyValue('--sim-positive').trim() || '#059669';
+    var colorWarn = style.getPropertyValue('--sim-warn').trim() || '#d97706';
+    var colorNeg = style.getPropertyValue('--sim-danger').trim() || '#e11d48';
+    var colorAccent = style.getPropertyValue('--sim-accent').trim() || '#0284c7';
+    var colorBorder = style.getPropertyValue('--sim-border').trim() || '#cbd5e1';
+    var colorText = style.getPropertyValue('--sim-secondary').trim() || '#64748b';
+
+    var padL = 40, padR = 16, padT = 22, padB = 26;
+    var plotW = cssW - padL - padR;
+    var plotH = cssH - padT - padB;
+    var rhoMin = 30, rhoMax = 96;
+
+    function xFor(rPct) {
+      return padL + ((rPct - rhoMin) / (rhoMax - rhoMin)) * plotW;
+    }
+
+    // Dynamic Y ceiling so both small batches and 96% spikes remain readable
+    var curve92 = res.v * (0.92 / 0.08) * res.tsHours;
+    var base92 = (0.92 / 0.08) * 4.0;
+    var maxY = Math.max(30, Math.min(240, Math.max(res.wq * 1.25, curve92 * 1.05, base92)));
+
+    function yFor(hours) {
+      var clamped = Math.min(hours, maxY);
+      return padT + plotH - (clamped / maxY) * plotH;
+    }
+
+    // Shaded healthy (<=75%) and collapse (>=85%) zones
+    var x75 = xFor(75);
+    var x85 = xFor(85);
+    ctx.fillStyle = colorPos;
+    ctx.globalAlpha = 0.07;
+    ctx.fillRect(padL, padT, x75 - padL, plotH);
+    ctx.fillStyle = colorNeg;
+    ctx.globalAlpha = 0.09;
+    ctx.fillRect(x85, padT, padL + plotW - x85, plotH);
+    ctx.globalAlpha = 1;
+
+    // Horizontal gridlines & Y ticks
+    ctx.font = '500 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.fillStyle = colorText;
+    ctx.strokeStyle = colorBorder;
+    ctx.lineWidth = 1;
+    for (var g = 0; g <= 3; g++) {
+      var yVal = (maxY * g) / 3;
+      var gy = yFor(yVal);
+      ctx.beginPath();
+      ctx.moveTo(padL, gy);
+      ctx.lineTo(padL + plotW, gy);
+      ctx.stroke();
+      ctx.fillText(Math.round(yVal) + 'h', 4, gy + 3);
+    }
+
+    // Vertical 85% threshold line
+    ctx.save();
+    ctx.strokeStyle = colorNeg;
+    ctx.lineWidth = 1.2;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(x85, padT);
+    ctx.lineTo(x85, padT + plotH);
+    ctx.stroke();
+    ctx.restore();
+
+    // Reference base curve (ts=4h, V=1.0)
+    ctx.save();
+    ctx.strokeStyle = colorText;
+    ctx.globalAlpha = 0.45;
+    ctx.lineWidth = 1.4;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath();
+    for (var r0 = rhoMin; r0 <= rhoMax; r0 += 1) {
+      var u0 = (r0 / 100) / (1 - r0 / 100);
+      var px0 = xFor(r0);
+      var py0 = yFor(u0 * 4.0);
+      if (r0 === rhoMin) ctx.moveTo(px0, py0); else ctx.lineTo(px0, py0);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    // Active Kingman curve
+    var lineColor = res.rhoPct >= 85 ? colorNeg : (res.rhoPct >= 75 ? colorWarn : colorPos);
+    ctx.save();
+    ctx.strokeStyle = colorAccent;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    for (var r1 = rhoMin; r1 <= rhoMax; r1 += 1) {
+      var u1 = (r1 / 100) / (1 - r1 / 100);
+      var px1 = xFor(r1);
+      var py1 = yFor(res.v * u1 * res.tsHours);
+      if (r1 === rhoMin) ctx.moveTo(px1, py1); else ctx.lineTo(px1, py1);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    // Current operating point marker
+    var cx = xFor(res.rhoPct);
+    var cy = yFor(res.wq);
+    ctx.beginPath();
+    ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+    ctx.fillStyle = lineColor;
+    ctx.globalAlpha = 0.22;
+    ctx.fill();
+    ctx.globalAlpha = 1;
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, 4.5, 0, Math.PI * 2);
+    ctx.fillStyle = lineColor;
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = '#ffffff';
+    ctx.stroke();
+
+    // Active point callout label
+    ctx.font = '700 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.fillStyle = lineColor;
+    var lbl = Math.round(res.rhoPct) + '% → ' + fmtNum(res.wq, isES, 1) + ' h';
+    var lblW = ctx.measureText(lbl).width;
+    var lblX = clamp(cx - lblW / 2, padL + 2, padL + plotW - lblW - 2);
+    var lblY = cy > padT + 22 ? cy - 11 : Math.min(padT + plotH - 8, cy + 18);
+    ctx.fillText(lbl, lblX, lblY);
+
+    // X-axis labels
+    ctx.fillStyle = colorText;
+    ctx.font = '500 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+    [30, 50, 75, 85, 95].forEach(function (tick) {
+      var txt = tick + '%';
+      var tw = ctx.measureText(txt).width;
+      var tx = clamp(xFor(tick) - tw / 2, padL, padL + plotW - tw);
+      ctx.fillText(txt, tx, cssH - 7);
+    });
+  }
+
+  function initWidget(root) {
+    if (!root || root.dataset.lkInit === '1') return;
+    root.dataset.lkInit = '1';
+
+    var isES = root.dataset.lang === 'es';
+    var simId = root.dataset.simId || 'little_kingman_queues';
+    var state = { rhoPct: 85, tsHours: 4.0, ca2: 1.0, cs2: 1.0 };
+    var interactionCount = 0;
+    var interactTimer = null;
+    var lastResult = null;
+
+    var elU = root.querySelector('[data-lk="u-factor"]');
+    var elV = root.querySelector('[data-lk="v-factor"]');
+    var elWq = root.querySelector('[data-lk="wq-hours"]');
+    var elTsNote = root.querySelector('[data-lk="ts-note"]');
+    var elW = root.querySelector('[data-lk="w-hours"]');
+    var elRatio = root.querySelector('[data-lk="ratio-note"]');
+    var elWip = root.querySelector('[data-lk="wip-tasks"]');
+    var elThroughput = root.querySelector('[data-lk="throughput-note"]');
+    var elBanner = root.querySelector('[data-lk="lean-banner"]');
+    var elBannerText = root.querySelector('[data-lk="lean-text"]');
+    var elBannerSaved = root.querySelector('[data-lk="lean-saved"]');
+    var elDiagnosis = root.querySelector('[data-lk="diagnosis"]');
+    var elCanvas = root.querySelector('[data-lk="canvas"]');
+    var kpiWq = root.querySelector('[data-kpi="wq"]');
+    var kpiW = root.querySelector('[data-kpi="w"]');
+    var ctaBtn = root.querySelector('[data-lk="cta-btn"]');
+
+    var outMap = {
+      rhoPct: root.querySelector('[data-lk="out-rho"]'),
+      tsHours: root.querySelector('[data-lk="out-ts"]'),
+      ca2: root.querySelector('[data-lk="out-ca2"]'),
+      cs2: root.querySelector('[data-lk="out-cs2"]')
+    };
+
+    var sliders = root.querySelectorAll('.dl-sim-range');
+    var presetBtns = root.querySelectorAll('.dl-sim-preset-btn');
+
+    function syncSlidersUI() {
+      sliders.forEach(function (inp) {
+        var key = inp.dataset.param;
+        if (state[key] !== undefined) inp.value = String(state[key]);
+        inp.style.setProperty('--attr-min', inp.min || '0');
+        inp.style.setProperty('--attr-max', inp.max || '100');
+        inp.style.setProperty('--control-value', inp.value);
+
+        var formatted = '';
+        if (key === 'rhoPct') {
+          formatted = Math.round(state[key]) + (isES ? ' %' : '%');
+        } else if (key === 'tsHours') {
+          formatted = fmtNum(state[key], isES, 1) + ' h';
+        } else {
+          formatted = fmtNum(state[key], isES, 1);
+        }
+        if (outMap[key]) outMap[key].textContent = formatted;
+        inp.setAttribute('aria-valuetext', formatted);
+      });
+    }
+
+    function setActivePreset(presetId) {
+      presetBtns.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.dataset.preset === presetId ? 'true' : 'false');
+      });
+    }
+
+    function render() {
+      var res = runLittleKingman(state);
+      lastResult = res;
+
+      elU.textContent = fmtNum(res.u, isES, 2) + 'x';
+      elV.textContent = 'V = ' + fmtNum(res.v, isES, 2);
+
+      elWq.textContent = fmtNum(res.wq, isES, 1) + ' h';
+      elTsNote.textContent = (isES ? 'Trabajo real: ' : 'Hands-on work: ') + fmtNum(res.tsHours, isES, 1) + ' h';
+
+      elW.textContent = fmtNum(res.w, isES, 1) + ' h';
+      elRatio.textContent = fmtNum(res.waitMultiplier, isES, 1) + (isES ? 'x tiempo útil' : 'x hands-on time');
+
+      elWip.textContent = fmtNum(res.wip, isES, 1);
+      elThroughput.textContent = fmtNum(res.lambdaPerWeek, isES, 1) + (isES ? ' tareas / sem' : ' tasks / wk');
+
+      var tone = res.rhoPct >= 85 ? 'danger' : (res.rhoPct >= 75 ? 'warn' : 'positive');
+      kpiWq.setAttribute('data-tone', tone);
+      kpiW.setAttribute('data-tone', tone);
+
+      if (res.leadReductionPct >= 30 && res.rhoPct <= 78) {
+        elBanner.setAttribute('data-active', 'true');
+        elBannerText.textContent = isES
+          ? ('Flujo desatascado: frente al colapso base al 85 % (' + fmtNum(res.baseW, true, 1) + ' h), estas palancas llevan el Lead Time a ' + fmtNum(res.w, true, 1) + ' h.')
+          : ('Queue unstuck: vs the 85% baseline (' + fmtNum(res.baseW, false, 1) + ' h), these levers cut total Lead Time down to ' + fmtNum(res.w, false, 1) + ' h.');
+        elBannerSaved.textContent = (isES ? 'Ahorro Lead Time: -' : 'Lead Time cut: -') + fmtNum(res.leadReductionPct, isES, 1) + (isES ? ' %' : '%');
+      } else {
+        elBanner.setAttribute('data-active', 'false');
+      }
+
+      if (res.rhoPct >= 85) {
+        elDiagnosis.textContent = isES
+          ? ('Zona de colapso (' + Math.round(res.rhoPct) + ' %): cada tarea espera ' + fmtNum(res.wq, true, 1) + ' h antes de tocarse. Prueba arriba «Palancas Lean» o audita tu carga FTE con Suite 03.')
+          : ('Collapse zone (' + Math.round(res.rhoPct) + '%): every task waits ' + fmtNum(res.wq, false, 1) + ' h before work starts. Click "Lean Levers" above or audit FTE load with Suite 03.');
+      } else if (res.rhoPct >= 75) {
+        elDiagnosis.textContent = isES
+          ? ('Zona amarilla (' + Math.round(res.rhoPct) + ' %): estás a un paso del muro exponencial. Protege tus fechas con colchones P90 de PERT y límite de WIP en Suite 03.')
+          : ('Amber zone (' + Math.round(res.rhoPct) + '%): one step away from the exponential cliff. Protect delivery dates with PERT P90 buffers and WIP caps in Suite 03.');
+      } else {
+        elDiagnosis.textContent = isES
+          ? ('Flujo predecible (' + Math.round(res.rhoPct) + ' %): la cola se mantiene bajo control (' + fmtNum(res.wq, true, 1) + ' h). Estandariza RACI FTE, PERT y EVM con Suite 03.')
+          : ('Predictable flow (' + Math.round(res.rhoPct) + '%): queue wait stays controlled (' + fmtNum(res.wq, false, 1) + ' h). Standardize RACI FTE, PERT & EVM with Suite 03.');
+      }
+
+      drawHockeyStick(elCanvas, res, isES);
+    }
+
+    function scheduleInteractTelemetry(controlName) {
+      interactionCount++;
+      window.clearTimeout(interactTimer);
+      interactTimer = window.setTimeout(function () {
+        trackSimEvent('sim_interact', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          control: controlName,
+          interaction_count: interactionCount
+        });
+      }, 1500);
+    }
+
+    sliders.forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var key = inp.dataset.param;
+        state[key] = parseFloat(inp.value);
+        setActivePreset('');
+        syncSlidersUI();
+        render();
+        scheduleInteractTelemetry(key);
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var p = btn.dataset.preset;
+        if (p === 'base') {
+          state = { rhoPct: 85, tsHours: 4.0, ca2: 1.0, cs2: 1.0 };
+        } else if (p === 'lean') {
+          state = { rhoPct: 75, tsHours: 2.0, ca2: 0.6, cs2: 0.6 };
+        } else if (p === 'chaos') {
+          state = { rhoPct: 90, tsHours: 4.0, ca2: 2.0, cs2: 2.0 };
+        }
+        setActivePreset(p);
+        syncSlidersUI();
+        render();
+        trackSimEvent('sim_preset', { sim_id: simId, language: isES ? 'es' : 'en', preset_id: p });
+      });
+    });
+
+    if (ctaBtn) {
+      ctaBtn.addEventListener('click', function () {
+        var r = lastResult ? lastResult.rhoPct : 85;
+        var zone = r >= 85 ? 'collapse_85_plus' : (r >= 75 ? 'warn_75_84' : 'healthy_under_75');
+        trackSimEvent('sim_cta_click', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          target_kit: 'suite-03',
+          rho_zone: zone
+        });
+      });
+    }
+
+    if (typeof window.IntersectionObserver === 'function') {
+      var seen = false;
+      var io = new window.IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!seen && entry.isIntersecting) {
+            seen = true;
+            trackSimEvent('sim_view', {
+              sim_id: simId,
+              language: isES ? 'es' : 'en',
+              page_path: window.location.pathname
+            });
+            io.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+      io.observe(root);
+    }
+
+    if (typeof window.ResizeObserver === 'function' && elCanvas && elCanvas.parentElement) {
+      var ro = new window.ResizeObserver(function () {
+        if (lastResult) drawHockeyStick(elCanvas, lastResult, isES);
+      });
+      ro.observe(elCanvas.parentElement);
+    }
+
+    var themeToggle = document.getElementById('theme-toggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', function () {
+        window.setTimeout(function () {
+          if (lastResult) drawHockeyStick(elCanvas, lastResult, isES);
+        }, 40);
+      });
+    }
+
+    syncSlidersUI();
+    render();
+  }
+
+  function bootAll() {
+    document.querySelectorAll('.dl-sim[data-sim-id="little_kingman_queues"]').forEach(initWidget);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootAll);
+  } else {
+    bootAll();
+  }
+})();
+</script>
+{{- end -}}

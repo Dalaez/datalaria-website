@@ -1,0 +1,70 @@
+es:
+  x:
+    hook: "En 1952 Marvin Minsky y Claude Shannon construyeron la 'Caja Inútil'. Su única función: extender una mano mecánica para apagarse a sí misma."
+    thread:
+      - "1/5 En 1952, Marvin Minsky y Claude Shannon crearon la 'Máquina Definitiva' o Caja Inútil: una caja de madera cuya única función al encenderla era sacar una mano mecánica para apagarse a sí misma. El filósofo Arthur C. Clarke la llamó el símbolo de la ironía cibernética."
+      - "2/5 En 1967, mientras asesoraba a Stanley Kubrick en el rodaje de '2001: Odisea del Espacio' diseñando al superordenador HAL 9000, una llave inglesa cayó desde 10 metros en el plató y casi acaba con su vida. Minsky se salvó por centímetros."
+      - "3/5 En 1969 publicó 'Perceptrons' con Papert, demostrando que una sola capa neuronal no podía resolver la función XOR. El libro congeló la financiación de redes neuronales durante 15 años (primer invierno de la IA), una cicatriz histórica que tardó décadas en sanar."
+      - "4/5 Pero su mayor obra fue 'La Sociedad de la Mente' (1986): la inteligencia no surge de un cerebro monolítico, sino de cientos de agentes diminutos y sin mente cooperando y compitiendo. En 2026, la fiebre de los sistemas multi-agente le da la razón."
+      - "5/5 Descubre la biografía, anécdotas con Kubrick y la arquitectura multi-agente de Marvin Minsky que explica el futuro de la AGI en Datalaria: https://datalaria.com/es/posts/marvin_minsky/"
+    hashtags:
+      - "MarvinMinsky"
+      - "SociedadDeLaMente"
+      - "AgentesIA"
+      - "MultiAgent"
+      - "AGI"
+  linkedin:
+    text: |-
+      🤖 En 1952, en los laboratorios de Bell, Marvin Minsky y Claude Shannon construyeron un artefacto de madera que bautizaron como la "Máquina Definitiva": tenía un único interruptor en la tapa. Al encenderlo, una mano mecánica surgía de su interior, bajaba el interruptor para apagarse a sí misma y volvía a esconderse en la caja.
+
+      Arthur C. Clarke escribió que jamás había visto un ingenio tan aterrador: un sistema cuya única meta final era volver a la quietud absoluta.
+
+      Ese mismo joven fundaría en 1959 el MIT AI Lab, construiría el primer brazo robótico con visión artificial, asesoraría a Stanley Kubrick en '2001: Una Odisea del Espacio' para dar vida a HAL 9000 (donde casi muere aplastado por una llave inglesa en el plató) y publicaría la obra cumbre que hoy rige el diseño de agentes: 'La Sociedad de la Mente' (1986).
+
+      Tres lecciones arquitectónicas de Minsky para la era de los LLMs y la AGI: 👇
+
+      🧩 La mente es un enjambre, no un monolito: la inteligencia no emerge de un procesador mágico omnipotente, sino de decenas de agencias especializadas y "sin mente" que se corrigen, compiten y coordinan entre sí.
+
+      ⚖️ Razón simbólica + aprendizaje distribuido: Minsky nunca creyó que el conexionismo puro (redes neuronales) pudiera alcanzar el sentido común. Se necesitan jerarquías de control, marcos (frames) y censores que veten alucinaciones.
+
+      🛡️ De la teoría a la ingeniería: hoy, la arquitectura multi-agente en Datalaria (squads especializados con verificadores independientes con veto) es la materialización exacta de las agencias de Minsky aplicadas al desarrollo de software y sistemas autónomos.
+
+      📖 Lee el ensayo biográfico y técnico completo sobre Marvin Minsky: https://datalaria.com/es/posts/marvin_minsky/
+
+      💬 ¿Crees que un único modelo fundacional gigante alcanzará la AGI, o el futuro pertenece a enjambres multi-agente especializados como predijo Minsky?
+    hashtags:
+      - "MarvinMinsky"
+      - "SociedadDeLaMente"
+      - "MultiAgent"
+      - "InteligenciaArtificial"
+      - "ArquitecturaDeSoftware"
+      - "AGI"
+  newsletter:
+    archetype: "architecture_inside"
+    subject: "Dentro de La Sociedad de la Mente: por qué la AGI nunca será un LLM monolítico"
+    preheader: "De la Caja Inútil de Shannon a HAL 9000: la arquitectura multi-agente de Marvin Minsky que hoy guía a los sistemas de frontera."
+    hook_paragraphs:
+      - "En 1952, Marvin Minsky y Claude Shannon construyeron una caja de madera con una mano mecánica que salía únicamente para apagarse a sí misma. Aquel artefacto burlón era una lección velada de cibernética: el comportamiento inteligente y la homeostasis son producto de mecanismos simples coordinados."
+      - "En esta entrega navideña de Pioneros y Referentes nos adentramos en el MIT AI Lab de Marvin Minsky: desde su accidente casi mortal en el rodaje de 2001 con Stanley Kubrick hasta su obra cumbre, 'La Sociedad de la Mente', y por qué la arquitectura multi-agente es el verdadero camino hacia la AGI."
+    insights_60s:
+      - "La paradoja del monolito: escalar parámetros en un solo transformer sufre rendimientos decrecientes y alucinaciones incontrolables; la modularidad de Minsky resuelve la especialización funcional."
+      - "Censores y supresores: en 'La Sociedad de la Mente', la cognición superior depende de agencias inhibidoras que vetan impulsos erróneos; el equivalente moderno a los gates de verificación y guardrails de seguridad."
+      - "De la caja inútil a los sistemas autónomos: la AGI no será una caja negra solitaria, sino una federación de subagentes coordinados bajo contratos estrictos y memoria compartida."
+    secondary_cta_label: "Explorar Modelos Cuantitativos y Recursos en Datalaria"
+    secondary_cta_url: "https://datalaria.com/es/recursos/"
+    ps_referral_text: "Si crees que los sistemas multi-agente y la modularidad son el futuro del software y la IA, comparte este análisis histórico y técnico con tu equipo."
+  devto:
+    enabled: true
+    title: "Marvin Minsky: La Sociedad de la Mente, la Caja Inútil y por qué la AGI es Multi-Agente"
+    description: "La fascinante vida de Marvin Minsky: de la 'Ultimate Machine' de Shannon a HAL 9000 y por qué su teoría de La Sociedad de la Mente gobierna los agentes en 2026."
+    tags:
+      - "ai"
+      - "multiagent"
+      - "architecture"
+      - "history"
+    canonical_url: "https://datalaria.com/es/posts/marvin_minsky/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Marvin Minsky: La Sociedad de la Mente y Sistemas Multi-Agente"
+    description: "Perfil histórico y arquitectónico sobre Marvin Minsky y la inteligencia distribuida."

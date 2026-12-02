@@ -49,11 +49,11 @@ def build_brevo_manifest() -> dict:
             {
                 "step": 1,
                 "type": "warmup",
-                "send_date": "2027-01-14T09:00:00+01:00",
-                "days_before_launch": 5,
+                "send_date": "2027-01-09T09:00:00+01:00",
+                "days_before_launch": 3,
                 "subjects": {
-                    "es": "¿Por qué el vibe coding colapsa a las 48 horas? (La solución Helix llega el 19 de enero)",
-                    "en": "Why vibe coding collapses after 48 hours (Helix launches January 19)"
+                    "es": "¿Por qué el vibe coding colapsa a las 48 horas? (La solución Helix llega el 12 de enero)",
+                    "en": "Why vibe coding collapses after 48 hours (Helix launches January 12)"
                 },
                 "preview_text": {
                     "es": "3 razones por las que pedirle a la IA que programe sin especificación técnica es una receta para el desastre.",
@@ -68,7 +68,7 @@ def build_brevo_manifest() -> dict:
             {
                 "step": 2,
                 "type": "launch",
-                "send_date": "2027-01-19T09:00:00+01:00",
+                "send_date": "2027-01-12T09:00:00+01:00",
                 "days_before_launch": 0,
                 "subjects": {
                     "es": "🚀 Datalaria Helix ha llegado: Gobierna tu IA con 12 agentes, CLI determinista y 50 % de descuento Early-Bird",
@@ -87,8 +87,8 @@ def build_brevo_manifest() -> dict:
             {
                 "step": 3,
                 "type": "closing",
-                "send_date": "2027-02-16T09:00:00+01:00",
-                "days_before_launch": -28,
+                "send_date": "2027-01-16T09:00:00+01:00",
+                "days_before_launch": -4,
                 "subjects": {
                     "es": "⏳ Últimas 48h de oferta Early-Bird (19 €): El caso MarginGuard B2B y el fin del precio de lanzamiento de Helix",
                     "en": "⏳ Final 48h of Early-Bird pricing (19 €): MarginGuard B2B case study and the end of Helix launch offer"
@@ -250,7 +250,7 @@ def generate_email_templates() -> dict[str, str]:
         lang="es",
         title="¿Por qué el vibe coding colapsa a las 48 horas de vida?",
         preheader="3 razones por las que pedirle a la IA que programe sin especificación técnica es una receta para el desastre.",
-        badge_text="Anticipación · Lanzamiento 19 Enero",
+        badge_text="Anticipación · Helix Launch Week 12–16 Enero",
         insights=[
             "Pedirle a un LLM que evalúe su propio código es una cámara de eco probabilística.",
             "Cargar 12 agentes simultáneamente desperdicia un 87 % de tokens innecesarios.",
@@ -260,7 +260,7 @@ def generate_email_templates() -> dict[str, str]:
             "Hola {{ contact.FIRSTNAME | default: 'desarrollador' }},",
             "En las últimas semanas hemos visto una oleada de entusiasmo en torno al <em>vibe coding</em>. La promesa de construir software completo simplemente conversando en lenguaje natural parece mágica durante los primeros dos días.",
             "Pero al tercer día sobreviene el colapso: regresiones invisibles, arquitecturas desarticuladas y una deuda técnica que exige reescribir todo desde cero.",
-            "El <strong>martes 19 de enero</strong> lanzamos oficialmente <strong>Datalaria Helix</strong>: la metodología Spec-Driven Development (SDD) gobernada por un escuadrón de 12 agentes especializados, adaptadores multi-herramienta y un CLI en Python puro con cero dependencias.",
+            "El <strong>martes 12 de enero</strong> arrancamos oficialmente la <strong>Helix Launch Week (12–16 de enero)</strong> de <strong>Datalaria Helix</strong>: 5 entregas consecutivas sobre la metodología Spec-Driven Development (SDD) gobernada por un escuadrón de 12 agentes especializados, adaptadores multi-herramienta y un CLI en Python puro con cero dependencias.",
             "Para que puedas comprobarlo de inmediato, hemos abierto un <strong>Sandbox gratuito en el navegador</strong> donde puedes auditar la calidad de tus especificaciones y generar paquetes PKZIP en memoria sin instalar nada."
         ],
         hero_img_url="https://datalaria.com/images/recursos/helix-preview-es.png",
@@ -268,7 +268,7 @@ def generate_email_templates() -> dict[str, str]:
         hero_alt="Datalaria Helix Spec Builder Sandbox Preview",
         cta1_text="⚡ Probar el Helix Spec Builder Gratuito →",
         cta1_url="https://datalaria.com/apps/helix/?utm_source=brevo&utm_medium=email&utm_campaign=helix_launch_jan2027&utm_content=email_01_cta_sandbox",
-        cta2_text="📖 Leer la Parte 1 de la Serie: El ADN de tu App (Llega el 19 Ene)",
+        cta2_text="📖 Leer la Parte 1 de la Serie: El ADN de tu App (Llega el 12 Ene)",
         cta2_url="https://datalaria.com/es/posts/helix-parte1-especificacion-adn-escuadron-12-agentes/?utm_source=brevo&utm_medium=email&utm_campaign=helix_launch_jan2027&utm_content=email_01_cta_article",
         footer_note="Estás recibiendo este correo porque te inscribiste en la lista de espera de Datalaria Helix. Si prefieres no recibir actualizaciones, puedes darte de baja en cualquier momento."
     )
@@ -278,7 +278,7 @@ def generate_email_templates() -> dict[str, str]:
         lang="en",
         title="Why vibe coding collapses after 48 hours of life",
         preheader="3 reasons why prompting AI without technical specifications is a recipe for codebase collapse.",
-        badge_text="Teaser · Launching January 19",
+        badge_text="Teaser · Helix Launch Week Jan 12–16",
         insights=[
             "Asking an LLM to evaluate its own code creates a probabilistic echo chamber.",
             "Dumping 12 agents at once wastes 87% of context tokens needlessly.",
@@ -288,7 +288,7 @@ def generate_email_templates() -> dict[str, str]:
             "Hello {{ contact.FIRSTNAME | default: 'engineer' }},",
             "In recent months, the industry has experienced an explosion of enthusiasm around <em>vibe coding</em>. The promise of generating production-ready software purely through casual chat sounds miraculous for the first 48 hours.",
             "Yet by day three, projects inevitably hit a wall: silent regression bugs, fragmented architectures, and compounding technical debt forcing a complete rewrite.",
-            "On <strong>Tuesday, January 19</strong>, we are officially launching <strong>Datalaria Helix</strong>: the Spec-Driven Development (SDD) engineering operating system powered by a 12-agent squad, multi-tool adapters, and a zero-dependency Python CLI.",
+            "On <strong>Tuesday, January 12</strong>, we are kicking off <strong>Helix Launch Week (Jan 12–16)</strong> for <strong>Datalaria Helix</strong>: 5 consecutive daily drops covering our Spec-Driven Development (SDD) engineering operating system powered by a 12-agent squad, multi-tool adapters, and a zero-dependency Python CLI.",
             "To experience this firsthand, we have deployed a <strong>free interactive browser sandbox</strong> where you can audit technical specifications and download in-memory PKZIP packages without installing a single package."
         ],
         hero_img_url="https://datalaria.com/images/recursos/helix-preview-en.png",
@@ -296,7 +296,7 @@ def generate_email_templates() -> dict[str, str]:
         hero_alt="Datalaria Helix Spec Builder Sandbox Preview",
         cta1_text="⚡ Launch the Free Helix Spec Builder →",
         cta1_url="https://datalaria.com/apps/helix/?utm_source=brevo&utm_medium=email&utm_campaign=helix_launch_jan2027&utm_content=email_01_cta_sandbox_en",
-        cta2_text="📖 Read Part 1 of the Series: The App's DNA (Coming Jan 19)",
+        cta2_text="📖 Read Part 1 of the Series: The App's DNA (Coming Jan 12)",
         cta2_url="https://datalaria.com/en/posts/helix-part1-spec-dna-12-agent-engineering-squad/?utm_source=brevo&utm_medium=email&utm_campaign=helix_launch_jan2027&utm_content=email_01_cta_article_en",
         footer_note="You received this email because you joined the Datalaria Helix waitlist. Unsubscribe anytime."
     )
@@ -425,7 +425,7 @@ def build_social_pack_markdown() -> str:
     posts_meta = [
         {
             "part": 1,
-            "date": "2027-01-19",
+            "date": "2027-01-12",
             "title_es": "La Especificación es el ADN de tu App: Por Qué el Vibe Coding Colapsa a las 48 Horas",
             "title_en": "The Specification is Your App's DNA: Why Vibe Coding Collapses After 48 Hours",
             "url_es": "https://datalaria.com/es/posts/helix-parte1-especificacion-adn-escuadron-12-agentes/",
@@ -435,7 +435,7 @@ def build_social_pack_markdown() -> str:
         },
         {
             "part": 2,
-            "date": "2027-01-26",
+            "date": "2027-01-13",
             "title_es": "Triaje Determinista XS–XL y Adaptadores Multi-Herramienta: Reduciendo un 87 % de Tokens",
             "title_en": "Deterministic Triage (XS–XL) and Multi-Tool Adapters: Slashing 87% of Context Tokens",
             "url_es": "https://datalaria.com/es/posts/helix-parte2-triaje-determinista-adaptadores-antigravity-claude-cursor/",
@@ -445,7 +445,7 @@ def build_social_pack_markdown() -> str:
         },
         {
             "part": 3,
-            "date": "2027-02-02",
+            "date": "2027-01-14",
             "title_es": "El Músculo Determinista: CLI helix.py en Python Puro, SpecQualityScore y Rollback Automático",
             "title_en": "The Deterministic Muscle: Zero-Dependency Python CLI helix.py, SpecQualityScore, and Automatic Rollback",
             "url_es": "https://datalaria.com/es/posts/helix-parte3-cli-python-cero-dependencias-spec-score-rollback/",
@@ -455,7 +455,7 @@ def build_social_pack_markdown() -> str:
         },
         {
             "part": 4,
-            "date": "2027-02-09",
+            "date": "2027-01-15",
             "title_es": "Helix Spec Builder en React 19: Empaquetado PKZIP Client-Side y Exportador de Mega-Prompt",
             "title_en": "Helix Spec Builder in React 19: Client-Side PKZIP Packaging and Mega-Prompt Exporter",
             "url_es": "https://datalaria.com/es/posts/helix-parte4-sandbox-react-spec-builder-zip-client-side/",
@@ -465,7 +465,7 @@ def build_social_pack_markdown() -> str:
         },
         {
             "part": 5,
-            "date": "2027-02-16",
+            "date": "2027-01-16",
             "title_es": "Evidencia Empírica de Veto: La Auditoría de Pulse, el Caso MarginGuard B2B y los Kits Comerciales",
             "title_en": "Empirical Veto in Action: Pulse Audit, MarginGuard B2B Case Study, and Commercial Kits",
             "url_es": "https://datalaria.com/es/posts/helix-parte5-casos-reales-operacion-crisol-pulse-marginguard-kits/",
@@ -478,7 +478,7 @@ def build_social_pack_markdown() -> str:
     md = [
         "# Datalaria Helix — Social Launch Pack (LinkedIn & X / Twitter)",
         "",
-        "> **Calendario de Difusión Oficial:** Martes semanales desde el **19 de enero al 16 de febrero de 2027**.",
+        "> **Calendario de Difusión Oficial (Helix Launch Week):** 5 entregas diarias consecutivas del **12 al 16 de enero de 2027**.",
         "> Todos los enlaces X cuentan con botones **Web Intent** pre-configurados para publicación en 1 clic.",
         "",
         "---",

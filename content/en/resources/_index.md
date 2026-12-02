@@ -916,7 +916,7 @@ Details ℹ️
       <details class="catalog-faq-item">
         <summary>When will scheduled upcoming kits (pack-obs and Datalaria Helix) unlock?</summary>
         <div class="catalog-faq-body">
-          <p>We enforce strict QA-gated launch dates: <strong>IEC 62402 Obsolescence &amp; LTB Kit (pack-obs)</strong> launches on <strong>December 9, 2026</strong> (you can test the free Agentic Radar v2.0 Sandbox today), and <strong>Datalaria Helix (12-Agent SDD OS)</strong> launches on <strong>January 19, 2027</strong> with Early-Bird waitlist pricing at 19 € (List 39 €).</p>
+          <p>We enforce strict QA-gated launch dates: <strong>IEC 62402 Obsolescence &amp; LTB Kit (pack-obs)</strong> launches on <strong>December 9, 2026</strong> (you can test the free Agentic Radar v2.0 Sandbox today), and <strong>Datalaria Helix (12-Agent SDD OS)</strong> launches on <strong>January 12, 2027</strong> with Early-Bird waitlist pricing at 19 € (List 39 €).</p>
         </div>
       </details>
     </div>

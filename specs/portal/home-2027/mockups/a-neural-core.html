@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mockup A · Neural Core — Datalaria Home 2027</title>
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   MOCKUP A · "NEURAL CORE"  (prototipo paralelo — NO es producción)
+   Concepto: logo convertido en un núcleo neuronal 3D interactivo que
+   actúa como mapa de navegación de Datalaria. Modo oscuro AI-futurista.
+   ===================================================================== */
+:root{
+  --bg:#060a13; --bg-2:#0a1020; --surface:rgba(255,255,255,.035); --surface-2:rgba(255,255,255,.06);
+  --border:rgba(255,255,255,.08); --border-2:rgba(255,255,255,.14);
+  --text:#e8eef8; --muted:#93a3ba; --dim:#64748b;
+  --blue:#3a7bd5; --teal:#2ec4a0; --violet:#8b7cf6; --amber:#f5b84c;
+  --grad:linear-gradient(120deg,#5b9cf0 0%,#2ec4a0 100%);
+  --radius:20px; --maxw:1200px;
+  --f-display:"Outfit",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--f-mono)}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Mockup ribbon ---------- */
+.mock-ribbon{position:fixed;left:12px;bottom:12px;z-index:90;font:600 .72rem/1 var(--f-mono);letter-spacing:.04em;background:rgba(139,124,246,.16);border:1px solid rgba(139,124,246,.4);color:#cfc8ff;padding:8px 12px;border-radius:999px;backdrop-filter:blur(8px)}
+.mock-ribbon a{text-decoration:underline}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:50;height:64px;backdrop-filter:blur(14px) saturate(140%);background:rgba(6,10,19,.62);border-bottom:1px solid var(--border)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.15rem var(--f-display);letter-spacing:-.01em}
+.brand svg{width:28px;height:28px}
+.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-links a{padding:8px 12px;border-radius:10px;color:var(--muted);font-size:.92rem;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--text);background:var(--surface-2)}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.kbd-search{display:flex;align-items:center;gap:10px;height:38px;padding:0 10px 0 12px;border:1px solid var(--border);border-radius:11px;background:var(--surface);color:var(--dim);font-size:.85rem;cursor:pointer}
+.kbd-search kbd{font:600 .7rem var(--f-mono);border:1px solid var(--border-2);border-radius:6px;padding:2px 6px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;font:600 .95rem var(--f-body);border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn-primary{background:var(--grad);color:#04121a;box-shadow:0 8px 30px -8px rgba(46,196,160,.55)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 36px -8px rgba(46,196,160,.7)}
+.btn-ghost{background:var(--surface);border-color:var(--border-2);color:var(--text)}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-sm{min-height:38px;padding:0 14px;font-size:.88rem;border-radius:10px}
+.lang{font:600 .8rem var(--f-mono);color:var(--muted);padding:8px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:calc(100svh - 64px);display:grid;align-items:center;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:
+   radial-gradient(60% 55% at 70% 45%,rgba(58,123,213,.22),transparent 70%),
+   radial-gradient(40% 40% at 85% 75%,rgba(46,196,160,.16),transparent 70%),
+   radial-gradient(35% 35% at 10% 10%,rgba(139,124,246,.12),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(70% 60% at 60% 50%,#000 30%,transparent 80%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;padding-block:32px 48px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);font-size:.82rem;color:var(--muted);transition:border-color .2s}
+.eyebrow:hover{border-color:rgba(46,196,160,.5)}
+.eyebrow .tag{font:600 .68rem var(--f-mono);letter-spacing:.06em;color:#05211b;background:var(--teal);padding:3px 8px;border-radius:999px}
+.eyebrow b{color:var(--text);font-weight:600}
+h1{font:800 clamp(2.3rem,4.6vw,3.9rem)/1.03 var(--f-display);letter-spacing:-.035em;margin:22px 0 18px;text-wrap:balance}
+.lede{font-size:clamp(1.02rem,1.3vw,1.15rem);color:var(--muted);max-width:34ch;margin:0 0 30px;text-wrap:pretty}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:24px;border-top:1px solid var(--border)}
+.stat b{display:block;font:700 1.6rem/1 var(--f-display);letter-spacing:-.02em}
+.stat span{font-size:.78rem;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+
+.core{position:relative;aspect-ratio:1/1;width:100%;max-width:720px;justify-self:center;touch-action:pan-y}
+.core canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.core canvas.dragging{cursor:grabbing}
+.core-hint{position:absolute;left:50%;bottom:2%;translate:-50% 0;font:500 .74rem var(--f-mono);color:var(--dim);letter-spacing:.06em;white-space:nowrap;display:flex;gap:10px;align-items:center}
+.core-pause{position:absolute;right:4%;top:4%;width:40px;height:40px;border-radius:12px;border:1px solid var(--border-2);background:rgba(6,10,19,.6);color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.core-pause:hover{color:var(--text)}
+.tip{position:absolute;z-index:3;pointer-events:none;min-width:200px;max-width:260px;padding:12px 14px;border-radius:14px;background:rgba(10,16,32,.86);border:1px solid var(--border-2);backdrop-filter:blur(10px);box-shadow:0 20px 50px -20px rgba(0,0,0,.8);opacity:0;translate:0 6px;transition:opacity .15s,translate .15s}
+.tip.show{opacity:1;translate:0 0}
+.tip .g{font:600 .66rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.tip .t{font:600 1rem var(--f-display);margin:2px 0}
+.tip .m{font-size:.8rem;color:var(--muted)}
+.tip .c{font-size:.74rem;color:var(--teal);margin-top:6px}
+
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.legend-label{width:100%;font:600 .7rem var(--f-mono);letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);font-size:.85rem;color:var(--muted);transition:all .2s}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.chip:hover,.chip.on{color:var(--text);border-color:color-mix(in oklab,var(--c) 60%,transparent);background:color-mix(in oklab,var(--c) 12%,transparent)}
+
+/* ---------- Now strip ---------- */
+.now{margin-top:-8px;position:relative;z-index:2}
+.now-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.now-card{display:flex;gap:14px;align-items:center;padding:12px;border-radius:16px;border:1px solid var(--border);background:var(--bg-2);transition:border-color .2s,transform .2s}
+.now-card:hover{border-color:var(--border-2);transform:translateY(-2px)}
+.now-card img,.now-card .ph{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+.now-card .ph{display:grid;place-items:center;background:linear-gradient(135deg,rgba(58,123,213,.3),rgba(46,196,160,.3));font:700 .8rem var(--f-mono)}
+.now-card small{font:600 .66rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.now-card p{margin:2px 0 0;font:600 .92rem/1.3 var(--f-display);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- Sections ---------- */
+section.block{padding:110px 0 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sec-tag{font:600 .74rem var(--f-mono);letter-spacing:.12em;color:var(--teal);text-transform:uppercase}
+h2{font:700 clamp(1.8rem,3.2vw,2.6rem)/1.1 var(--f-display);letter-spacing:-.025em;margin:8px 0 0;text-wrap:balance}
+.sec-head p{color:var(--muted);max-width:44ch;margin:0}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(150px,auto);gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--border);background:var(--bg-2);padding:26px;display:flex;flex-direction:column;transition:border-color .25s}
+.tile:hover{border-color:var(--border-2)}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(500px circle at var(--mx,50%) var(--my,0%),rgba(46,196,160,.09),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tile:hover::before{opacity:1}
+.tile h3{font:700 1.3rem/1.2 var(--f-display);margin:6px 0 8px;letter-spacing:-.01em}
+.tile p{color:var(--muted);font-size:.92rem;margin:0}
+.tile .k{font:600 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.tile .more{margin-top:auto;padding-top:18px;font-weight:600;font-size:.9rem;color:var(--teal)}
+.t-blog{grid-column:span 3;grid-row:span 2}
+.t-kits{grid-column:span 3;grid-row:span 2;background:linear-gradient(160deg,rgba(58,123,213,.16),rgba(6,10,19,0) 60%),var(--bg-2)}
+.t-apps{grid-column:span 2;grid-row:span 2;padding:0}
+.t-lab{grid-column:span 2}
+.t-news{grid-column:span 2}
+.t-pro{grid-column:span 2;background:linear-gradient(140deg,rgba(139,124,246,.18),transparent 70%),var(--bg-2)}
+.t-num{grid-column:span 2}
+.pillars{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.pillars a{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:10px 12px;border-radius:12px;transition:background .2s}
+.pillars a:hover{background:var(--surface-2)}
+.pillars .n{font:600 .82rem var(--f-mono);color:var(--muted)}
+.pillars .bar{grid-column:1/-1;height:4px;border-radius:4px;background:var(--surface-2);overflow:hidden}
+.pillars .bar i{display:block;height:100%;width:var(--w);background:var(--c);border-radius:4px}
+.kit-list{display:grid;gap:10px;margin:18px 0 0}
+.kit{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:rgba(6,10,19,.4)}
+.kit span{font-size:.9rem}
+.kit b{font:700 1rem var(--f-display)}
+.kit.feat{border-color:rgba(245,184,76,.45);background:rgba(245,184,76,.07)}
+.kit.feat b{color:var(--amber)}
+.kit s{color:var(--dim);font-size:.8rem;margin-right:6px}
+.t-apps img{width:100%;height:56%;object-fit:cover;border-bottom:1px solid var(--border)}
+.t-apps .body{padding:20px 22px;display:flex;flex-direction:column;flex:1}
+.ver{display:inline-flex;font:600 .7rem var(--f-mono);padding:3px 8px;border-radius:6px;background:rgba(46,196,160,.14);color:var(--teal)}
+.news-form{display:flex;gap:8px;margin-top:14px}
+.news-form input{flex:1;min-width:0;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--border-2);background:rgba(0,0,0,.25);color:var(--text);font:inherit}
+.big-num{font:800 3.2rem/1 var(--f-display);letter-spacing:-.04em}
+
+/* Apps rail */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(340px,82%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.app{scroll-snap-align:start;border-radius:18px;border:1px solid var(--border);background:var(--bg-2);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.app:hover{transform:translateY(-4px);border-color:var(--border-2)}
+.app img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.app .body{padding:18px 20px 20px}
+.app h3{font:700 1.1rem var(--f-display);margin:8px 0 4px}
+.app p{color:var(--muted);font-size:.88rem;margin:0}
+.badge{font:600 .66rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--surface-2);color:var(--muted)}
+.badge.ai{background:rgba(139,124,246,.16);color:#c4bbff}
+
+/* CTA band */
+.band{margin-top:110px;border-radius:28px;padding:56px;border:1px solid var(--border-2);position:relative;overflow:hidden;
+  background:radial-gradient(60% 120% at 100% 0%,rgba(46,196,160,.22),transparent 60%),radial-gradient(60% 120% at 0% 100%,rgba(58,123,213,.25),transparent 60%),var(--bg-2);
+  display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.band h2{margin:0 0 12px}
+.band p{color:var(--muted);margin:0}
+.band .steps{display:grid;gap:10px;font-size:.92rem}
+.band .steps div{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.25);border:1px solid var(--border)}
+.band .steps b{font:700 .8rem var(--f-mono);color:var(--teal)}
+
+footer{margin-top:90px;border-top:1px solid var(--border);padding:36px 0 80px;color:var(--dim);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+
+/* Scroll-driven reveal (progressive enhancement, Modern Web Guidance: scroll-entry-exit-effects) */
+@media (prefers-reduced-motion:no-preference){
+  @supports ((animation-timeline:view()) and (animation-range:entry)){
+    @keyframes rise{from{opacity:.88;translate:0 22px}}
+    .reveal{animation:rise auto linear backwards;animation-timeline:view();animation-range:entry 0% entry 55%}
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .nav-links{display:none}
+  .hero-grid{grid-template-columns:1fr;text-align:left}
+  .core{max-width:560px;order:-1;margin-top:-10px}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .t-blog,.t-kits{grid-column:span 2}
+  .t-apps{grid-column:span 2;grid-row:span 1}
+  .t-apps img{height:200px}
+  .t-lab,.t-news,.t-pro,.t-num{grid-column:span 1}
+  .band{grid-template-columns:1fr;padding:36px}
+  .now-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .nav{height:56px}
+  .kbd-search span,.kbd-search kbd{display:none}
+  .nav .btn-sm{display:none}
+  .hero{min-height:auto}
+  .core{max-width:400px}
+  .core-hint span:not(:first-child){display:none}
+  .stats{gap:20px}
+  .t-lab,.t-news,.t-pro,.t-num{grid-column:span 2}
+  .band{padding:28px 22px}
+  section.block{padding-top:80px}
+}
+</style>
+</head>
+<body>
+
+<div class="mock-ribbon">MOCKUP A · Neural Core · <a href="index.html">← comparador</a></div>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Datalaria — inicio">
+      <svg viewBox="0 0 330 330" aria-hidden="true"><use href="#logo-mark"/></svg>
+      Datalaria
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#blog">Blog</a><a href="#kits">Kits B2B</a><a href="#apps">Apps</a><a href="#lab">Lab</a><a href="#pro">Proyectos</a><a href="#">Sobre mí</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="kbd-search" type="button" aria-label="Buscar (Ctrl+K)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Buscar o preguntar a la IA</span><kbd>Ctrl K</kbd>
+      </button>
+      <span class="lang">ES</span>
+      <a class="btn btn-primary btn-sm" href="#news">Suscribirme</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ======================= HERO ======================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <a class="eyebrow" href="#apps"><span class="tag">NUEVO</span><span><b>LifeOps v1.2.0</b> · paginación server-side y modo móvil</span><span aria-hidden="true">→</span></a>
+      <h1>Datos, operaciones e IA <span class="grad-text">que llegan a producción.</span></h1>
+      <p class="lede">Modelos cuantitativos, apps y kits ejecutivos para decidir mejor — y el código para construirlos.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#kits">Explorar Kits B2B</a>
+        <a class="btn btn-ghost" href="#blog">Leer el blog →</a>
+      </div>
+      <div class="legend" role="group" aria-label="Explora el núcleo Datalaria">
+        <span class="legend-label">Explora el núcleo</span>
+        <a class="chip" href="#blog" data-group="blog" style="--c:#5b9cf0"><i></i>Blog · 123</a>
+        <a class="chip" href="#kits" data-group="kits" style="--c:#f5b84c"><i></i>Kits B2B · 13</a>
+        <a class="chip" href="#apps" data-group="apps" style="--c:#2ec4a0"><i></i>Apps · 7</a>
+        <a class="chip" href="#lab" data-group="lab" style="--c:#8b7cf6"><i></i>Lab &amp; Arcade</a>
+      </div>
+    </div>
+
+    <div class="core" id="core">
+      <canvas id="core-canvas" role="img" aria-label="Logotipo de Datalaria en 3D: red de nodos interactiva que representa las áreas Blog, Kits, Apps y Laboratorio"></canvas>
+      <div class="tip" id="tip" aria-hidden="true"><div class="g" id="tip-g"></div><div class="t" id="tip-t"></div><div class="m" id="tip-m"></div><div class="c">Clic para explorar →</div></div>
+      <button class="core-pause" id="core-pause" type="button" aria-label="Pausar animación">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" id="pause-ico"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+      <div class="core-hint" aria-hidden="true"><span>⟲ ARRASTRA PARA GIRAR</span><span>·</span><span>PASA EL CURSOR POR LOS NODOS</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NOW STRIP ======================= -->
+<div class="wrap now">
+  <div class="now-grid">
+    <a class="now-card" href="#"><img src="../../../../content/es/posts/magnific_ai/cover.png" alt="" width="64" height="64"><div><small style="color:#5b9cf0">Última publicación</small><p>Magnific AI: cómo 2 españoles revolucionaron el upscaling con IA</p></div></a>
+    <a class="now-card" href="#"><img src="../../../../content/es/posts/dafo-cuantitativo-matriz-came/cover.png" alt="" width="64" height="64"><div><small style="color:#f5b84c">Más leído</small><p>DAFO Cuantitativo y Matriz CAME: estrategia con números</p></div></a>
+    <a class="now-card" href="#"><img src="../../../../content/es/apps/weather/cover.png" alt="" width="64" height="64"><div><small style="color:#2ec4a0">App destacada</small><p>Weather Intelligence v3.3 · 168 ciudades e IA vs. OWM</p></div></a>
+  </div>
+</div>
+
+<!-- ======================= ECOSISTEMA (BENTO) ======================= -->
+<section class="block" id="blog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="sec-tag">01 · Ecosistema</span><h2>Un solo núcleo, cuatro formas de aportar valor</h2></div>
+      <p>Aprende en el blog, decide con los kits, prueba las apps y, si lo necesitas, construimos tu sistema juntos.</p>
+    </div>
+
+    <div class="bento">
+      <article class="tile t-blog reveal">
+        <span class="k">Blog · 123 artículos · ES/EN</span>
+        <h3>Conocimiento técnico y estratégico, en 5 pilares</h3>
+        <p>Del razonamiento de los LLM a la matriz CAME, con código, datos y casos reales.</p>
+        <ul class="pillars">
+          <li><a href="#"><span>IA, Ingeniería &amp; Proyectos</span><span class="n">64</span><span class="bar"><i style="--w:100%;--c:#5b9cf0"></i></span></a></li>
+          <li><a href="#"><span>Estrategia &amp; Operaciones</span><span class="n">20</span><span class="bar"><i style="--w:31%;--c:#2ec4a0"></i></span></a></li>
+          <li><a href="#"><span>Startups &amp; Casos</span><span class="n">14</span><span class="bar"><i style="--w:22%;--c:#f5b84c"></i></span></a></li>
+          <li><a href="#"><span>Pioneros &amp; Referentes</span><span class="n">13</span><span class="bar"><i style="--w:20%;--c:#8b7cf6"></i></span></a></li>
+          <li><a href="#"><span>Cultura Tech &amp; Media</span><span class="n">12</span><span class="bar"><i style="--w:19%;--c:#ef7b9c"></i></span></a></li>
+        </ul>
+        <a class="more" href="#">Ver todo el archivo →</a>
+      </article>
+
+      <article class="tile t-kits reveal" id="kits">
+        <span class="k">Executive Decision Packs · Lemon Squeezy</span>
+        <h3>Defiende tu próxima decisión ante el Comité</h3>
+        <p>Excel protegido + deck 16:9 + guía PDF. Descarga inmediata y factura B2B.</p>
+        <div class="kit-list">
+          <div class="kit"><span>Suite 1 · Estrategia MBA</span><b><s>28€</s>19€</b></div>
+          <div class="kit"><span>Suite 2 · Toma de Decisiones</span><b><s>20€</s>15€</b></div>
+          <div class="kit"><span>Cuadro de Mando EVM · Curva S</span><b><s>25€</s>8€</b></div>
+          <div class="kit feat"><span>MEGA BUNDLE · 13 kits</span><b><s>82€</s>39€</b></div>
+        </div>
+        <a class="more" href="#">Ver catálogo completo →</a>
+      </article>
+
+      <article class="tile t-apps reveal" id="apps">
+        <img src="../../../../content/es/apps/lifeops/cover.png" alt="Captura de LifeOps" decoding="sync">
+        <div class="body">
+          <span class="k">App insignia <span class="ver">v1.2.0</span></span>
+          <h3>LifeOps</h3>
+          <p>Tu sistema operativo personal: deporte, lecturas, Kanban y analítica 360°.</p>
+          <a class="more" href="#apps-rail">Ver las 7 apps →</a>
+        </div>
+      </article>
+
+      <article class="tile t-lab reveal" id="lab">
+        <span class="k">Lab &amp; Arcade</span>
+        <h3>Juega mientras aprendes</h3>
+        <p>Neon Snake, Flashcards, Ábaco Arcade y Lector Arcade.</p>
+        <a class="more" href="#">Entrar al Lab →</a>
+      </article>
+
+      <article class="tile t-num reveal">
+        <span class="k">Construido en abierto</span>
+        <div class="big-num grad-text">12 agentes</div>
+        <p>Datalaria Helix: el escuadrón SDD que gobierna cada línea de código.</p>
+      </article>
+
+      <article class="tile t-news reveal" id="news">
+        <span class="k">Newsletter</span>
+        <h3>1 email, cada 15 días</h3>
+        <p>Lo mejor del blog y los lanzamientos, sin ruido.</p>
+        <form class="news-form" onsubmit="return false"><input type="email" placeholder="tu@email.com" aria-label="Email"><button class="btn btn-primary btn-sm" type="submit">Unirme</button></form>
+      </article>
+
+      <article class="tile t-pro reveal" id="pro">
+        <span class="k">Proyectos a medida</span>
+        <h3>¿Llevamos tu idea a producción?</h3>
+        <p>Modelos, agentes de IA y dashboards para tu operación.</p>
+        <a class="more" href="#contact">Hablemos →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= APPS RAIL ======================= -->
+<section class="block" id="apps-rail">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="sec-tag">02 · Apps en producción</span><h2>Software real, gratis para probar</h2></div>
+      <p>Cada app tiene modo Sandbox instantáneo, ficha técnica y la serie de artículos que explica cómo se construyó.</p>
+    </div>
+    <div class="rail" tabindex="0" aria-label="Carrusel de apps">
+      <a class="app" href="#"><img src="../../../../content/es/apps/lifeops/cover.png" alt="" decoding="sync"><div class="body"><span class="badge">Sistema</span><h3>LifeOps</h3><p>SO personal y profesional con analítica 360°.</p></div></a>
+      <a class="app" href="#"><img src="../../../../content/es/apps/pulse/cover.png" alt="" decoding="sync"><div class="body"><span class="badge ai">IA · B2B</span><h3>Datalaria Pulse</h3><p>Content Ops as Code: gobierno editorial sobre Git.</p></div></a>
+      <a class="app" href="#"><img src="../../../../content/es/apps/obs-management/cover.png" alt="" decoding="sync"><div class="body"><span class="badge ai">IA · B2B</span><h3>Agentic Radar</h3><p>Agentes de IA contra el riesgo de obsolescencia.</p></div></a>
+      <a class="app" href="#"><img src="../../../../content/es/apps/weather/cover.png" alt="" decoding="sync"><div class="body"><span class="badge">ML</span><h3>Weather Intelligence</h3><p>168 ciudades, IA vs. OpenWeatherMap.</p></div></a>
+      <a class="app" href="#"><img src="../../../../content/es/apps/snake/cover.png" alt="" decoding="sync"><div class="body"><span class="badge">Arcade</span><h3>Neon Snake</h3><p>Cyberpunk Overdrive con ranking global.</p></div></a>
+      <a class="app" href="#"><img src="../../../../content/es/apps/flashcards/cover.png" alt="" decoding="sync"><div class="body"><span class="badge">Estudio</span><h3>Flashcards AI</h3><p>Mazo Mágico para memorizar conceptos.</p></div></a>
+    </div>
+
+    <!-- CTA band -->
+    <div class="band reveal" id="contact">
+      <div>
+        <span class="sec-tag">03 · Trabajemos juntos</span>
+        <h2>De la hoja de cálculo al sistema en producción</h2>
+        <p>Consultoría en ingeniería de operaciones, arquitectura de datos e IA agéntica para equipos que necesitan resultados medibles.</p>
+        <div class="cta-row" style="margin-top:24px"><a class="btn btn-primary" href="#">Reservar llamada de 30 min</a><a class="btn btn-ghost" href="#">Ver casos</a></div>
+      </div>
+      <div class="steps">
+        <div><b>01</b>Diagnóstico cuantitativo de tu operación</div>
+        <div><b>02</b>Modelo y especificación SDD verificable</div>
+        <div><b>03</b>App / agente desplegado y medido</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Datalaria · Ingeniería de Operaciones, Datos e IA Aplicada</span>
+    <nav aria-label="Pie"><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">X</a><a href="#">Contacto</a><a href="#">Invítame a un café</a></nav>
+  </div>
+</footer>
+
+<!-- Logo mark (SVG reutilizable para nav) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a7bd5"/><stop offset="1" stop-color="#2ec4a0"/></linearGradient>
+    <symbol id="logo-mark" viewBox="0 0 330 330">
+      <g fill="none" stroke="url(#lg)" stroke-width="12" stroke-linecap="round">
+        <path d="M122 112 166 22M122 112 98 52M122 112 52 88M122 112 22 156M122 112 208 128M122 112 116 198M208 128 166 22M208 128 236 52M208 128 270 98M208 128 300 170M208 128 202 214M116 198 22 156M116 198 40 210M116 198 66 250M116 198 100 286M116 198 202 214M202 214 300 170M202 214 276 240M202 214 230 272M202 214 164 302"/>
+        <g fill="#060a13"><circle cx="122" cy="112" r="20"/><circle cx="208" cy="128" r="20"/><circle cx="116" cy="198" r="20"/><circle cx="202" cy="214" r="20"/>
+        <circle cx="166" cy="22" r="13"/><circle cx="98" cy="52" r="13"/><circle cx="52" cy="88" r="13"/><circle cx="22" cy="156" r="13"/><circle cx="40" cy="210" r="13"/><circle cx="66" cy="250" r="13"/><circle cx="100" cy="286" r="13"/><circle cx="164" cy="302" r="13"/><circle cx="230" cy="272" r="13"/><circle cx="276" cy="240" r="13"/><circle cx="300" cy="170" r="13"/><circle cx="270" cy="98" r="13"/><circle cx="236" cy="52" r="13"/></g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<script>
+/* ==========================================================================
+   NEURAL CORE ENGINE — logo Datalaria en 3D (Canvas 2D + proyección
+   perspectiva propia, 0 dependencias). Nodos = áreas de la web.
+   ========================================================================== */
+(() => {
+  const canvas = document.getElementById('core-canvas');
+  const wrap = document.getElementById('core');
+  const tip = document.getElementById('tip');
+  const ctx = canvas.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const GROUPS = {
+    blog: { name: 'Blog', color: '#5b9cf0', href: '#blog' },
+    kits: { name: 'Kits B2B', color: '#f5b84c', href: '#kits' },
+    apps: { name: 'Apps', color: '#2ec4a0', href: '#apps' },
+    lab:  { name: 'Lab & Arcade', color: '#8b7cf6', href: '#lab' },
+  };
+  // Coordenadas fieles al logotipo original (330×330) + profundidad z
+  const N = [
+    { p:[122,112], z: .22, hub:1, g:'blog', t:'Blog',               m:'123 artículos · 5 pilares · ES/EN' },
+    { p:[208,128], z:-.14, hub:1, g:'kits', t:'Kits B2B',           m:'13 herramientas cuantitativas' },
+    { p:[116,198], z:-.18, hub:1, g:'apps', t:'Apps en producción', m:'7 apps con modo Sandbox' },
+    { p:[202,214], z: .20, hub:1, g:'lab',  t:'Lab & Arcade',       m:'Juegos y experimentos educativos' },
+    { p:[166, 22], z:-.42, g:'blog', t:'Pioneros & Referentes', m:'13 artículos' },
+    { p:[ 98, 52], z: .48, g:'blog', t:'IA, Ingeniería & Proyectos', m:'64 artículos' },
+    { p:[ 52, 88], z:-.30, g:'blog', t:'Estrategia & Operaciones', m:'20 artículos' },
+    { p:[ 22,156], z: .36, g:'blog', t:'Startups & Casos', m:'14 artículos' },
+    { p:[ 40,210], z:-.46, g:'blog', t:'Cultura Tech & Media', m:'12 artículos' },
+    { p:[ 66,250], z: .30, g:'apps', t:'LifeOps', m:'v1.2.0 · SO personal' },
+    { p:[100,286], z:-.38, g:'apps', t:'Weather Intelligence', m:'v3.3 · 168 ciudades' },
+    { p:[164,302], z: .44, g:'apps', t:'Agentic Radar', m:'Agentes IA · supply chain' },
+    { p:[230,272], z:-.30, g:'lab',  t:'Neon Snake', m:'Cyberpunk Overdrive v2.0' },
+    { p:[276,240], z: .40, g:'lab',  t:'Flashcards & Ábaco', m:'Aprendizaje gamificado' },
+    { p:[300,170], z:-.44, g:'kits', t:'MEGA BUNDLE', m:'13 kits · 39 €' },
+    { p:[270, 98], z: .34, g:'kits', t:'Suite Toma de Decisiones', m:'DAR · RICE · DCF · 15 €' },
+    { p:[236, 52], z:-.36, g:'kits', t:'Suite Estrategia MBA', m:'PESTEL · Porter · BCG · 19 €' },
+  ];
+  const E = [[0,4],[0,5],[0,6],[0,7],[0,1],[0,2],[1,4],[1,16],[1,15],[1,14],[1,3],[2,7],[2,8],[2,9],[2,10],[2,3],[3,14],[3,13],[3,12],[3,11],[2,11]];
+
+  const hex = h => [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
+  const A = hex('#3a7bd5'), B = hex('#2ec4a0');
+  N.forEach(n => {
+    n.x = (n.p[0]-161)/150; n.y = (n.p[1]-162)/150;
+    const t = Math.min(1, Math.max(0, (n.p[0]+n.p[1]-60)/520));
+    n.rgb = A.map((a,i) => Math.round(a+(B[i]-a)*t));
+  });
+  // Puntos de control 3D para aristas curvas (abombadas hacia fuera)
+  E.forEach(e => {
+    const a=N[e[0]], b=N[e[1]];
+    const mx=(a.x+b.x)/2, my=(a.y+b.y)/2, mz=(a.z+b.z)/2;
+    const k = (a.hub && b.hub) ? -0.08 : 0.22;
+    e.c = { x: mx + mx*k, y: my + my*k, z: mz };
+  });
+
+  let W=0,H=0,R=0,dpr=1;
+  function resize(){
+    const r = wrap.getBoundingClientRect(); dpr = Math.min(2, devicePixelRatio||1);
+    W=r.width; H=r.height; R=Math.min(W,H)*0.40;
+    canvas.width=W*dpr; canvas.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  new ResizeObserver(resize).observe(wrap); resize();
+
+  const st = { yaw:-0.35, pitch:0.12, ty:-0.35, tp:0.12, vy:0, vp:0, drag:false, lx:0, ly:0, hover:-1, group:null, playing:!reduce, t:0, px:0, py:0 };
+  function proj(x,y,z){
+    const cy=Math.cos(st.yaw), sy=Math.sin(st.yaw), cp=Math.cos(st.pitch), sp=Math.sin(st.pitch);
+    let X = x*cy + z*sy, Z = -x*sy + z*cy;
+    let Y = y*cp - Z*sp; Z = y*sp + Z*cp;
+    const f=3.2, s=f/(f+Z);
+    return { x: W/2 + X*s*R, y: H/2 + Y*s*R, s, z: Z };
+  }
+  // Pulsos de datos viajando por las aristas
+  const pulses = Array.from({length:22}, () => ({ e: Math.floor(Math.random()*E.length), t: Math.random(), v: .004+Math.random()*.006, dir: Math.random()<.5?1:-1 }));
+  const bez = (a,c,b,t) => (1-t)*(1-t)*a + 2*(1-t)*t*c + t*t*b;
+  // Polvo de estrellas de fondo
+  const dust = Array.from({length:70}, () => ({ x:(Math.random()*2-1)*1.6, y:(Math.random()*2-1)*1.6, z:(Math.random()*2-1)*1.2, r:Math.random()*1.2+.3 }));
+
+  function dimFor(n){ if(st.group) return n.g===st.group ? 1 : .18; if(st.hover>=0){ const h=N[st.hover]; return (n===h || E.some(e=>(N[e[0]]===h&&N[e[1]]===n)||(N[e[1]]===h&&N[e[0]]===n))) ? 1 : .3;} return 1; }
+
+  function frame(){
+    st.t += 1;
+    if(!st.drag){
+      if(st.playing){ st.ty = -0.35 + Math.sin(st.t*0.004)*0.55 + st.px*0.25; st.tp = 0.12 + Math.sin(st.t*0.003)*0.12 + st.py*0.15; }
+      st.yaw += (st.ty - st.yaw)*0.04 + st.vy; st.pitch += (st.tp - st.pitch)*0.04 + st.vp;
+      st.vy *= .92; st.vp *= .92;
+    }
+    ctx.clearRect(0,0,W,H);
+    const k = R/150*1.0;
+    // dust
+    dust.forEach(d => { const q=proj(d.x,d.y,d.z); ctx.fillStyle=`rgba(148,180,220,${.10+.25*(q.s-.7)})`; ctx.beginPath(); ctx.arc(q.x,q.y,d.r*q.s,0,6.283); ctx.fill(); });
+    // halo central
+    const g0 = ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,R*1.1); g0.addColorStop(0,'rgba(46,196,160,.10)'); g0.addColorStop(1,'rgba(46,196,160,0)'); ctx.fillStyle=g0; ctx.fillRect(0,0,W,H);
+
+    const P = N.map(n => proj(n.x,n.y,n.z));
+    // aristas ordenadas por profundidad
+    const edges = E.map(e => ({ e, z:(P[e[0]].z+P[e[1]].z)/2 })).sort((a,b)=>b.z-a.z);
+    ctx.lineCap='round';
+    edges.forEach(({e}) => {
+      const a=N[e[0]], b=N[e[1]], pa=P[e[0]], pb=P[e[1]], pc=proj(e.c.x,e.c.y,e.c.z);
+      const al = Math.min(dimFor(a),dimFor(b)) * (0.45 + 0.55*Math.min(1,(pa.s+pb.s)/2-.55));
+      const gr = ctx.createLinearGradient(pa.x,pa.y,pb.x,pb.y);
+      gr.addColorStop(0,`rgba(${a.rgb},${al})`); gr.addColorStop(1,`rgba(${b.rgb},${al})`);
+      ctx.strokeStyle=gr; ctx.lineWidth = 6.2*k*((pa.s+pb.s)/2);
+      ctx.beginPath(); ctx.moveTo(pa.x,pa.y); ctx.quadraticCurveTo(pc.x,pc.y,pb.x,pb.y); ctx.stroke();
+    });
+    // pulsos
+    if(st.playing){
+      pulses.forEach(p => { p.t += p.v*p.dir; if(p.t>1||p.t<0){ p.e=Math.floor(Math.random()*E.length); p.t=p.dir>0?0:1; } });
+    }
+    if(!reduce) pulses.forEach(p => {
+      const e=E[p.e], pa=P[e[0]], pb=P[e[1]], pc=proj(e.c.x,e.c.y,e.c.z);
+      const x=bez(pa.x,pc.x,pb.x,p.t), y=bez(pa.y,pc.y,pb.y,p.t), s=(pa.s+pb.s)/2;
+      const al = Math.min(dimFor(N[e[0]]),dimFor(N[e[1]]));
+      const rg = ctx.createRadialGradient(x,y,0,x,y,9*k*s); rg.addColorStop(0,`rgba(220,255,245,${.95*al})`); rg.addColorStop(1,'rgba(46,196,160,0)');
+      ctx.fillStyle=rg; ctx.beginPath(); ctx.arc(x,y,9*k*s,0,6.283); ctx.fill();
+    });
+    // nodos ordenados por profundidad
+    N.map((n,i)=>({n,i,p:P[i]})).sort((a,b)=>b.p.z-a.p.z).forEach(({n,i,p}) => {
+      const hov = i===st.hover, al = dimFor(n);
+      const r = (n.hub?19:13)*k*p.s*(hov?1.35:1);
+      const col = (st.group||hov) ? GROUPS[n.g].color : `rgb(${n.rgb})`;
+      ctx.save();
+      ctx.globalAlpha = al;
+      ctx.shadowColor = col; ctx.shadowBlur = (n.hub?22:12)*(hov?2:1)*(st.group===n.g?1.6:1);
+      ctx.fillStyle = '#081020'; ctx.beginPath(); ctx.arc(p.x,p.y,r,0,6.283); ctx.fill();
+      ctx.lineWidth = (n.hub?6.5:5.2)*k*p.s; ctx.strokeStyle = col; ctx.stroke();
+      ctx.shadowBlur = 0;
+      // brillo especular (look 3D "esfera de cristal")
+      const sg = ctx.createRadialGradient(p.x-r*.35,p.y-r*.4,0,p.x,p.y,r);
+      sg.addColorStop(0,'rgba(255,255,255,.35)'); sg.addColorStop(.5,'rgba(255,255,255,.04)'); sg.addColorStop(1,'rgba(255,255,255,0)');
+      ctx.fillStyle=sg; ctx.beginPath(); ctx.arc(p.x,p.y,r*.82,0,6.283); ctx.fill();
+      if(n.hub && R>120){
+        const label = GROUPS[n.g].name.toUpperCase(), fs = Math.round(7*k*p.s+5);
+        ctx.font=`600 ${fs}px JetBrains Mono, monospace`; ctx.textAlign='center'; ctx.textBaseline='middle';
+        const tw = ctx.measureText(label).width, lx = p.x, ly = p.y + r + fs*1.1;
+        ctx.fillStyle=`rgba(6,10,19,${.82*al})`; ctx.strokeStyle=`rgba(255,255,255,${.12*al})`; ctx.lineWidth=1;
+        ctx.beginPath(); ctx.roundRect(lx-tw/2-8, ly-fs*.85, tw+16, fs*1.7, fs*.85); ctx.fill(); ctx.stroke();
+        ctx.fillStyle=`rgba(232,238,248,${.92*al})`; ctx.fillText(label, lx, ly+1);
+      }
+      ctx.restore();
+      n._p = p; n._r = r;
+    });
+    if(st.hover>=0) placeTip();
+    if(running) requestAnimationFrame(frame);
+  }
+
+  function placeTip(){
+    const n=N[st.hover], p=n._p; const g=GROUPS[n.g];
+    document.getElementById('tip-g').textContent = n.hub ? 'Área principal' : g.name; document.getElementById('tip-g').style.color=g.color;
+    document.getElementById('tip-t').textContent = n.t; document.getElementById('tip-m').textContent = n.m;
+    let x = p.x + n._r + 14, y = p.y - 30;
+    if (x + 230 > W) x = p.x - n._r - 14 - 230;
+    tip.style.left = Math.max(4,x)+'px'; tip.style.top = Math.max(4,Math.min(H-110,y))+'px'; tip.classList.add('show');
+  }
+  function pick(mx,my){ let best=-1, bd=1e9; N.forEach((n,i)=>{ if(!n._p) return; const d=Math.hypot(n._p.x-mx,n._p.y-my); if(d<n._r+10 && d<bd){bd=d;best=i;} }); return best; }
+
+  canvas.addEventListener('pointerdown', e => { st.drag=true; st.moved=0; st.lx=e.clientX; st.ly=e.clientY; canvas.setPointerCapture(e.pointerId); canvas.classList.add('dragging'); });
+  canvas.addEventListener('pointermove', e => {
+    const r=canvas.getBoundingClientRect(), mx=e.clientX-r.left, my=e.clientY-r.top;
+    st.px = (mx/W-.5)*2; st.py=(my/H-.5)*2;
+    if(st.drag){ const dx=e.clientX-st.lx, dy=e.clientY-st.ly; st.moved+=Math.abs(dx)+Math.abs(dy); st.yaw+=dx*.008; st.pitch=Math.max(-1,Math.min(1,st.pitch+dy*.006)); st.ty=st.yaw; st.tp=st.pitch; st.vy=dx*.0012; st.vp=dy*.0008; st.lx=e.clientX; st.ly=e.clientY; return; }
+    const h=pick(mx,my); if(h!==st.hover){ st.hover=h; if(h<0) tip.classList.remove('show'); canvas.style.cursor = h>=0?'pointer':'grab'; }
+  });
+  canvas.addEventListener('pointerup', e => { st.drag=false; canvas.classList.remove('dragging'); if(st.moved<6 && st.hover>=0){ location.hash = GROUPS[N[st.hover].g].href; } });
+  canvas.addEventListener('pointerleave', () => { st.hover=-1; tip.classList.remove('show'); st.px=0; st.py=0; });
+
+  document.querySelectorAll('.chip[data-group]').forEach(c => {
+    c.addEventListener('mouseenter', () => { st.group=c.dataset.group; });
+    c.addEventListener('focus', () => { st.group=c.dataset.group; });
+    c.addEventListener('mouseleave', () => { st.group=null; });
+    c.addEventListener('blur', () => { st.group=null; });
+  });
+
+  const pauseBtn=document.getElementById('core-pause');
+  function syncPause(){ pauseBtn.setAttribute('aria-label', st.playing?'Pausar animación':'Reanudar animación'); document.getElementById('pause-ico').innerHTML = st.playing ? '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>' : '<path d="M7 5v14l12-7z"/>'; }
+  pauseBtn.addEventListener('click', () => { st.playing=!st.playing; syncPause(); }); syncPause();
+
+  // Ahorro de CPU: solo anima si el hero es visible y la pestaña activa
+  let running=false, visible=true;
+  function setRun(){ const should = visible && !document.hidden; if(should && !running){ running=true; requestAnimationFrame(frame); } else if(!should){ running=false; } }
+  new IntersectionObserver(([en]) => { visible = en.isIntersecting; setRun(); }).observe(wrap);
+  document.addEventListener('visibilitychange', setRun);
+  setRun();
+
+  // Spotlight que sigue al ratón en las tiles del bento
+  document.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove', e => { const r=t.getBoundingClientRect(); t.style.setProperty('--mx', (e.clientX-r.left)+'px'); t.style.setProperty('--my', (e.clientY-r.top)+'px'); }));
+})();
+</script>
+</body>
+</html>

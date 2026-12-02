@@ -19,7 +19,7 @@ governance_rules:
   embargo_dates:
     pack_obs: "2026-12-09"
     reading: "2026-12-16"
-    helix_pack_sdd: "2027-01-19"
+    helix_pack_sdd: "2027-01-12"
 
 product_hunt:
   - product_id: "pack-obs"
@@ -54,7 +54,7 @@ product_hunt:
   - product_id: "pack-sdd"
     app_slug: "helix"
     brand_vertical: "ai_systems"
-    embargo_until: "2027-01-19"
+    embargo_until: "2027-01-12"
     status: "staged_embargoed"
     launch_url: "https://datalaria.com/en/resources/?utm_source=producthunt&utm_medium=launch&utm_campaign=helix_jan2027#pack-sdd"
     tagline: "12-agent Spec-Driven Development squad with deterministic veto CLI"
@@ -92,7 +92,7 @@ hacker_news_show_hn:
       The BOM traversal engine runs cycle-safe DAG explosion in deterministic JS (mirrored in Python/PostgreSQL RLS in the companion blueprint). Happy to discuss the DAG cycle handling or LTB holding-cost math.
 
   - product_id: "pack-sdd"
-    embargo_until: "2027-01-19"
+    embargo_until: "2027-01-12"
     title: "Show HN: Datalaria Helix – 12-Agent Spec-Driven Dev OS with Binding QA Veto"
     url: "https://datalaria.com/en/posts/sdd_vs_vibe_coding/?utm_source=hackernews&utm_medium=show_hn&utm_campaign=helix_jan2027"
     first_comment_technical: |
@@ -118,7 +118,7 @@ reddit_niche_playbooks:
 
   - subreddit: "r/ClaudeAI"
     product_id: "pack-sdd"
-    embargo_until: "2027-01-19"
+    embargo_until: "2027-01-12"
     angle: "Lessons from enforcing <=85-line agent specs, lazy-loading triage, and independent QA veto in Claude Code"
     anti_spam_protocol: "Share the exact 6-line triage card format and anti-bloat invariant rules directly in the post so readers can replicate it for free; mention Helix only as the packaged repo."
     post_title: "We stopped loading all .claude/agents at once: how deterministic XS–XL triage + a binding QA veto cut hallucinations across 10 apps"
@@ -139,18 +139,18 @@ directories_and_marketplaces:
       cost_eur: 0
       hito_9_5_ready: true
       target_products: ["pulse"]
-      deferred_products_embargoed: ["pack-sdd (2027-01-19)"]
+      deferred_products_embargoed: ["pack-sdd (2027-01-12)"]
       tracked_url: "https://datalaria.com/apps/pulse/?demo=true&utm_source=devhunt&utm_medium=directory&utm_campaign=hito95_pulse_sandbox"
       tagline: "Git-backed Content Ops cockpit & zero-VBA Notion migration toolkit"
       short_description: "Datalaria Pulse indexes bilingual Markdown, apps, and kits directly from Git, combines GA4 + Search Console + social metrics into a deterministic 0-100 SEO/ROI engine, and ships a zero-login browser Sandbox plus an offline 6-sheet Excel/Power Query M migration kit."
       categories: ["Developer Tools", "Analytics", "Open Source / Productivity"]
-      notes: "Submit Datalaria Pulse Sandbox now (live); defer Helix Starter/pack-sdd submission until 2027-01-19 (INV-AUTO-6)."
+      notes: "Submit Datalaria Pulse Sandbox now (live); defer Helix Starter/pack-sdd submission until 2027-01-12 (INV-AUTO-6)."
     - name: "There's An AI For That"
       url: "https://theresanaiforthat.com"
       cost_eur: 0
       hito_9_5_ready: true
       target_products: ["obs-management"]
-      deferred_products_embargoed: ["pack-sdd (2027-01-19)"]
+      deferred_products_embargoed: ["pack-sdd (2027-01-12)"]
       tracked_url: "https://datalaria.com/apps/obs-management/?lang=en&scenario=ltb-crisis&utm_source=taaft&utm_medium=directory&utm_campaign=hito95_obs_sandbox"
       tagline: "Deterministic IEC 62402 BOM obsolescence & Last-Time-Buy vs Redesign simulator"
       short_description: "Agentic Radar v2.0 is a Zero-CDN (<45 KB) supply-chain risk cockpit that traverses multilevel BOM DAGs, scores IEC 62402 criticality, and simulates Last-Time-Buy (LTB) vs Form-Fit-Function redesign CAPEX without LLM arithmetic hallucinations. Free live browser Sandbox."
@@ -172,12 +172,24 @@ directories_and_marketplaces:
       cost_eur: 0
       hito_9_5_ready: true
       target_products: ["obs-management", "pulse"]
-      deferred_products_embargoed: ["pack-sdd (2027-01-19)"]
+      deferred_products_embargoed: ["pack-sdd (2027-01-12)"]
       tracked_url: "https://datalaria.com/apps/obs-management/?lang=en&scenario=ltb-crisis&utm_source=uneed&utm_medium=directory&utm_campaign=hito95_obs_uneed"
       tagline: "Zero-CDN BOM Obsolescence & LTB vs Redesign Sandbox for Supply Chain teams"
       short_description: "Free interactive browser cockpit for electronics & industrial teams facing End-of-Life (PDN/EOL) component notices. Compute multilevel BOM margin-at-risk and deterministic WACC-adjusted LTB vs Redesign CAPEX in 15 seconds with zero login."
       categories: ["SaaS", "Productivity", "Analytics"]
-      notes: "Submit Agentic Radar v2.0 live Sandbox (or Datalaria Pulse) for do-follow backlink potential; keep pack-sdd staged until 2027-01-19."
+      notes: "Submit Agentic Radar v2.0 live Sandbox (or Datalaria Pulse) for do-follow backlink potential; keep pack-sdd staged until 2027-01-12."
+    - name: "AI Lounge (Free Tier / Member Repos — Optional)"
+      url: "https://ai.lounge.ai"
+      cost_eur: 0
+      hito_9_5_ready: false
+      optional_post_embargo: true
+      target_products: ["pack-sdd"]
+      deferred_products_embargoed: ["pack-sdd (2027-01-12)"]
+      tracked_url: "https://datalaria.com/en/resources/?utm_source=lounge_ai&utm_medium=directory&utm_campaign=helix_jan2027#pack-sdd"
+      tagline: "12-agent Spec-Driven Development OS & MIT Starter with binding Security/QA veto"
+      short_description: "Deterministic engineering & production-ready AI systems. Datalaria Helix ships a 12-agent SDD workflow, XS-XL lazy triage, independent Security/QA veto gates, and a zero-dependency Python CLI + MIT Starter repo."
+      categories: ["AI Agents", "Developer Tools", "Open Source"]
+      notes: "Optional channel for Helix Launch Week (2027-01-12+) once Helix Starter (MIT) is public on GitHub. Strict guardrails (10-security-privacy): navigate directly to ai.lounge.ai (no outbound tracking links), Free Tier ($0) only, zero credit card/Pro trial, and read-only public GitHub OAuth scopes only (reject private repo/write scopes)."
   empirical_execution_hito_9_5:
     executed_at: "2026-11-27"
     cost_eur: 0
@@ -200,7 +212,7 @@ directories_and_marketplaces:
   github_awesome_lists:
     - repo: "awesome-ai-agents / awesome-claude-code"
       target_products: ["pack-sdd"]
-      approach: "PR adding Datalaria Helix SDD Starter Kit (free MIT/open starter) after 2027-01-19 launch."
+      approach: "PR adding Datalaria Helix SDD Starter Kit (free MIT/open starter) after 2027-01-12 launch."
     - repo: "awesome-supply-chain / awesome-operations-research"
       target_products: ["obs-management", "pack-stock"]
       approach: "PR adding free IEC 62402 BOM & Safety Stock interactive calculators."
@@ -420,7 +432,7 @@ linkedin_company_4week_plan:
 
             Which of these three metrics is missing from your current monthly operations review?
     - week: 4
-      theme: "Datalaria Helix Waitlist Push (Pre-Jan 19, 2027) & Brand Authority"
+      theme: "Datalaria Helix Waitlist Push (Pre-Jan 12, 2027) & Brand Authority"
       posts:
         - day: "Tue"
           lang: "en"
@@ -429,8 +441,8 @@ linkedin_company_4week_plan:
           cta_url: "https://datalaria.com/en/posts/sdd_vs_vibe_coding/?utm_source=linkedin&utm_medium=social&utm_campaign=li_wk4_helix_sdd"
         - day: "Thu"
           lang: "en"
-          format: "Early-Bird Waitlist CTA (embargo respected until Jan 19)"
-          hook: "Datalaria Helix launches Jan 19, 2027: 12-agent SDD OS + zero-dependency CLI for Antigravity, Claude Code & Cursor. Early-Bird waitlist (19 € vs 39 €) is open."
+          format: "Early-Bird Waitlist CTA (embargo respected until Jan 12)"
+          hook: "Datalaria Helix launches Jan 12, 2027: 12-agent SDD OS + zero-dependency CLI for Antigravity, Claude Code & Cursor. Early-Bird waitlist (19 € vs 39 €) is open."
           cta_url: "https://datalaria.com/en/resources/?utm_source=linkedin&utm_medium=social&utm_campaign=li_wk4_helix_waitlist#pack-sdd"
         - day: "Sat"
           lang: "es"

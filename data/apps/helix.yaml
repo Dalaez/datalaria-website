@@ -9,7 +9,7 @@ app_url: /apps/helix/
 demo_url: /apps/helix/?example=margin
 source_spec: specs/apps/helix/spec.md
 current_version: v1.0.0
-launch_date: "2027-01-19"
+launch_date: "2027-01-12"
 
 title:
   es: "Datalaria Helix"
@@ -85,7 +85,7 @@ tech:
 
 releases:
   - version: "v1.0.0"
-    date: "2027-01-19"
+    date: "2027-01-12"
     state: scheduled
     type: release
     title:

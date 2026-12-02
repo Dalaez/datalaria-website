@@ -1,6 +1,6 @@
 ---
 title: "Helix Spec Builder en React 19 + TypeScript: Modo A con Empaquetado PKZIP Client-Side y Modo B con Exportador de Mega-Prompt"
-date: 2027-02-09
+date: 2027-01-15
 draft: false
 cover:
   image: "cover.png"

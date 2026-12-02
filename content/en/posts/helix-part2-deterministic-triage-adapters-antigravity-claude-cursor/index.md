@@ -1,6 +1,6 @@
 ---
 title: "Deterministic XS–XL Triage and Multi-Tool Adapters: How to Cut Token Spend by 87% in Antigravity, Claude Code, Cursor, and Codex"
-date: 2027-01-26
+date: 2027-01-13
 draft: false
 cover:
   image: "cover.png"

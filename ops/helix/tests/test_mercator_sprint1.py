@@ -48,7 +48,7 @@ def test_lifecycle_flows_yaml_valid_bilingual_and_zero_mailto() -> None:
     assert len(flows["welcome_segmented"]["emails"]) == 4
     assert len(flows["helix_waitlist_nurture"]["emails"]) == 3
     assert len(flows["post_purchase_lemonsqueezy"]["emails"]) == 3
-    assert flows["helix_waitlist_nurture"]["embargo_until"] == "2027-01-19"
+    assert flows["helix_waitlist_nurture"]["embargo_until"] == "2027-01-12"
 
     for flow in data["flows"]:
         for email in flow["emails"]:
@@ -70,7 +70,7 @@ def test_launch_pack_obs_helix_yaml_en_first_embargo_and_linkedin_plan() -> None
     assert data["governance_rules"]["priority_language"] == "en"
     assert data["governance_rules"]["allow_scraping_or_li_at_cookie"] is False
     assert data["governance_rules"]["embargo_dates"]["pack_obs"] == "2026-12-09"
-    assert data["governance_rules"]["embargo_dates"]["helix_pack_sdd"] == "2027-01-19"
+    assert data["governance_rules"]["embargo_dates"]["helix_pack_sdd"] == "2027-01-12"
 
     ph_ids = {item["product_id"] for item in data["product_hunt"]}
     assert {"pack-obs", "pack-sdd"} <= ph_ids
@@ -126,11 +126,11 @@ def test_embargo_invariants_preserved_in_kits_yaml() -> None:
 
     assert by_id["pack-sdd"]["status"] == "coming"
     assert by_id["pack-sdd"]["checkout_url"] == "#"
-    assert by_id["pack-sdd"]["publish_date"] == "2027-01-19"
+    assert by_id["pack-sdd"]["publish_date"] == "2027-01-12"
 
     assert suites_by_id["suite-sdd"]["status"] == "coming"
     assert suites_by_id["suite-sdd"]["checkout_url"] == "#"
-    assert suites_by_id["suite-sdd"]["publish_date"] == "2027-01-19"
+    assert suites_by_id["suite-sdd"]["publish_date"] == "2027-01-12"
 
 
 def test_hito_9_5_utm_fragment_order_and_activation_kit(tmp_path: pathlib.Path) -> None:
@@ -162,11 +162,16 @@ def test_hito_9_5_utm_fragment_order_and_activation_kit(tmp_path: pathlib.Path) 
 
     # Directorios Hito 9.5 apuntan exclusivamente a activos LIVE (nunca pack-sdd ni pack-obs)
     dirs = launch_data["directories_and_marketplaces"]["ai_and_devtools_directories"]
-    assert len(dirs) == 4
-    for d in dirs:
+    ready_dirs = [d for d in dirs if d.get("hito_9_5_ready") is True]
+    optional_dirs = [d for d in dirs if d.get("hito_9_5_ready") is not True]
+    assert len(ready_dirs) == 4
+    for d in ready_dirs:
         assert d["hito_9_5_ready"] is True
         assert "pack-sdd" not in d["target_products"]
         assert "pack-obs" not in d["target_products"]
+        validate_utm_url(d["tracked_url"], d["name"])
+    for d in optional_dirs:
+        assert d.get("optional_post_embargo") is True
         validate_utm_url(d["tracked_url"], d["name"])
 
     # Verificar rechazo ante URL malformada (#fragment?utm_...)

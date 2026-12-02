@@ -57,7 +57,7 @@ def get_staged_helix_data(core_checkout_url: str = "#", starter_checkout_url: st
 
     return {
         "embargo": {
-            "target_launch_date": "2027-01-19",
+            "target_launch_date": "2027-01-12",
             "status": "incubating_staged",
             "current_version": "v1.0.0",
             "app_slug": "helix",
@@ -231,18 +231,18 @@ def verify_embargo() -> Tuple[bool, List[str]]:
         if not art.exists():
             errors.append(f"Artefacto de entrega Helix no encontrado: {art}")
 
-    # 5. Verificar los 10 artículos de la serie Helix (5 ES + 5 EN) con fecha >= 2027-01-19 y cover.png
+    # 5. Verificar los 10 artículos de la serie Helix (5 ES + 5 EN) en Helix Launch Week (2027-01-12..2027-01-16) y cover.png
     series_slugs = [
-        ("content/es/posts/helix-parte1-especificacion-adn-escuadron-12-agentes", "2027-01-19"),
-        ("content/en/posts/helix-part1-spec-dna-12-agent-engineering-squad", "2027-01-19"),
-        ("content/es/posts/helix-parte2-triaje-determinista-adaptadores-antigravity-claude-cursor", "2027-01-26"),
-        ("content/en/posts/helix-part2-deterministic-triage-adapters-antigravity-claude-cursor", "2027-01-26"),
-        ("content/es/posts/helix-parte3-cli-python-cero-dependencias-spec-score-rollback", "2027-02-02"),
-        ("content/en/posts/helix-part3-zero-dependency-python-cli-spec-score-rollback", "2027-02-02"),
-        ("content/es/posts/helix-parte4-sandbox-react-spec-builder-zip-client-side", "2027-02-09"),
-        ("content/en/posts/helix-part4-react-sandbox-spec-builder-client-side-zip", "2027-02-09"),
-        ("content/es/posts/helix-parte5-casos-reales-operacion-crisol-pulse-marginguard-kits", "2027-02-16"),
-        ("content/en/posts/helix-part5-real-case-studies-pulse-crisol-marginguard-kits", "2027-02-16"),
+        ("content/es/posts/helix-parte1-especificacion-adn-escuadron-12-agentes", "2027-01-12"),
+        ("content/en/posts/helix-part1-spec-dna-12-agent-engineering-squad", "2027-01-12"),
+        ("content/es/posts/helix-parte2-triaje-determinista-adaptadores-antigravity-claude-cursor", "2027-01-13"),
+        ("content/en/posts/helix-part2-deterministic-triage-adapters-antigravity-claude-cursor", "2027-01-13"),
+        ("content/es/posts/helix-parte3-cli-python-cero-dependencias-spec-score-rollback", "2027-01-14"),
+        ("content/en/posts/helix-part3-zero-dependency-python-cli-spec-score-rollback", "2027-01-14"),
+        ("content/es/posts/helix-parte4-sandbox-react-spec-builder-zip-client-side", "2027-01-15"),
+        ("content/en/posts/helix-part4-react-sandbox-spec-builder-client-side-zip", "2027-01-15"),
+        ("content/es/posts/helix-parte5-casos-reales-operacion-crisol-pulse-marginguard-kits", "2027-01-16"),
+        ("content/en/posts/helix-part5-real-case-studies-pulse-crisol-marginguard-kits", "2027-01-16"),
     ]
 
     for rel_folder, expected_date in series_slugs:

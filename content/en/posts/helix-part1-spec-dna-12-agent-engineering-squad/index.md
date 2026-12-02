@@ -1,6 +1,6 @@
 ---
 title: "The Specification is Your App's DNA: Why Vibe Coding Collapses in 48 Hours and How Helix's 12-Agent Squad Governs AI Development"
-date: 2027-01-19
+date: 2027-01-12
 draft: false
 cover:
   image: "cover.png"

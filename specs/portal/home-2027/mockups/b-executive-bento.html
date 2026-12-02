@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mockup B · Executive Bento — Datalaria Home 2027</title>
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   MOCKUP B · "EXECUTIVE BENTO"  (prototipo paralelo — NO es producción)
+   Concepto: home claro, premium y orientado a conversión (Stripe/Linear
+   light). Logo 3D "en capas" con inclinación por puntero + bento grid.
+   ===================================================================== */
+:root{
+  --bg:#f6f7fb; --surface:#ffffff; --ink:#0b1220; --ink-2:#1e293b; --muted:#5a6a80; --dim:#8a97ab;
+  --line:#e5e9f0; --line-2:#d6dce6;
+  --blue:#2f6fd0; --teal:#16a383; --violet:#6d5ce8; --amber:#d48a14; --rose:#e0517a;
+  --grad:linear-gradient(110deg,#2f6fd0 0%,#16a383 100%);
+  --shadow-sm:0 1px 2px rgba(15,23,42,.05),0 2px 8px -2px rgba(15,23,42,.06);
+  --shadow-lg:0 30px 60px -25px rgba(15,23,42,.25),0 12px 24px -12px rgba(15,23,42,.12);
+  --radius:22px; --maxw:1200px;
+  --f-display:"Outfit",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-serif:"Instrument Serif",Georgia,serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.mock-ribbon{position:fixed;left:12px;bottom:12px;z-index:90;font:600 .72rem/1 var(--f-mono);background:#0b1220;color:#fff;padding:8px 12px;border-radius:999px;box-shadow:var(--shadow-lg)}
+.mock-ribbon a{text-decoration:underline}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;height:64px;background:rgba(246,247,251,.75);backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.15rem var(--f-display);letter-spacing:-.01em}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:2px;margin:0 auto;padding:4px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
+.nav-links a{padding:7px 14px;border-radius:999px;font-size:.9rem;color:var(--muted);transition:all .2s}
+.nav-links a:hover{color:var(--ink);background:var(--bg)}
+.nav-links a.cur{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;font:600 .95rem var(--f-body);border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-dark{background:var(--ink);color:#fff;box-shadow:0 8px 20px -10px rgba(11,18,32,.6)}
+.btn-dark:hover{transform:translateY(-1px);background:#16213a}
+.btn-line{background:var(--surface);border-color:var(--line-2);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-sm{min-height:38px;padding:0 14px;font-size:.88rem;border-radius:10px}
+.lang{font:600 .78rem var(--f-mono);color:var(--muted)}
+
+/* Hero */
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:900px;height:900px;z-index:-1;
+  background:radial-gradient(closest-side,rgba(47,111,208,.14),transparent),radial-gradient(closest-side at 70% 70%,rgba(22,163,131,.12),transparent)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-grid > *{min-width:0}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--muted)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(22,163,131,.15)}
+h1{font:700 clamp(2.6rem,5.4vw,4.6rem)/1 var(--f-display);letter-spacing:-.04em;margin:22px 0 20px;text-wrap:balance}
+h1 em{font:400 italic 1.08em/1 var(--f-serif);letter-spacing:-.01em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.lede{font-size:1.12rem;color:var(--muted);max-width:40ch;margin:0 0 28px}
+.cmd{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line-2);box-shadow:var(--shadow-lg);max-width:520px}
+.cmd svg{flex:none;color:var(--dim)}
+.cmd input{flex:1;min-width:0;border:0;outline:0;font:500 1rem var(--f-body);color:var(--ink);background:transparent;min-height:40px}
+.cmd input::placeholder{color:var(--dim)}
+.cmd kbd{font:600 .7rem var(--f-mono);color:var(--dim);border:1px solid var(--line-2);border-radius:6px;padding:3px 6px}
+.sugg{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:540px}
+.sugg span{font:600 .7rem var(--f-mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em;align-self:center;margin-right:2px}
+.sugg a{font-size:.84rem;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line);color:var(--ink-2);transition:all .2s}
+.sugg a:hover{border-color:var(--blue);color:var(--blue)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:.88rem;color:var(--muted)}
+.trust b{font:700 1.05rem var(--f-display);color:var(--ink);margin-right:4px}
+
+/* 3D layered logo */
+.stage{perspective:1300px;display:grid;place-items:center;min-height:540px}
+.card3d{position:relative;width:min(470px,90%);aspect-ratio:1/1.02;transform-style:preserve-3d;transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,-14deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.stage.live .card3d{transition:transform .12s linear}
+.layer{position:absolute;inset:0;transform-style:preserve-3d}
+.l-glow{transform:translateZ(-60px) scale(.9);border-radius:40px;background:conic-gradient(from 210deg,#2f6fd0,#16a383,#6d5ce8,#2f6fd0);filter:blur(50px);opacity:.35}
+.l-glass{transform:translateZ(0);border-radius:36px;background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.6));border:1px solid rgba(255,255,255,.9);box-shadow:var(--shadow-lg),inset 0 1px 0 #fff;overflow:hidden}
+.l-glass::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(15,23,42,.09) 1px,transparent 1px);background-size:18px 18px;mask-image:radial-gradient(70% 70% at 50% 45%,#000,transparent)}
+.l-glass::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(var(--shine,-30%));transition:transform .3s}
+.l-edges,.l-nodes{inset:9%}
+.l-edges{transform:translateZ(36px)}
+.l-nodes{transform:translateZ(80px)}
+.l-edges svg,.l-nodes svg{width:100%;height:100%;overflow:visible}
+.l-nodes .hub{cursor:pointer}
+.l-nodes .hub circle{transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.l-nodes .hub:hover circle,.l-nodes .hub:focus-visible circle{transform:scale(1.25)}
+.l-nodes .hub text{font:700 15px var(--f-mono);fill:var(--ink);opacity:0;transition:opacity .2s;paint-order:stroke;stroke:#fff;stroke-width:6px;letter-spacing:.04em}
+.l-nodes .hub:hover text,.l-nodes .hub:focus text,.stage.labels .hub text{opacity:1}
+.float{position:absolute;transform-style:preserve-3d;display:flex;align-items:center;gap:8px;padding:9px 13px;border-radius:12px;background:rgba(255,255,255,.92);border:1px solid var(--line);box-shadow:var(--shadow-lg);font:600 .8rem var(--f-body);white-space:nowrap;color:var(--ink-2)}
+.float i{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font:700 .62rem var(--f-mono);color:#fff;font-style:normal}
+.f1{top:6%;left:-8%;transform:translateZ(120px)}
+.f2{top:28%;right:-12%;transform:translateZ(150px)}
+.f3{bottom:20%;left:-12%;transform:translateZ(140px)}
+.f4{bottom:3%;right:2%;transform:translateZ(110px);flex-direction:column;align-items:flex-start;gap:4px;padding:12px 14px}
+.f4 small{font:600 .64rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.f4 b{font:700 1.3rem/1 var(--f-display)}
+.f4 svg{display:block}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes bob{50%{translate:0 -8px}}
+  .f1{animation:bob 6s ease-in-out infinite}.f2{animation:bob 7s ease-in-out -2s infinite}.f3{animation:bob 6.5s ease-in-out -4s infinite}
+}
+.stage-cap{margin-top:8px;text-align:center;font:600 .7rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+
+/* Stack strip */
+.stack{margin-top:20px;padding:22px 0;border-block:1px solid var(--line)}
+.stack .wrap{display:flex;align-items:center;gap:36px;flex-wrap:wrap;justify-content:space-between}
+.stack small{font:600 .7rem var(--f-mono);letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.stack span{font:600 1.05rem var(--f-display);color:#94a0b3;letter-spacing:-.01em}
+
+/* Sections */
+section.block{padding:100px 0 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 44px}
+.eyebrow{font:600 .74rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h2{font:700 clamp(1.9rem,3.4vw,2.8rem)/1.08 var(--f-display);letter-spacing:-.03em;margin:10px 0 12px;text-wrap:balance}
+h2 em{font:400 italic 1.08em var(--f-serif);color:var(--teal)}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:16px}
+.tile{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tile .k{font:600 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.tile h3{font:700 1.35rem/1.2 var(--f-display);letter-spacing:-.015em;margin:8px 0 8px}
+.tile p{margin:0;color:var(--muted);font-size:.93rem}
+.tile .go{margin-top:auto;padding-top:16px;font-weight:600;font-size:.9rem;color:var(--blue)}
+.b-kits{grid-column:span 2;grid-row:span 2;background:linear-gradient(180deg,#fff, #f3f7ff)}
+.b-post{grid-column:span 2;padding:0;flex-direction:row}
+.b-post img{width:44%;object-fit:cover}
+.b-post .in{padding:24px;display:flex;flex-direction:column}
+.b-pill{grid-column:span 1}
+.b-news{grid-column:span 1;background:#0b1220;color:#fff;border-color:#0b1220}
+.b-news p{color:#aab6c8}.b-news .k{color:#7c8aa0}
+.b-app{grid-column:span 2;padding:0}
+.b-app img{height:150px;width:100%;object-fit:cover;object-position:top}
+.b-app .in{padding:20px 24px}
+.b-pro{grid-column:span 2;background:var(--grad);color:#fff;border:0}
+.b-pro p{color:rgba(255,255,255,.85)}.b-pro .k{color:rgba(255,255,255,.7)}.b-pro .go{color:#fff}
+.files{display:flex;gap:10px;margin:22px 0}
+.file{flex:1;border-radius:14px;padding:14px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm)}
+.file b{display:inline-block;font:700 .66rem var(--f-mono);color:#fff;padding:3px 7px;border-radius:6px}
+.file div{font-size:.82rem;margin-top:8px;color:var(--ink-2);line-height:1.3}
+.price{display:flex;align-items:baseline;gap:10px;margin-top:auto}
+.price b{font:800 2.6rem/1 var(--f-display);letter-spacing:-.03em}
+.price s{color:var(--dim)}
+.price .save{font:600 .74rem var(--f-mono);color:var(--teal);background:rgba(22,163,131,.1);padding:4px 8px;border-radius:6px}
+.kits-cta{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.stackbar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:18px 0 14px}
+.stackbar i{display:block;height:100%}
+.leg{display:grid;gap:6px;font-size:.82rem;color:var(--ink-2)}
+.leg div{display:flex;align-items:center;gap:8px}
+.leg i{width:8px;height:8px;border-radius:2px}
+.leg span{margin-left:auto;font:600 .78rem var(--f-mono);color:var(--muted)}
+.news-in{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:14px}
+.news-in input{min-height:42px;border-radius:10px;border:1px solid #2a3650;background:#121b2e;color:#fff;padding:0 12px;font:inherit}
+.news-in button{min-height:42px;border-radius:10px;border:0;background:#fff;color:#0b1220;font-weight:700;cursor:pointer}
+
+/* Topic explorer */
+.tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.tab{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);font:600 .88rem var(--f-body);color:var(--muted);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.tab .n{font:600 .72rem var(--f-mono);color:var(--dim)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tab[aria-selected="true"] .n{color:#9fb0c8}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;view-transition-name:posts}
+.post{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post .in{padding:16px 18px 18px}
+.post .meta{font:600 .7rem var(--f-mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+.post h3{font:600 1.02rem/1.35 var(--f-display);margin:6px 0 0}
+.center{text-align:center;margin-top:28px}
+
+/* Pricing */
+.pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plan{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;box-shadow:var(--shadow-sm)}
+.plan .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line)}
+.plan h3{font:700 1.08rem/1.25 var(--f-display);margin:14px 0 6px}
+.plan p{font-size:.86rem;color:var(--muted);margin:0 0 18px}
+.plan .pp{margin-top:auto;display:flex;align-items:baseline;gap:8px}
+.plan .pp b{font:800 2rem/1 var(--f-display)}
+.plan .pp s{color:var(--dim);font-size:.9rem}
+.plan .btn{margin-top:16px;width:100%}
+.plan.feat{background:#0b1220;color:#fff;border-color:#0b1220;box-shadow:var(--shadow-lg);transform:translateY(-8px)}
+.plan.feat p{color:#a7b3c6}.plan.feat .ico{background:#16213a;border-color:#24304a}
+.plan.feat .btn{background:var(--grad);color:#fff}
+.ribbon{position:absolute;top:14px;right:14px;font:700 .64rem var(--f-mono);letter-spacing:.08em;background:#f5b84c;color:#2b1a00;padding:4px 8px;border-radius:6px}
+.fine{text-align:center;margin-top:20px;font-size:.84rem;color:var(--dim)}
+
+/* How I work */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font:700 .8rem var(--f-mono);color:var(--blue);background:rgba(47,111,208,.08);padding:4px 8px;border-radius:6px}
+.step h3{font:700 1.15rem var(--f-display);margin:14px 0 6px}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+.final{margin-top:26px;border-radius:26px;background:#0b1220;color:#fff;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}
+.final::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(closest-side,rgba(22,163,131,.45),transparent)}
+.final h3{font:700 1.7rem/1.15 var(--f-display);margin:0 0 6px;letter-spacing:-.02em}
+.final p{margin:0;color:#a7b3c6}
+.final .btn-line{background:transparent;color:#fff;border-color:#334158}
+
+footer{margin-top:90px;border-top:1px solid var(--line);padding:34px 0 80px;color:var(--dim);font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:no-preference){
+  @supports ((animation-timeline:view()) and (animation-range:entry)){
+    @keyframes up{from{opacity:.88;translate:0 20px;scale:.99}}
+    .reveal{animation:up auto linear backwards;animation-timeline:view();animation-range:entry 0% entry 55%}
+  }
+  ::view-transition-old(posts),::view-transition-new(posts){animation-duration:.28s}
+}
+
+@media (max-width:1024px){
+  .nav-links{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .stage{min-height:auto;padding:30px 0 10px}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .pricing{grid-template-columns:repeat(2,1fr)}
+  .plan.feat{transform:none}
+  .posts{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .nav{height:56px}
+  .nav .btn-line{display:none}
+  .hero{padding-top:28px}
+  .pill{max-width:100%;font-size:.76rem;padding:6px 12px;flex-wrap:wrap}
+  .cmd{max-width:100%;gap:6px;padding:6px 6px 6px 12px}
+  .cmd kbd{display:none}
+  .stage{min-height:360px;padding:18px 0 6px}
+  .card3d{width:76%}
+  .float{padding:7px 10px;font-size:.74rem}
+  .f1{left:-4%}.f2{right:-5%}.f3{left:-5%}.f4{right:0}
+  .bento,.pricing,.posts,.how{grid-template-columns:1fr}
+  .b-kits,.b-post,.b-app,.b-pro,.b-pill,.b-news{grid-column:span 1}
+  .b-post{flex-direction:column}.b-post img{width:100%;height:170px}
+  .files{flex-direction:column}
+  .final{padding:30px 22px}
+  .stack .wrap{gap:14px 22px;justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="mock-ribbon">MOCKUP B · Executive Bento · <a href="index.html">← comparador</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><svg viewBox="0 0 330 330" aria-hidden="true"><use href="#mark"/></svg>Datalaria</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a class="cur" href="#">Inicio</a><a href="#temas">Blog</a><a href="#kits">Kits</a><a href="#bento">Apps</a><a href="#how">Proyectos</a><a href="#">Sobre mí</a>
+    </nav>
+    <span class="lang">ES / EN</span>
+    <a class="btn btn-line btn-sm" href="#news">Newsletter</a>
+    <a class="btn btn-dark btn-sm" href="#kits">Ver Kits</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span>Nueva etapa 2027 · Operaciones, Datos e IA aplicada</span>
+      <h1>Decide con datos.<br><em>Construye</em> con IA.</h1>
+      <p class="lede">Kits cuantitativos, apps y guías técnicas para directivos e ingenieros que necesitan resultados medibles.</p>
+      <form class="cmd" role="search" onsubmit="return false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="¿Qué quieres resolver hoy?" aria-label="Buscar en Datalaria">
+        <kbd>Ctrl K</kbd>
+        <button class="btn btn-dark btn-sm" type="submit">Buscar</button>
+      </form>
+      <div class="sugg"><span>Popular:</span><a href="#">Priorizar proyectos</a><a href="#">Stock de seguridad</a><a href="#">Agentes de IA</a><a href="#">Curva S · EVM</a></div>
+      <div class="trust"><span><b>123</b>artículos</span><span><b>13</b>kits ejecutivos</span><span><b>7</b>apps en producción</span><span><b>ES/EN</b>bilingüe</span></div>
+    </div>
+
+    <div>
+      <div class="stage" id="stage">
+        <div class="card3d" id="card3d">
+          <div class="layer l-glow"></div>
+          <div class="layer l-glass"></div>
+          <div class="layer l-edges"><svg viewBox="0 0 330 330" aria-hidden="true"><use href="#edges"/></svg></div>
+          <div class="layer l-nodes">
+            <svg viewBox="0 0 330 330" role="group" aria-label="Logotipo Datalaria interactivo">
+              <g fill="#fff" stroke="url(#gB)" stroke-width="9">
+                <circle cx="166" cy="22" r="12"/><circle cx="98" cy="52" r="12"/><circle cx="52" cy="88" r="12"/><circle cx="22" cy="156" r="12"/><circle cx="40" cy="210" r="12"/><circle cx="66" cy="250" r="12"/><circle cx="100" cy="286" r="12"/><circle cx="164" cy="302" r="12"/><circle cx="230" cy="272" r="12"/><circle cx="276" cy="240" r="12"/><circle cx="300" cy="170" r="12"/><circle cx="270" cy="98" r="12"/><circle cx="236" cy="52" r="12"/>
+              </g>
+              <a class="hub" href="#temas"><title>Blog · 123 artículos</title><circle cx="122" cy="112" r="19" fill="#fff" stroke="url(#gB)" stroke-width="10"/><text x="122" y="80" text-anchor="middle">BLOG</text></a>
+              <a class="hub" href="#kits"><title>Kits ejecutivos · 13</title><circle cx="208" cy="128" r="19" fill="#fff" stroke="url(#gB)" stroke-width="10"/><text x="208" y="96" text-anchor="middle">KITS</text></a>
+              <a class="hub" href="#bento"><title>Apps · 7</title><circle cx="116" cy="198" r="19" fill="#fff" stroke="url(#gB)" stroke-width="10"/><text x="116" y="238" text-anchor="middle">APPS</text></a>
+              <a class="hub" href="#how"><title>Proyectos a medida</title><circle cx="202" cy="214" r="19" fill="#fff" stroke="url(#gB)" stroke-width="10"/><text x="202" y="254" text-anchor="middle">PROYECTOS</text></a>
+            </svg>
+          </div>
+          <a class="float f1" href="#temas"><i style="background:#2f6fd0">AI</i>IA aplicada &amp; agentes</a>
+          <a class="float f2" href="#kits"><i style="background:#16a383">XLS</i>Modelos Excel C-Level</a>
+          <a class="float f3" href="#bento"><i style="background:#6d5ce8">&lt;/&gt;</i>Python · React · Supabase</a>
+          <div class="float f4"><small>Lectores este mes</small><b>+38 %</b>
+            <svg width="120" height="28" viewBox="0 0 120 28" aria-hidden="true"><polyline fill="none" stroke="#16a383" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="2,24 18,20 32,22 46,15 60,17 74,10 88,12 102,6 118,3"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="stage-cap">Mueve el cursor · pasa por los 4 núcleos del logo</div>
+    </div>
+  </div>
+</section>
+
+<div class="stack">
+  <div class="wrap"><small>Construido con</small><span>Python</span><span>React 19</span><span>Supabase</span><span>FastAPI</span><span>Gemini</span><span>Claude</span><span>Hugo</span></div>
+</div>
+
+<!-- BENTO -->
+<section class="block" id="bento">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Todo Datalaria</span><h2>Aprende, decide y <em>construye</em> en un solo lugar</h2><p>Cuatro puertas de entrada según lo que necesites hoy.</p></div>
+    <div class="bento">
+      <article class="tile b-kits reveal" id="kits-tile">
+        <span class="k">Executive Decision Packs</span>
+        <h3>El arsenal completo para tu Comité de Dirección</h3>
+        <p>13 herramientas cuantitativas listas para defender inversiones y prioridades.</p>
+        <div class="files">
+          <div class="file"><b style="background:#1d7a45">XLSX</b><div>Modelos protegidos con fórmulas auditables</div></div>
+          <div class="file"><b style="background:#c2410c">PPTX</b><div>Decks ejecutivos 16:9</div></div>
+          <div class="file"><b style="background:#b91c1c">PDF</b><div>Guías metodológicas</div></div>
+        </div>
+        <div class="price"><b>39 €</b><s>82 €</s><span class="save">−52 %</span></div>
+        <div class="kits-cta"><a class="btn btn-dark" href="#kits">Conseguir MEGA BUNDLE</a><a class="btn btn-line" href="#kits">Ver kits sueltos</a></div>
+      </article>
+
+      <a class="tile b-post reveal" href="#">
+        <img src="../../../../content/es/posts/magnific_ai/cover.png" alt="" decoding="sync">
+        <div class="in"><span class="k">Última publicación · Startups</span><h3>Magnific AI: cómo 2 españoles revolucionaron el upscaling</h3><p>Origen, tiled diffusion y modelo de negocio.</p><span class="go">Leer artículo →</span></div>
+      </a>
+
+      <article class="tile b-pill reveal">
+        <span class="k">Blog · 5 pilares</span>
+        <h3>123 artículos</h3>
+        <div class="stackbar" aria-hidden="true"><i style="width:52%;background:#2f6fd0"></i><i style="width:16%;background:#16a383"></i><i style="width:11%;background:#d48a14"></i><i style="width:11%;background:#6d5ce8"></i><i style="width:10%;background:#e0517a"></i></div>
+        <div class="leg"><div><i style="background:#2f6fd0"></i>IA &amp; Ingeniería<span>64</span></div><div><i style="background:#16a383"></i>Estrategia &amp; Ops<span>20</span></div><div><i style="background:#d48a14"></i>Startups<span>14</span></div><div><i style="background:#6d5ce8"></i>Pioneros<span>13</span></div><div><i style="background:#e0517a"></i>Cultura Tech<span>12</span></div></div>
+      </article>
+
+      <article class="tile b-news reveal" id="news">
+        <span class="k">Newsletter</span>
+        <h3>Quincenal, sin ruido</h3>
+        <p>Lo mejor del blog y cada lanzamiento.</p>
+        <form class="news-in" onsubmit="return false"><input type="email" placeholder="tu@email.com" aria-label="Email"><button type="submit">Suscribirme</button></form>
+      </article>
+
+      <a class="tile b-app reveal" href="#">
+        <img src="../../../../content/es/apps/lifeops/cover.png" alt="" decoding="sync">
+        <div class="in"><span class="k">App insignia · v1.2.0</span><h3>LifeOps</h3><p>Sistema operativo personal con analítica 360°. Pruébalo sin registro.</p></div>
+      </a>
+
+      <a class="tile b-pro reveal" href="#how">
+        <span class="k">Proyectos a medida</span>
+        <h3>¿Tu operación necesita un sistema, no otra hoja de cálculo?</h3>
+        <p>Diseño y despliego modelos, agentes de IA y dashboards para tu equipo.</p>
+        <span class="go">Ver cómo trabajo →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TOPIC EXPLORER -->
+<section class="block" id="temas">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Explora por temática</span><h2>El blog en <em>5 pilares</em></h2><p>Cambia de pilar y descubre sus últimas publicaciones.</p></div>
+    <div class="tabs" role="tablist" aria-label="Pilares del blog" id="tabs"></div>
+    <div class="posts" id="posts" role="tabpanel" aria-live="polite"></div>
+    <div class="center"><a class="btn btn-line" href="#">Ver archivo completo →</a></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="block" id="kits">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Kits ejecutivos</span><h2>Del cálculo cuantitativo a la <em>aprobación</em> del Comité</h2><p>Pago único, descarga inmediata (.zip) y factura B2B deducible.</p></div>
+    <div class="pricing">
+      <div class="plan reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6fd0" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><h3>Suite 1 · Estrategia MBA</h3><p>PESTEL, Porter, DAFO-CAME, BCG y McKinsey. 25 entregables.</p><div class="pp"><b>19 €</b><s>28 €</s></div><a class="btn btn-line" href="#">Comprar</a></div>
+      <div class="plan reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16a383" stroke-width="2"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/></svg></div><h3>Suite 2 · Toma de Decisiones</h3><p>Matriz DAR CMMI, RICE/ICE y Business Case DCF. 15 entregables.</p><div class="pp"><b>15 €</b><s>20 €</s></div><a class="btn btn-line" href="#">Comprar</a></div>
+      <div class="plan reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6d5ce8" stroke-width="2"><path d="M3 20h18M4 16c4 0 5-9 9-9s4 5 7 5"/></svg></div><h3>Cuadro de Mando EVM</h3><p>CPI/SPI, proyecciones EAC y Curva S ejecutiva (PMI).</p><div class="pp"><b>8 €</b><s>25 €</s></div><a class="btn btn-line" href="#">Comprar</a></div>
+      <div class="plan feat reveal"><span class="ribbon">MÁS VALOR</span><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f5b84c" stroke-width="2"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg></div><h3>MEGA BUNDLE · Executive Suite</h3><p>Los 13 kits: modelos Excel, decks 16:9 y guías PDF.</p><div class="pp"><b>39 €</b><s>82 €</s></div><a class="btn" href="#">Conseguir el bundle →</a></div>
+    </div>
+    <p class="fine">⚡ Descarga inmediata · Pago seguro con Lemon Squeezy · Factura B2B</p>
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Proyectos</span><h2>De la idea al sistema <em>en producción</em></h2><p>El mismo método que uso para construir Datalaria, aplicado a tu operación.</p></div>
+    <div class="how">
+      <div class="step reveal"><h3>Diagnóstico cuantitativo</h3><p>Medimos dónde se pierde valor: inventario, plazos, costes o decisiones lentas.</p></div>
+      <div class="step reveal"><h3>Especificación verificable</h3><p>Spec-Driven Development: contrato claro, criterios de éxito y tests desde el día 1.</p></div>
+      <div class="step reveal"><h3>Sistema desplegado</h3><p>App, agente de IA o dashboard en producción, medido y documentado.</p></div>
+    </div>
+    <div class="final reveal">
+      <div><h3>¿Hablamos de tu próximo proyecto?</h3><p>Llamada de 30 minutos, sin compromiso.</p></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1"><a class="btn" style="background:#fff;color:#0b1220" href="#">Reservar llamada</a><a class="btn btn-line" href="#">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2027 Datalaria · Ingeniería de Operaciones, Datos e IA Aplicada</span><nav aria-label="Pie"><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">X</a><a href="#">Contacto</a><a href="#">Invítame a un café</a></nav></div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6fd0"/><stop offset="1" stop-color="#16a383"/></linearGradient>
+    <symbol id="edges" viewBox="0 0 330 330"><g fill="none" stroke="url(#gB)" stroke-width="9" stroke-linecap="round">
+      <path d="M122 112Q150 60 166 22M122 112Q100 80 98 52M122 112Q80 92 52 88M122 112Q60 130 22 156M122 112Q165 128 208 128M122 112Q128 155 116 198M208 128Q180 70 166 22M208 128Q232 90 236 52M208 128Q250 104 270 98M208 128Q262 150 300 170M208 128Q198 170 202 214M116 198Q60 168 22 156M116 198Q70 200 40 210M116 198Q84 222 66 250M116 198Q100 240 100 286M116 198Q160 210 202 214M202 214Q252 186 300 170M202 214Q245 230 276 240M202 214Q225 245 230 272M202 214Q170 250 164 302"/>
+    </g></symbol>
+    <symbol id="mark" viewBox="0 0 330 330"><use href="#edges"/><g fill="#fff" stroke="url(#gB)" stroke-width="10"><circle cx="122" cy="112" r="20"/><circle cx="208" cy="128" r="20"/><circle cx="116" cy="198" r="20"/><circle cx="202" cy="214" r="20"/><circle cx="166" cy="22" r="13"/><circle cx="98" cy="52" r="13"/><circle cx="52" cy="88" r="13"/><circle cx="22" cy="156" r="13"/><circle cx="40" cy="210" r="13"/><circle cx="66" cy="250" r="13"/><circle cx="100" cy="286" r="13"/><circle cx="164" cy="302" r="13"/><circle cx="230" cy="272" r="13"/><circle cx="276" cy="240" r="13"/><circle cx="300" cy="170" r="13"/><circle cx="270" cy="98" r="13"/><circle cx="236" cy="52" r="13"/></g></symbol>
+  </defs>
+</svg>
+
+<script>
+(() => {
+  // Nav con borde al hacer scroll
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), { passive: true });
+
+  // Logo 3D en capas: inclinación según puntero (respeta reduced-motion)
+  const stage = document.getElementById('stage'), card = document.getElementById('card3d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) {
+    stage.addEventListener('pointermove', e => {
+      const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      stage.classList.add('live');
+      card.style.setProperty('--ry', (x * 26) + 'deg'); card.style.setProperty('--rx', (-y * 20) + 'deg');
+      card.style.setProperty('--shine', (x * 120) + '%');
+    });
+    stage.addEventListener('pointerleave', () => { stage.classList.remove('live'); card.style.setProperty('--ry', '-14deg'); card.style.setProperty('--rx', '8deg'); card.style.setProperty('--shine', '-30%'); });
+  }
+  stage.addEventListener('pointerenter', () => stage.classList.add('labels'));
+  stage.addEventListener('pointerleave', () => stage.classList.remove('labels'));
+
+  // Explorador por pilares (View Transitions como mejora progresiva)
+  const R = '../../../../content/es/posts/';
+  const DATA = [
+    { k:'IA & Ingeniería', n:64, posts:[['inference_time_scaling/cover.jpg','Inference-Time Scaling y Razonamiento Sistema 2: cómo la IA aprende a pensar','6 dic 2026'],['app-lifeops_part1_arquitectura_backend/cover.png','LifeOps (I): arquitectura backend FastAPI + Supabase','Serie LifeOps'],['app-openweather_part1_backend/cover.png','Weather (I): pipeline de datos climáticos con GitHub Actions','Serie Weather']] },
+    { k:'Estrategia & Ops', n:20, posts:[['dafo-cuantitativo-matriz-came/cover.png','DAFO Cuantitativo y Matriz CAME','Más leído'],['executive-decision-packs-framework-cuantitativo/cover.png','Executive Decision Packs: el ecosistema cuantitativo para el Comité','Guía'],['control-operativo-pmbok-framework-cuantitativo/cover.png','Control Operativo & PMBOK Cuantitativo: 5 pilares','Framework']] },
+    { k:'Startups', n:14, posts:[['magnific_ai/cover.png','Magnific AI: cómo 2 españoles revolucionaron el upscaling','Última'],['clarity_ai/cover.png','Clarity AI: cuantificando la sostenibilidad financiera','Caso'],['devo/cover.png','Devo: el motor de datos que defiende a la Fuerza Aérea de EE.UU.','Caso']] },
+    { k:'Pioneros', n:13, posts:[['alan_turing/cover.jpg','Alan Turing: el genio que rompió Enigma','Biografía'],['ada_lovelace/cover.jpg','Ada Lovelace: la condesa que programó el futuro','Biografía'],['claude_shannon/cover.png','Claude Shannon: el hombre que convirtió el mundo en bits','Biografía']] },
+    { k:'Cultura Tech', n:12, posts:[['ex_machina/cover.jpg','Ex Machina: el test de Turing físico','Cine'],['devs/cover.jpg','DEVS: computación cuántica y determinismo','Series'],['halt_and_catch_fire/cover.jpg','Halt and Catch Fire: la serie que entendió el software','Series']] },
+  ];
+  const tabs = document.getElementById('tabs'), grid = document.getElementById('posts');
+  function render(i){
+    grid.replaceChildren(...DATA[i].posts.map(([img,t,m]) => {
+      const a = document.createElement('a'); a.className='post'; a.href='#';
+      const im = document.createElement('img'); im.src = R+img; im.alt=''; im.loading='lazy';
+      const d = document.createElement('div'); d.className='in';
+      const me = document.createElement('div'); me.className='meta'; me.textContent = DATA[i].k + ' · ' + m;
+      const h = document.createElement('h3'); h.textContent = t;
+      d.append(me,h); a.append(im,d); return a;
+    }));
+    [...tabs.children].forEach((b,j) => { b.setAttribute('aria-selected', j===i); b.tabIndex = j===i?0:-1; });
+  }
+  DATA.forEach((c,i) => {
+    const b = document.createElement('button'); b.className='tab'; b.type='button'; b.setAttribute('role','tab');
+    b.innerHTML = `${c.k} <span class="n">${c.n}</span>`;
+    b.addEventListener('click', () => document.startViewTransition && !reduce ? document.startViewTransition(() => render(i)) : render(i));
+    b.addEventListener('keydown', e => { if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ const n=(i+(e.key==='ArrowRight'?1:-1)+DATA.length)%DATA.length; tabs.children[n].focus(); tabs.children[n].click(); } });
+    tabs.append(b);
+  });
+  render(0);
+})();
+</script>
+</body>
+</html>

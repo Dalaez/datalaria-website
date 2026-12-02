@@ -111,7 +111,7 @@ suites:
   guide_url_en: /en/posts/sdd_vs_vibe_coding/
   included_kits:
   - pack-sdd
-  publish_date: '2027-01-19'
+  publish_date: '2027-01-12'
   version: v1.0.0
 kits:
 - id: pack-dafo
@@ -745,7 +745,7 @@ kits:
     and Executive PDF Playbook
   article_url_en: /en/posts/sdd_vs_vibe_coding/
   guide_url_en: /en/posts/sdd_vs_vibe_coding/
-  publish_date: '2027-01-19'
+  publish_date: '2027-01-12'
   version: v1.0.0
 - id: pack-obs
   slug: pack-obs-iec62402-ltb

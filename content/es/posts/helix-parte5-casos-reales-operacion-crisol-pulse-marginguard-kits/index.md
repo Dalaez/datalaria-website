@@ -1,6 +1,6 @@
 ---
 title: "Evidencia Empírica de Veto en Acción: La Auditoría de Datalaria Pulse («Operación Crisol»), el Caso MarginGuard B2B y los Kits Comerciales"
-date: 2027-02-16
+date: 2027-01-16
 draft: false
 cover:
   image: "cover.png"

@@ -62,6 +62,7 @@ jobs:
           python -m ops.pulse.sync_metrics
           python -m ops.pulse.sync_social_metrics
           python -m ops.pulse.publish_public
+          python -m ops.pulse.build_llms_txt
           python -m ops.pulse.impact_analyzer
           python -m ops.pulse.sync_revenue
 
@@ -105,7 +106,7 @@ jobs:
           rm -f data/pulse/private/revenue_metrics.json data/pulse/private/executive_state.json data/pulse/private/REVENUE_REPORT.md
           git config user.name "Datalaria Bot"
           git config user.email "bot@datalaria.com"
-          git add static/apps/pulse/data/public.json data/pulse/ specs/audit/IMPACT_REPORT.md
+          git add static/apps/pulse/data/public.json static/llms.txt static/llms-full.txt data/pulse/ specs/audit/IMPACT_REPORT.md
           if git diff --staged --quiet; then
             echo "No changes in Pulse dataset."
           else

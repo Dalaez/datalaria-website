@@ -133,19 +133,102 @@
 <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
 <script>
     (function () {
+        var AI_REFERRERS = [
+            { host: 'chatgpt.com', canonical: 'chatgpt.com' },
+            { host: 'chat.openai.com', canonical: 'chatgpt.com' },
+            { host: 'perplexity.ai', canonical: 'perplexity.ai' },
+            { host: 'claude.ai', canonical: 'claude.ai' },
+            { host: 'gemini.google.com', canonical: 'gemini.google.com' }
+        ];
+
+        function matchAiReferrer(raw) {
+            if (!raw) return '';
+            var val = String(raw).trim().toLowerCase();
+            for (var i = 0; i < AI_REFERRERS.length; i++) {
+                var h = AI_REFERRERS[i].host;
+                if (val === h || val.endsWith('.' + h) || val.indexOf(h) !== -1) {
+                    return AI_REFERRERS[i].canonical;
+                }
+            }
+            return '';
+        }
+
+        function resolveSessionAiReferrer() {
+            try {
+                var refHost = '';
+                if (document.referrer) {
+                    try {
+                        refHost = new URL(document.referrer).hostname;
+                    } catch (e) {
+                        refHost = document.referrer;
+                    }
+                }
+                var matched = matchAiReferrer(refHost);
+                if (!matched && window.location.search) {
+                    var params = new URLSearchParams(window.location.search);
+                    matched = matchAiReferrer(params.get('utm_source') || '');
+                }
+                if (matched) {
+                    try { window.sessionStorage.setItem('dl_ai_referrer', matched); } catch (e) {}
+                    return matched;
+                }
+                try {
+                    return window.sessionStorage.getItem('dl_ai_referrer') || '';
+                } catch (e) {
+                    return '';
+                }
+            } catch (e) {
+                return '';
+            }
+        }
+
+        var sessionAiReferrer = resolveSessionAiReferrer();
+
         function trackConversion(eventName, eventParams) {
             try {
+                var payload = Object.assign({ transport_type: 'beacon' }, eventParams || {});
+                if (sessionAiReferrer && !payload.ai_referrer) {
+                    payload.ai_referrer = sessionAiReferrer;
+                }
                 if (typeof window.gtag === 'function') {
-                    window.gtag('event', eventName, eventParams);
+                    window.gtag('event', eventName, payload);
                 } else if (Array.isArray(window.dataLayer)) {
-                    window.dataLayer.push(Object.assign({ event: eventName }, eventParams));
+                    window.dataLayer.push(Object.assign({ event: eventName }, payload));
                 }
                 if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-                    console.log('[GA4 Telemetry]', eventName, eventParams);
+                    console.log('[GA4 Telemetry]', eventName, payload);
                 }
             } catch (err) {
                 console.warn('[GA4 Telemetry Error]', err);
             }
+        }
+
+        function scheduleAiSessionTelemetry() {
+            if (!sessionAiReferrer) return;
+            try {
+                if (window.sessionStorage.getItem('dl_ai_ref_sent') === '1') return;
+                window.sessionStorage.setItem('dl_ai_ref_sent', '1');
+            } catch (e) {}
+
+            var emit = function () {
+                trackConversion('ai_referral_session', {
+                    ai_referrer: sessionAiReferrer,
+                    landing_path: window.location.pathname,
+                    page_language: '{{ .Site.Language.Lang }}'
+                });
+            };
+
+            if (typeof window.requestIdleCallback === 'function') {
+                window.requestIdleCallback(emit, { timeout: 2000 });
+            } else {
+                window.setTimeout(emit, 500);
+            }
+        }
+
+        if (document.readyState === 'complete') {
+            scheduleAiSessionTelemetry();
+        } else {
+            window.addEventListener('load', scheduleAiSessionTelemetry, { once: true });
         }
 
         function initLemonSqueezy() {

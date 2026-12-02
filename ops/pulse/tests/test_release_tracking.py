@@ -52,7 +52,7 @@ def test_inv_pulse_7_app_launch_dates_and_internal_releases_filtered(pulse_data)
     # 1. Datalaria Helix: presente en el índice privado con visibility='private' y ausente del público
     assert "helix" in priv_assets, "Datalaria Helix debe existir en el índice privado"
     helix = priv_assets["helix"]
-    assert helix["publish_date"] == "2027-01-19", f"Helix launch_date esperado 2027-01-19, obtenido {helix['publish_date']}"
+    assert helix["publish_date"] == "2027-01-12", f"Helix launch_date esperado 2027-01-12, obtenido {helix['publish_date']}"
     assert helix["status"] == "scheduled", "Helix debe estar en estado scheduled hasta su estreno"
     assert helix["visibility"] == "private", "Helix debe estar oculta para el escaparate público (INV-PULSE-9)"
     assert helix["release_type"] == "initial_launch"

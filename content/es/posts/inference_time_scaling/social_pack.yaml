@@ -1,0 +1,81 @@
+es:
+  x:
+    hook: 'Durante una década creímos que más parámetros era la única vía hacia la AGI. El salto real de 2026 está en el Inference-Time Scaling: enseñar a la IA a dudar y pensar antes de hablar.'
+    thread:
+    - '1/5 Un Transformer clásico gasta el mismo cómputo O(1) por token en responder 2+2 que en demostrar un teorema. Si falla en el token 10, alucina el resto para justificarse.'
+    - '2/5 El paradigma de Sistema 2 cambia cuándo se invierte el cómputo: en lugar de memorizar más en pre-entrenamiento, el modelo busca y poda árboles de pensamiento en tiempo real.'
+    - '3/5 Claves técnicas del Test-Time Compute: Process Reward Models (PRM) que puntúan cada paso intermedio, búsqueda MCTS con backtracking y scratchpads de razonamiento por RL puro.'
+    - '4/5 Impacto directo en ingeniería: el Vibe Coding de Sistema 1 acumula deuda oculta; el razonamiento Sistema 2 con contratos SDD verifica invariantes antes de escribir código.'
+    - '5/5 Análisis completo de Sistema 1 vs. Sistema 2, economía elástica y alineamiento oculto: https://datalaria.com/es/posts/inference_time_scaling/'
+    hashtags:
+    - TestTimeCompute
+    - AIReasoning
+    - MachineLearning
+    - SDD
+    web_intent_url: https://x.com/intent/tweet?text=Durante+una+d%C3%A9cada+cre%C3%ADmos+que+m%C3%A1s+par%C3%A1metros+era+la+%C3%BAnica+v%C3%ADa+hacia+la+AGI.+El+salto+real+de+2026+est%C3%A1+en+el+Inference-Time+Scaling%3A+ense%C3%B1ar+a+la+IA+a+dudar+y+pensar+antes+de+hablar.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Finference_time_scaling%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dinference_time_scaling%26utm_content%3Des_thread&hashtags=TestTimeCompute%2CAIReasoning%2CMachineLearning%2CSDD
+  linkedin:
+    text: 'Durante una década la receta de la IA fue fuerza bruta en pre-entrenamiento: más parámetros, más tokens y clústeres más densos.
+
+
+      Pero un LLM clásico sigue atrapado en el Sistema 1 de Kahneman: si comete un desliz lógico en el token 10, no puede retroceder y alucina los siguientes 500 tokens.
+
+
+      Qué cambia con el Inference-Time Scaling (Test-Time Compute) y el razonamiento de Sistema 2: 👇
+
+
+      ⚡ Cómputo elástico en inferencia: gastar milisegundos en un resumen simple o minutos de búsqueda MCTS en optimización compleja.
+
+
+      🔍 Process Reward Models (PRM): evaluar cada paso intermedio del razonamiento para podar ramas erróneas y hacer backtracking.
+
+
+      🛡️ De la deliberación a la ingeniería: unir modelos de Sistema 2 con Especificaciones Ejecutables (SDD) y puertas de veto deterministas.
+
+
+      📖 Lee el análisis completo sobre Test-Time Compute y Sistema 2: https://datalaria.com/es/posts/inference_time_scaling/
+
+
+      💬 ¿Dónde estás viendo mayor salto real con modelos de razonamiento: código complejo, arquitectura o verificación de datos?'
+    hashtags:
+    - ArtificialIntelligence
+    - TestTimeCompute
+    - DeepLearning
+    - SoftwareEngineering
+    - AI
+  newsletter:
+    archetype: counterintuitive_question
+    subject: '¿Por qué más cómputo al responder supera a más parámetros al entrenar?'
+    preheader: 'Inference-Time Scaling y Sistema 2: cómo los modelos de razonamiento usan PRMs, MCTS y RL para pensar antes de hablar.'
+    hook_paragraphs:
+    - 'Un LLM tradicional invierte el mismo cómputo por token ante una suma trivial que ante una prueba matemática compleja, quedando atrapado en sus propios errores sin poder retroceder.'
+    - 'Repasamos la transición desde Chain-of-Thought y DeepSeek-R1 hasta los presupuestos de pensamiento elástico, la economía del Test-Time Compute y los retos de alineamiento en cadenas ocultas.'
+    insights_60s:
+    - 'Sistema 1 vs. Sistema 2: paso de una única pasada feedforward O(1) a búsqueda deliberativa con backtracking en scratchpad.'
+    - 'Verificación paso a paso: cómo los Process Reward Models (PRM) y el Aprendizaje por Refuerzo puro premian el rigor lógico sin etiquetas humanas.'
+    - 'Razonamiento con estructura: por qué los modelos pensantes necesitan contratos SDD y cálculo determinista para evitar bucles en producción.'
+    secondary_cta_label: 'Ver Sandbox Determinista Agentic Radar'
+    secondary_cta_url: https://datalaria.com/es/apps/obs-management/?utm_source=newsletter&utm_medium=email&utm_campaign=inference-scaling
+    ps_referral_text: 'Si trabajas con arquitectos de IA o equipos de producto evaluando modelos de razonamiento, compárteles este análisis.'
+  devto:
+    enabled: true
+    title: 'Inference-Time Scaling y Razonamiento Sistema 2: Pensar Antes de Hablar'
+    description: 'Del techo del pre-entrenamiento al Test-Time Compute: cómo funcionan los Process Reward Models, MCTS, RL puro y la economía elástica de la inferencia.'
+    tags:
+    - ai
+    - machinelearning
+    - deeplearning
+    - architecture
+    canonical_url: https://datalaria.com/es/posts/inference_time_scaling/
+    published: true
+  coderlegion:
+    enabled: false
+    title: 'Inference-Time Scaling y Razonamiento Sistema 2: Pensar Antes de Hablar'
+    description: 'Del techo del pre-entrenamiento al Test-Time Compute: cómo funcionan los Process Reward Models, MCTS, RL puro y la economía elástica de la inferencia.'
+    tags:
+    - ai
+    - machinelearning
+    - deeplearning
+    - architecture
+    canonical_url: https://datalaria.com/es/posts/inference_time_scaling/
+    published: true
+    category: 2

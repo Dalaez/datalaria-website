@@ -1,0 +1,81 @@
+en:
+  x:
+    hook: 'For a decade, scaling pre-training parameters looked like the only road to AGI. The real 2026 shift is Inference-Time Scaling: teaching AI to doubt, search, and think before speaking.'
+    thread:
+    - '1/5 A classic Transformer spends identical O(1) compute per token on 2+2 and on proving a theorem. One flawed premise at token 10 traps it into hallucinating the next 500 tokens.'
+    - '2/5 System 2 AI changes when compute is spent: instead of memorizing more static weights, models allocate dynamic search and pruning at runtime.'
+    - '3/5 Inside Test-Time Compute: Process Reward Models (PRMs) scoring each intermediate step, MCTS backtracking over thought trees, and pure RL reasoning emergence.'
+    - '4/5 Engineering payoff: System 1 vibe coding accumulates hidden debt; System 2 reasoning guided by SDD specs checks invariants and edge cases before touching code.'
+    - '5/5 Full deep dive into System 1 vs System 2, elastic inference economics, and alignment: https://datalaria.com/en/posts/inference_time_scaling/'
+    hashtags:
+    - TestTimeCompute
+    - AIReasoning
+    - MachineLearning
+    - SDD
+    web_intent_url: https://x.com/intent/tweet?text=For+a+decade%2C+scaling+pre-training+parameters+looked+like+the+only+road+to+AGI.+The+real+2026+shift+is+Inference-Time+Scaling%3A+teaching+AI+to+doubt%2C+search%2C+and+think+before+speaking.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Finference_time_scaling%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dinference_time_scaling%26utm_content%3Den_thread&hashtags=TestTimeCompute%2CAIReasoning%2CMachineLearning%2CSDD
+  linkedin:
+    text: 'For over a decade, AI progress followed one brute-force formula: bigger models, more scraped tokens, and denser training clusters.
+
+
+      Yet standard LLMs remained locked in Kahneman System 1 reflexes: one forward pass with zero ability to pause, doubt, or backtrack on errors.
+
+
+      What changes with Inference-Time Scaling (Test-Time Compute) and System 2 reasoning: 👇
+
+
+      ⚡ Elastic runtime compute: spend milliseconds on an email summary or minutes of MCTS search on combinatorial optimization and audits.
+
+
+      🔍 Process Reward Models (PRMs): score each intermediate reasoning step so the model can prune dead ends before answering.
+
+
+      🛡️ Structure over raw thought: pairing System 2 models with Spec-Driven Development (SDD) and deterministic engines prevents drift in production.
+
+
+      📖 Read the full architectural breakdown on Test-Time Compute: https://datalaria.com/en/posts/inference_time_scaling/
+
+
+      💬 Where are reasoning models delivering the biggest real-world lift in your workflow: complex debugging, architecture, or quantitative verification?'
+    hashtags:
+    - ArtificialIntelligence
+    - TestTimeCompute
+    - DeepLearning
+    - SoftwareEngineering
+    - MachineLearning
+  newsletter:
+    archetype: counterintuitive_question
+    subject: 'Why thinking at inference beats adding more training parameters'
+    preheader: 'Inference-Time Scaling & System 2 AI: how PRMs, MCTS backtracking, and pure RL reshape model economics and software reliability.'
+    hook_paragraphs:
+    - 'Traditional LLMs burn identical per-token compute whether answering a trivia question or verifying a formal proof, leaving them unable to self-correct once an early token drifts.'
+    - 'We trace the evolution from Chain-of-Thought and DeepSeek-R1 to elastic reasoning budgets, the new OpEx economics of inference, and deceptive alignment risks in hidden thought chains.'
+    insights_60s:
+    - 'System 1 vs. System 2: shifting from single-pass O(1) reflexes to deliberate tree search and scratchpad backtracking.'
+    - 'Step-level verification: how Process Reward Models (PRMs) and large-scale RL reward logical rigor without human-labeled traces.'
+    - 'Structured deliberation: why reasoning agents still require deterministic math engines and SDD contracts to avoid production chaos.'
+    secondary_cta_label: 'Try Agentic Radar Deterministic Sandbox'
+    secondary_cta_url: https://datalaria.com/en/apps/obs-management/?utm_source=newsletter&utm_medium=email&utm_campaign=inference-scaling
+    ps_referral_text: 'Know an AI architect or engineering lead evaluating reasoning models? Share this breakdown with them.'
+  devto:
+    enabled: true
+    title: 'Inference-Time Scaling and System 2 Reasoning: How AI Thinks Before Speaking'
+    description: 'From the pre-training data wall to Test-Time Compute: inside Process Reward Models, MCTS backtracking, pure RL reasoning, and elastic inference economics.'
+    tags:
+    - ai
+    - machinelearning
+    - deeplearning
+    - architecture
+    canonical_url: https://datalaria.com/en/posts/inference_time_scaling/
+    published: true
+  coderlegion:
+    enabled: true
+    title: 'Inference-Time Scaling and System 2 Reasoning: How AI Thinks Before Speaking'
+    description: 'From the pre-training data wall to Test-Time Compute: inside Process Reward Models, MCTS backtracking, pure RL reasoning, and elastic inference economics.'
+    tags:
+    - ai
+    - machinelearning
+    - deeplearning
+    - architecture
+    canonical_url: https://datalaria.com/en/posts/inference_time_scaling/
+    published: true
+    category: 2

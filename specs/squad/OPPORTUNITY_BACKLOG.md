@@ -67,6 +67,13 @@ $$\text{Score RICE} = \frac{\text{Reach (Alcance: 1-10)} \times \text{Impact (Im
   - **RICE:** Reach: 9 | Impact: 2.5 | Confidence: 85% | Effort: 1.5 $\rightarrow$ **Score: 12.75**
   - **Estado:** `READY` para campaña de lanzamiento de Datalaria Helix (Enero 2027).
 
+- **OPP-PROD-01: App PWA B2B de Simulación Cuantitativa (Abril–Mayo 2027 · Compuerta `ADR-038`)**
+  - **Proponente:** `00-chief-orchestrator` + `02-product-analyst` + `09-monetization` (iniciativa fundador)
+  - **Descripción:** Unificar en una App Dual-Mode Zero-CDN en `/apps/` los motores validados previamente como mini-simuladores embebidos en artículos (`sim-monte-carlo` CAPEX/VAN + `sim-little-kingman` Colas/WIP + futuros ROP/PERT/FinOps), ofreciendo exportación de escenarios, comparación *Stage-Gate / Lean* y embudo directo hacia `Suite 02`, `Suite 03`, `Mega Bundle` y licencias B2B.
+  - **Compuerta de Graduación (`ADR-038`):** Solo se activa en **Abril–Mayo 2027 (`Hito 9.8c`)** si la cohorte de mini-simuladores Diciembre–Q1 supera a D+30/D+60 `>= 100` `sim_interact`, ratio de uso `>= 15 %`, o `>= 5` `sim_cta_click` / `>= 2` ventas atribuidas en GA4/Pulse.
+  - **RICE:** Reach: 9 | Impact: 2.5 | Confidence: 80% | Effort: 3 $\rightarrow$ **Score: 6.00** *(subirá a `>= 10.0` al superar la compuerta Q1)*
+  - **Estado:** `ASSESS (Validate-First Q1 → Ventana Build Abril–Mayo 2027)` — Pilotos #1 (`sim-monte-carlo`, `D6`) y #2 (`sim-little-kingman`, `D5`) en marcha.
+
 ---
 
 ## 3. Protocolo de Transición hacia el ROADMAP

@@ -1,0 +1,81 @@
+es:
+  x:
+    hook: 'El 90 % de los proyectos técnicos encallan en la última milla del Consejo: 70 slides sin cifras auditables y el efecto HiPPO decidiendo el CAPEX. Así lo resuelve una arquitectura de 3 capas.'
+    thread:
+    - '1/5 La Paradoja de la Última Milla Ejecutiva: un modelo brillante es estéril si no supera en 30 minutos el escrutinio del CFO y el Comité de Dirección sin caer en sesgos jerárquicos.'
+    - '2/5 Ecosistema integrado de 13 herramientas en 3 Suites: Suite 01 Estrategia MBA (PESTEL, Porter, DAFO, BCG, McKinsey 3x3) fija el techo de CAPEX por unidad.'
+    - '3/5 Suite 02 Decisiones (DAR con veto binario, RICE vs capacidad real de squads y Business Case VAN/TIR/Tornado) filtra iniciativas y demuestra retorno sobre WACC.'
+    - '4/5 Suite 03 Control Operativo (RACI, AMFE, PERT, EVM Curva S y Stock ROP) blinda la ejecución en Excel nativo sin macros VBA, decks Minto 16:9 y guías PDF.'
+    - '5/5 Arquitectura completa y catálogo de las 13 herramientas en el Mega Bundle: https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/'
+    hashtags:
+    - Estrategia
+    - Finanzas
+    - PMO
+    - CLevel
+    web_intent_url: https://x.com/intent/tweet?text=El+90+%25+de+los+proyectos+t%C3%A9cnicos+encallan+en+la+%C3%BAltima+milla+del+Consejo%3A+70+slides+sin+cifras+auditables+y+el+efecto+HiPPO+decidiendo+el+CAPEX.+As%C3%AD+lo+resuelve+una+arquitectura+de+3+capas.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fexecutive-decision-packs-framework-cuantitativo%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dexecutive-decision-packs-framework-cuantitativo%26utm_content%3Des_thread&hashtags=Estrategia%2CFinanzas%2CPMO%2CCLevel
+  linkedin:
+    text: 'Los comités de dirección no rechazan buenos proyectos por falta de esfuerzo analítico: los bloquean en la última milla cuando 70 diapositivas cualitativas esconden el impacto en caja y el riesgo real.
+
+
+      Cuando falta un filtro cuantitativo previo, gana el Efecto HiPPO (la opinión del directivo mejor pagado) en lugar de la solidez financiera.
+
+
+      Así diseñamos los Executive Decision Packs (3 Suites · 13 herramientas en 3 capas): 👇
+
+
+      📊 Capa 1 — Motor Excel/Sheets sin macros VBA: fórmulas dinámicas nativas con checksums de integridad (Σw = 1,00) y sensibilidad Tornado.
+
+
+      🎯 Capa 2 — Deck PowerPoint 16:9 bajo Pirámide de Minto: Action Titles deductivos y Boardroom Decision Gateway listo para votar.
+
+
+      🛡️ Capa 3 — Guía PDF de defensa ante el CFO: ecuaciones canónicas, estrés WACC y matriz de respuestas a objeciones críticas.
+
+
+      📖 Explora la arquitectura completa del Mega Bundle (13 herramientas · 39 €): https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/
+
+
+      💬 ¿Qué frena más las aprobaciones de CAPEX en tu organización: falta de rigor financiero o exceso de slides sin conclusión?'
+    hashtags:
+    - EstrategiaCorporativa
+    - DecisionMaking
+    - PMO
+    - CorporateFinance
+    - CLevel
+  newsletter:
+    archetype: architecture_inside
+    subject: 'Cómo eliminar el efecto HiPPO en el Board con 13 modelos en 3 capas'
+    preheader: 'Arquitectura completa de los Executive Decision Packs (Estrategia MBA, Decisiones y Control Operativo) en el Mega Bundle.'
+    hook_paragraphs:
+    - 'Semanas de análisis técnico suelen encallar en treinta minutos de comité por la Paradoja de la Última Milla Ejecutiva: presentaciones largas sin checksums matemáticos ni mandato claro de decisión.'
+    - 'Consolidamos las 3 Suites (13 packs independientes) en una cadena continua desde el diagnóstico PESTEL/Porter y el VAN/TIR hasta el control EVM y Stock ROP en producción.'
+    insights_60s:
+    - 'Cadena continua de CAPEX: Suite 01 define dónde invertir, Suite 02 veta y valora en WACC/TIR, y Suite 03 controla RACI, AMFE, PERT, EVM y ROP.'
+    - 'Estándar de 3 Capas: Excel/Sheets sin macros VBA (0 alertas IT), deck 16:9 bajo Pirámide de Minto y guía PDF de defensa ante el CFO.'
+    - 'Mega Bundle unificado: acceso inmediato a los 13 packs (82 € por separado) por 39 € con factura B2B e IVA/VIES.'
+    secondary_cta_label: 'Ver Mega Bundle Completo (13 Kits · 39 €)'
+    secondary_cta_url: https://datalaria.com/es/recursos/?utm_source=newsletter&utm_medium=email&utm_campaign=mega-bundle-launch#mega-bundle
+    ps_referral_text: 'Si colaboras con directores financieros, PMOs o consultores estratégicos, este mapa del ecosistema les ahorrará meses de diseño.'
+  devto:
+    enabled: true
+    title: 'Executive Decision Packs: Arquitectura Cuantitativa en 3 Capas para el Board'
+    description: 'Guía maestra sobre cómo unificar 13 herramientas de Estrategia MBA, Toma de Decisiones y Control Operativo PMBOK con Excel sin VBA, decks Minto y guías PDF.'
+    tags:
+    - strategy
+    - finance
+    - analytics
+    - management
+    canonical_url: https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/
+    published: true
+  coderlegion:
+    enabled: false
+    title: 'Executive Decision Packs: Arquitectura Cuantitativa en 3 Capas para el Board'
+    description: 'Guía maestra sobre cómo unificar 13 herramientas de Estrategia MBA, Toma de Decisiones y Control Operativo PMBOK con Excel sin VBA, decks Minto y guías PDF.'
+    tags:
+    - strategy
+    - finance
+    - analytics
+    - management
+    canonical_url: https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/
+    published: true
+    category: 2

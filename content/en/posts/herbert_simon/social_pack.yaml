@@ -1,0 +1,77 @@
+en:
+  x:
+    hook: "In 1955, Herbert Simon turned his family living room into a human computer to run the world's first AI. Today, he explains how LLMs reason."
+    thread:
+      - "1/5 On Christmas Eve 1955, he handed index cards to his wife and children to simulate memory registers and subroutines: Logic Theorist was born, autonomously proving theorems from Russell and Whitehead."
+      - "2/5 At the 1956 Dartmouth conference, Simon and Newell arrived with working printouts while others were still debating names. Bertrand Russell was thrilled, but academic journals refused to credit a machine."
+      - "3/5 The only thinker to win both the Turing Award (1975) and the Nobel Prize in Economics (1978). He shattered Von Neumann's infinite computation dogma, proving agents operate under Bounded Rationality and Satisficing."
+      - "4/5 His 1962 parable of watchmakers Hora and Tempus proves why Vibe Coding collapses compared to modular Spec-Driven Development: without checkpoints and hierarchical stability, complex systems reset to zero."
+      - "5/5 Discover the life, eccentric folklore, and timeless lessons for the AGI era of the master of rational decision-making at Datalaria: https://datalaria.com/en/posts/herbert_simon/"
+    hashtags:
+      - "HerbertSimon"
+      - "BoundedRationality"
+      - "Satisficing"
+      - "AGI"
+      - "AIHistory"
+  linkedin:
+    text: |-
+      🎄 On Christmas Eve 1955, inside a Pittsburgh living room, a professor handed index cards to his wife and young children to physically act as memory registers and logic gates. Thus was born the world's first working Artificial Intelligence: Logic Theorist.
+
+      Herbert A. Simon was the only intellectual titan in history to capture both the ACM Turing Award in Computer Science (1975) and the Nobel Prize in Economic Sciences (1978).
+
+      Three monumental lessons from Simon that every technical and product leader must remember in the age of AGI: 👇
+
+      🧩 Bounded Rationality & Satisficing: neither human brains nor foundation models optimize over infinite search spaces. We operate with finite time, memory, and compute. True intelligence lies in knowing when to halt search upon reaching a solution that is demonstrably good enough.
+
+      ⏱️ The Parable of the Watchmakers (Hora & Tempus): Tempus assembled 1,000-piece watches monolithically and went bankrupt; Hora built stable 10-piece subassemblies and flourished. It is the definitive mathematical proof of why Vibe Coding collapses and why Spec-Driven Development (SDD) with atomic checkpoints wins.
+
+      📉 The Attention Economy (1971): «A wealth of information creates a poverty of attention». In an era where generative AI churns out synthetic content at near-zero marginal cost, civilization's most precious and scarce asset is focused human attention.
+
+      At Datalaria, we apply his legacy daily by embedding quantitative decision frameworks and modular multi-agent architectures that eradicate guesswork.
+
+      📖 Read the full biographical and technical essay on Herbert Simon: https://datalaria.com/en/posts/herbert_simon/
+
+      💬 What optimal stopping rule or 'satisficing' heuristic do you enforce to shield your team from analysis paralysis?
+    hashtags:
+      - "HerbertSimon"
+      - "BoundedRationality"
+      - "DecisionMaking"
+      - "ArtificialIntelligence"
+      - "AGI"
+      - "Leadership"
+  newsletter:
+    archetype: "counterintuitive_question"
+    subject: "Why did Bertrand Russell congratulate a computer in 1956 (and the trap of perfect decisions)?"
+    preheader: "The life of Herbert Simon: from turning his living room into the first AI to the Nobel Prize and multi-agent reasoning in 2026."
+    hook_paragraphs:
+      - "On Christmas Eve 1955, while neighbors sang carols, Herbert Simon and Allen Newell turned their family parlor into a living computer by handing index cards to their children to run the world's first AI program."
+      - "In this edition of Pioneers & Icons, we explore the life of the only thinker awarded both the Turing Award and the Nobel Prize in Economics, and why his theories on Bounded Rationality and scarce attention govern modern AGI development in 2026."
+    insights_60s:
+      - "From optimization to satisficing: hunting for the 'perfect' choice depletes finite compute budgets; true intelligence lies in optimal stopping."
+      - "Hora and Tempus: building software and AI systems out of stable modular subassemblies with checkpoints cuts failure rates by over 4,000x."
+      - "The poverty of attention: generative AI produces infinite text; corporate competitive advantage will lie in knowing what to ignore."
+    secondary_cta_label: "Explore Quantitative Frameworks & Resources at Datalaria"
+    secondary_cta_url: "https://datalaria.com/en/resources/#suite-02"
+    ps_referral_text: "If you lead teams or architect systems navigating decisions under uncertainty, forward this historical profile to your colleagues."
+  devto:
+    enabled: true
+    title: "Herbert Simon: Bounded Rationality, the First AI of 1956 & Agent Architecture"
+    description: "The life and legacy of Herbert A. Simon: Logic Theorist, the Nobel Prize, System 2 reasoning, and the attention economy in 2026."
+    tags:
+      - "ai"
+      - "decisionmaking"
+      - "architecture"
+      - "history"
+    canonical_url: "https://datalaria.com/en/posts/herbert_simon/"
+    published: true
+  coderlegion:
+    enabled: true
+    title: "Herbert Simon: Bounded Rationality & AI Agents"
+    description: "From the world's first working AI program in 1956 to modular agent architectures in 2026."
+    tags:
+      - "ai"
+      - "decision-making"
+      - "heuristics"
+      - "history"
+    canonical_url: "https://datalaria.com/en/posts/herbert_simon/"
+    published: true

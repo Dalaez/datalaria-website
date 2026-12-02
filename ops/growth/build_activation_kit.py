@@ -226,11 +226,16 @@ def build_activation_kit(
     (out_dir / "LINKEDIN_SEMANAS_1_2_READY.md").write_text("\n".join(li_lines), encoding="utf-8")
 
     # 3. Compilar 4 Directorios Gratuitos (respetando embargos INV-AUTO-6)
-    dirs = launch["directories_and_marketplaces"]["ai_and_devtools_directories"]
+    all_dirs = launch["directories_and_marketplaces"]["ai_and_devtools_directories"]
+    dirs = [d for d in all_dirs if d.get("hito_9_5_ready") is True]
+    optional_dirs = [d for d in all_dirs if d.get("hito_9_5_ready") is not True]
+    helix_embargo = str(
+        launch.get("governance_rules", {}).get("embargo_dates", {}).get("helix_pack_sdd", "2027-01-12")
+    )
     dir_lines = [
-        "# 🌐 Alta en 4 Directorios Gratuitos — Fichas Listas Hito 9.5 (Coste 0 €)",
+        f"# 🌐 Alta en {len(dirs)} Directorios Gratuitos — Fichas Listas Hito 9.5 (Coste 0 €)",
         "",
-        "> **Regla de Embargo (`INV-AUTO-6`):** Todos los envíos inmediatos del Hito 9.5 apuntan exclusivamente a **Sandboxes LIVE** (`obs-management` y `pulse`). **`pack-sdd` / `Helix` queda diferido al `2027-01-19` (`Hito 9.7`).**",
+        f"> **Regla de Embargo (`INV-AUTO-6`):** Todos los envíos inmediatos del Hito 9.5 apuntan exclusivamente a **Sandboxes LIVE** (`obs-management` y `pulse`). **`pack-sdd` / `Helix` queda diferido al `{helix_embargo}` (`Hito 9.7`).**",
         "",
     ]
     for d in dirs:
@@ -248,6 +253,16 @@ def build_activation_kit(
         dir_lines.append("```text")
         dir_lines.append(str(d.get("short_description", "")).strip())
         dir_lines.append("```")
+        dir_lines.append("")
+
+    if optional_dirs:
+        dir_lines.append(f"## ⏳ Canales Opcionales Post-Embargo (`>= {helix_embargo}`)")
+        dir_lines.append("")
+        for d in optional_dirs:
+            dir_lines.append(
+                f"- **{d['name']}** ({d['url']}) · `hito_9_5_ready={d.get('hito_9_5_ready')}` · "
+                f"Productos diferidos: `{', '.join(d.get('target_products', []))}`"
+            )
         dir_lines.append("")
 
     (out_dir / "DIRECTORIOS_4_SUBMISSIONS_READY.md").write_text("\n".join(dir_lines), encoding="utf-8")

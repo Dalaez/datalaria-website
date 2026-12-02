@@ -1,0 +1,81 @@
+en:
+  x:
+    hook: 'Great technical proposals die in the boardroom when 70 qualitative slides hide real downside risk and the HiPPO effect decides CAPEX. Here is our 3-layer quantitative standard.'
+    thread:
+    - '1/5 The Executive Last-Mile Problem: an accurate analytical model is useless if it cannot survive a 30-minute CFO interrogation and lead to a binding boardroom vote.'
+    - '2/5 Integrated 13-tool pipeline across 3 Suites: Suite 01 MBA Strategy (PESTEL, Porter, SWOT, BCG, McKinsey 3x3) sets SBU CAPEX ceilings and economic moat posture.'
+    - '3/5 Suite 02 Decisions (Binary-veto CMMI DAR, RICE vs. squad capacity, Financial Business Case NPV/IRR/Tornado) eliminates weak bids and proves returns above corporate WACC.'
+    - '4/5 Suite 03 Operations Control (RACI, FMEA, 3-Point PERT, EVM S-Curve, Safety Stock ROP) locks delivery using zero-VBA Excel, Minto 16:9 decks, and PDF defense playbooks.'
+    - '5/5 Explore the full 13-tool Executive Decision Packs architecture (Mega Bundle): https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/'
+    hashtags:
+    - Strategy
+    - CorporateFinance
+    - PMO
+    - DecisionMaking
+    web_intent_url: https://x.com/intent/tweet?text=Great+technical+proposals+die+in+the+boardroom+when+70+qualitative+slides+hide+real+downside+risk+and+the+HiPPO+effect+decides+CAPEX.+Here+is+our+3-layer+quantitative+standard.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fexecutive-decision-packs-quantitative-framework%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dexecutive-decision-packs-quantitative-framework%26utm_content%3Den_thread&hashtags=Strategy%2CCorporateFinance%2CPMO%2CDecisionMaking
+  linkedin:
+    text: 'Enterprise initiatives rarely fail because teams lack analytical skill—they stall in the executive last mile when 70-slide decks bury cash impact behind vague adjectives.
+
+
+      Without an objective quantitative gate, the HiPPO Effect (Highest Paid Person Opinion) allocates capital instead of verifiable economics.
+
+
+      Here is the 3-layer architecture behind our 13 Executive Decision Packs: 👇
+
+
+      📊 Layer 1 — Zero-VBA Excel & Sheets Engine: dynamic native formulas with Σw=1.000 integrity checksums and two-way Tornado sensitivity.
+
+
+      🎯 Layer 2 — Minto Pyramid 16:9 Deck: deductive Action Titles and a binding Boardroom Decision Gateway ready for voting.
+
+
+      🛡️ Layer 3 — Executive PDF CFO Defense Playbook: mathematical proofs, WACC stress tests, and objection-handling matrices.
+
+
+      📖 Explore the complete 3-Suite Mega Bundle architecture (13 tools · €39): https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/
+
+
+      💬 What slows down CAPEX approvals most in your organization: financial modeling gaps or unstructured executive slide decks?'
+    hashtags:
+    - CorporateStrategy
+    - DecisionMaking
+    - CorporateFinance
+    - PMO
+    - Management
+  newsletter:
+    archetype: architecture_inside
+    subject: 'Eliminating the HiPPO effect with 13 3-layer decision models'
+    preheader: 'Inside the Executive Decision Packs architecture connecting MBA Strategy, Investment Decisions, and PMBOK Operations Control.'
+    hook_paragraphs:
+    - 'Weeks of rigorous modeling routinely stall during a 30-minute committee review because qualitative decks fail to synthesize cash risk, veto constraints, and capital accountability.'
+    - 'We unified all 3 Suites (13 zero-VBA packs) into a continuous pipeline from PESTEL and DCF Tornado valuation through EVM S-Curves and dynamic Safety Stock.'
+    insights_60s:
+    - 'End-to-End CAPEX Pipeline: Suite 01 sets capital ceilings, Suite 02 enforces binary DAR vetoes and NPV/IRR hurdles, and Suite 03 controls delivery.'
+    - '3-Layer Standard: Zero-VBA Excel/Sheets engines (zero IT warnings), Minto Pyramid 16:9 PPTX decks, and CFO defense PDF playbooks.'
+    - 'Total Mega Bundle: all 13 dual ES/EN toolkits (€82 individual value) consolidated at €39 with automated VAT/VIES B2B invoicing.'
+    secondary_cta_label: 'Explore the Complete Mega Bundle (13 Kits · €39)'
+    secondary_cta_url: https://datalaria.com/en/resources/?utm_source=newsletter&utm_medium=email&utm_campaign=mega-bundle-launch#mega-bundle
+    ps_referral_text: 'Know a CFO, PMO director, or strategy lead tired of 70-slide decks? Forward them this 3-layer standard.'
+  devto:
+    enabled: true
+    title: 'Executive Decision Packs: 3-Layer Quantitative Architecture for the Boardroom'
+    description: 'Master blueprint uniting 13 tools across MBA Strategy, Decision Prioritization, and PMBOK Operations Control with zero-VBA Excel, Minto decks, and PDF guides.'
+    tags:
+    - strategy
+    - finance
+    - analytics
+    - management
+    canonical_url: https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/
+    published: true
+  coderlegion:
+    enabled: true
+    title: 'Executive Decision Packs: 3-Layer Quantitative Architecture for the Boardroom'
+    description: 'Master blueprint uniting 13 tools across MBA Strategy, Decision Prioritization, and PMBOK Operations Control with zero-VBA Excel, Minto decks, and PDF guides.'
+    tags:
+    - strategy
+    - finance
+    - analytics
+    - management
+    canonical_url: https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/
+    published: true
+    category: 2

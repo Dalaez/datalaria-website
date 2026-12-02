@@ -916,7 +916,7 @@ Detalles ℹ️
       <details class="catalog-faq-item">
         <summary>¿Cuándo estarán disponibles los kits en lanzamiento programado (pack-obs y Datalaria Helix)?</summary>
         <div class="catalog-faq-body">
-          <p>Respetamos fechas de lanzamiento cerradas con auditoría QA completa: <strong>IEC 62402 Obsolescencia &amp; LTB Kit (pack-obs)</strong> se estrena el <strong>9 de diciembre de 2026</strong> (puedes probar gratis el Sandbox de Agentic Radar v2.0 hoy) y <strong>Datalaria Helix (12 Agentes SDD)</strong> el <strong>19 de enero de 2027</strong> con lista prioritaria Early-Bird a 19 € (PVP 39 €).</p>
+          <p>Respetamos fechas de lanzamiento cerradas con auditoría QA completa: <strong>IEC 62402 Obsolescencia &amp; LTB Kit (pack-obs)</strong> se estrena el <strong>9 de diciembre de 2026</strong> (puedes probar gratis el Sandbox de Agentic Radar v2.0 hoy) y <strong>Datalaria Helix (12 Agentes SDD)</strong> el <strong>12 de enero de 2027</strong> con lista prioritaria Early-Bird a 19 € (PVP 39 €).</p>
         </div>
       </details>
     </div>

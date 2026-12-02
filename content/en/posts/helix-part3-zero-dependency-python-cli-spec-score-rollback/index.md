@@ -1,6 +1,6 @@
 ---
 title: "The Deterministic Muscle: Zero-Dependency Python CLI helix.py, Formal SpecQualityScore (0..100), and 2-Failure Automatic Rollback"
-date: 2027-02-02
+date: 2027-01-14
 draft: false
 cover:
   image: "cover.png"

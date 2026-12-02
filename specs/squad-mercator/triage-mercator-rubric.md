@@ -14,7 +14,7 @@ Antes de ejecutar cualquier cambio de precios, CRO, automatización Brevo o camp
 | **`XS`** | 1 archivo · Ajuste puntual de copy CTA, cupón o texto en un flujo existente | `M01` + 1 especialista (`M02`/`M03`/`M04`) + veto (`E07` o `11-qa`) | **3** | Ajustar el texto del cupón de cross-sell en un email post-compra. |
 | **`S`** | 1 superficie comercial (`cro_pricing`, `lifecycle_brevo` o `external_dist`) sin cambio estructural | `M01` + 1 especialista + veto correspondiente (`10`/`11`/`E07`) | **3–4** | Preparar el playbook de lanzamiento en Reddit/HN para `pack-obs`. |
 | **`M`** | 2 superficies combinadas o auditoría CRO de `/recursos/` + ajuste de oferta | `M01` + 2 especialistas + veto (`10-security-privacy`, `11-qa-verifier`, `E07`) | **4–5** | Optimizar `/recursos/` con FAQ `<details>` y bloque comparativo de ahorro. |
-| **`L`** | Sprint comercial completo pre-lanzamiento o nueva palanca de ingresos (Licencias B2B + Brevo + Launch Pack) | `M01` + `M02` + `M03` + `M04` + vetos (`10`, `11`, `E07`) | **5–6** | Primer Sprint Comercial de Mercator para `pack-obs` (9 Dic) y `Helix` (19 Ene). |
+| **`L`** | Sprint comercial completo pre-lanzamiento o nueva palanca de ingresos (Licencias B2B + Brevo + Launch Pack) | `M01` + `M02` + `M03` + `M04` + vetos (`10`, `11`, `E07`) | **5–6** | Primer Sprint Comercial de Mercator para `pack-obs` (9 Dic) y `Helix` (12 Ene). |
 | **`XL`** | Cambio de modelo de precios global, nuevo tier SaaS/MRR o campaña anual | Escalar a `00-chief-orchestrator` y dividir en **$N$ hitos `M`/`L`** coordinados con `01` y `E01`. | Secuencial | Lanzamiento comercial de `Datalaria Helix` + Licencias Equipo B2B. |
 
 ---

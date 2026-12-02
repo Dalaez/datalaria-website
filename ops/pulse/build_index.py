@@ -960,7 +960,8 @@ def scan_backlog(git_map: Dict[str, datetime]) -> List[ContentAsset]:
                 last_modified_en=lastmod,
                 category=item.get("category", "Ideas"),
                 tags=item.get("tags", []),
-                owner=item.get("owner", "Daniel Alaez")
+                owner=item.get("owner", "Daniel Alaez"),
+                release_type="article",
             ))
     except Exception as e:
         print(f"[WARN] Error procesando backlog: {e}")

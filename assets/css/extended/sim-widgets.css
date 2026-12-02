@@ -1,0 +1,533 @@
+/* Datalaria Embedded Mini-Simulators (ADR-038 · SPEC-PORTAL-SIM-EMBED v1.0.0)
+ * Shared Zero-CDN styles for all Validate-First article simulators.
+ * Baseline Modern Web Guidance applied: `slider`, `size-aware-styling` (@container).
+ */
+
+.dl-sim {
+  --sim-bg: var(--entry, #ffffff);
+  --sim-surface: var(--theme, #f8fafc);
+  --sim-border: var(--border, #e2e8f0);
+  --sim-primary: var(--primary, #0f172a);
+  --sim-secondary: var(--secondary, #475569);
+  --sim-accent: #0284c7;
+  --sim-accent-soft: rgba(2, 132, 199, 0.10);
+  --sim-positive: #059669;
+  --sim-positive-soft: rgba(5, 150, 105, 0.12);
+  --sim-danger: #e11d48;
+  --sim-danger-soft: rgba(225, 29, 72, 0.11);
+  --sim-warn: #d97706;
+  --sim-warn-soft: rgba(217, 119, 6, 0.12);
+  --sim-track: #cbd5e1;
+  --sim-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.14);
+
+  container-type: inline-size;
+  background: var(--sim-bg);
+  border: 1px solid var(--sim-border);
+  border-top: 3px solid var(--sim-accent);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 2rem 0;
+  box-shadow: var(--sim-shadow);
+  color: var(--sim-primary);
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+:root.dark .dl-sim,
+body.dark .dl-sim {
+  --sim-bg: var(--entry, #161b26);
+  --sim-surface: #0b0f17;
+  --sim-border: #263143;
+  --sim-primary: #f1f5f9;
+  --sim-secondary: #94a3b8;
+  --sim-accent: #38bdf8;
+  --sim-accent-soft: rgba(56, 189, 248, 0.14);
+  --sim-positive: #34d399;
+  --sim-positive-soft: rgba(52, 211, 153, 0.14);
+  --sim-danger: #fb7185;
+  --sim-danger-soft: rgba(251, 113, 133, 0.15);
+  --sim-warn: #fbbf24;
+  --sim-warn-soft: rgba(251, 191, 36, 0.14);
+  --sim-track: #334155;
+  --sim-shadow: 0 14px 36px -12px rgba(2, 6, 23, 0.72);
+}
+
+.dl-sim *,
+.dl-sim *::before,
+.dl-sim *::after {
+  box-sizing: border-box;
+}
+
+.dl-sim svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+/* Header */
+.dl-sim-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.dl-sim-head-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dl-sim-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--sim-accent-soft);
+  color: var(--sim-accent);
+  border: 1px solid color-mix(in srgb, var(--sim-accent) 35%, transparent);
+}
+
+.dl-sim-meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--sim-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.dl-sim-title {
+  margin: 0 !important;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  font-weight: 750;
+  color: var(--sim-primary);
+  text-wrap: balance;
+}
+
+.dl-sim-sub {
+  margin: 0 !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--sim-secondary);
+}
+
+/* Presets Bar */
+.dl-sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.dl-sim-preset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--sim-border);
+  background: var(--sim-surface);
+  color: var(--sim-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.12s ease;
+}
+
+.dl-sim-preset-btn:hover {
+  border-color: var(--sim-accent);
+}
+
+.dl-sim-preset-btn[aria-pressed="true"] {
+  background: var(--sim-accent-soft);
+  border-color: var(--sim-accent);
+  color: var(--sim-accent);
+}
+
+.dl-sim-preset-btn.dl-sim-preset-sg[aria-pressed="true"] {
+  background: var(--sim-positive-soft);
+  border-color: var(--sim-positive);
+  color: var(--sim-positive);
+}
+
+.dl-sim-preset-btn:focus-visible,
+.dl-sim-rerun-btn:focus-visible,
+.dl-sim-cta-btn:focus-visible,
+.dl-sim-secondary-link:focus-visible {
+  outline: 2px solid var(--sim-accent);
+  outline-offset: 2px;
+}
+
+.dl-sim-rerun-btn {
+  margin-inline-start: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--sim-border);
+  background: transparent;
+  color: var(--sim-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dl-sim-rerun-btn:hover {
+  color: var(--sim-primary);
+  border-color: var(--sim-accent);
+}
+
+/* KPI Strip */
+.dl-sim-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.dl-sim-kpi {
+  background: var(--sim-surface);
+  border: 1px solid var(--sim-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.dl-sim-kpi-label {
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--sim-secondary);
+}
+
+.dl-sim-kpi-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.12rem;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--sim-primary);
+}
+
+.dl-sim-kpi-note {
+  font-size: 0.72rem;
+  color: var(--sim-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.dl-sim-kpi[data-tone="positive"] {
+  border-color: color-mix(in srgb, var(--sim-positive) 40%, var(--sim-border));
+}
+.dl-sim-kpi[data-tone="positive"] .dl-sim-kpi-val { color: var(--sim-positive); }
+
+.dl-sim-kpi[data-tone="danger"] {
+  border-color: color-mix(in srgb, var(--sim-danger) 45%, var(--sim-border));
+  background: var(--sim-danger-soft);
+}
+.dl-sim-kpi[data-tone="danger"] .dl-sim-kpi-val { color: var(--sim-danger); }
+
+.dl-sim-kpi[data-tone="warn"] {
+  border-color: color-mix(in srgb, var(--sim-warn) 45%, var(--sim-border));
+}
+.dl-sim-kpi[data-tone="warn"] .dl-sim-kpi-val { color: var(--sim-warn); }
+
+/* Stage-Gate Notice Pill */
+.dl-sim-sg-banner {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: var(--sim-positive-soft);
+  border: 1px solid color-mix(in srgb, var(--sim-positive) 45%, transparent);
+  color: var(--sim-primary);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.dl-sim-sg-banner[data-active="true"] {
+  display: flex;
+}
+
+/* Histogram Canvas Box (Explicit Height for CLS = 0) */
+.dl-sim-chart-wrap {
+  position: relative;
+  background: var(--sim-surface);
+  border: 1px solid var(--sim-border);
+  border-radius: 10px;
+  padding: 12px 12px 8px 12px;
+  margin-bottom: 16px;
+}
+
+.dl-sim-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.74rem;
+  color: var(--sim-secondary);
+  margin-bottom: 6px;
+}
+
+.dl-sim-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dl-sim-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+.dl-sim-swatch.neg { background: var(--sim-danger); }
+.dl-sim-swatch.pos { background: var(--sim-positive); }
+.dl-sim-swatch.base {
+  width: 12px;
+  height: 0;
+  border-top: 2px dashed var(--sim-accent);
+  border-radius: 0;
+}
+
+.dl-sim-canvas-box {
+  width: 100%;
+  height: 210px;
+  position: relative;
+}
+
+.dl-sim-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Sliders Grid (Baseline Modern Web Guidance: `slider` + `size-aware-styling`) */
+.dl-sim-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px 18px;
+  margin-bottom: 16px;
+}
+
+.dl-sim-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.dl-sim-field-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dl-sim-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sim-primary);
+}
+
+.dl-sim-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--sim-accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dl-sim-range {
+  --slider-track-size: 0.42rem;
+  --slider-thumb-size: 1.15rem;
+  --slider-track-radius: 999px;
+  --slider-thumb-radius: 50%;
+  --slider-track-color: var(--sim-track);
+  --slider-fill-color: var(--sim-accent);
+  --slider-thumb-color: var(--sim-accent);
+  --slider-progress: calc(
+    (var(--control-value, 50) - var(--attr-min, 0)) /
+    (var(--attr-max, 100) - var(--attr-min, 0)) * 100%
+  );
+
+  appearance: none;
+  -webkit-appearance: none;
+  inline-size: 100%;
+  block-size: 2.5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  accent-color: var(--sim-accent);
+  cursor: pointer;
+}
+
+.dl-sim-range:focus-visible {
+  outline: 2px solid var(--slider-fill-color);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* WebKit/Blink separate rule block */
+.dl-sim-range::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: var(--slider-track-radius);
+  background: linear-gradient(
+    to right,
+    var(--slider-fill-color) var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+
+.dl-sim-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
+  border: 2px solid var(--sim-bg);
+  border-radius: var(--slider-thumb-radius);
+  background: var(--slider-thumb-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Firefox separate rule block */
+.dl-sim-range::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-track-color);
+}
+
+.dl-sim-range::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-fill-color);
+}
+
+.dl-sim-range::-moz-range-thumb {
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border: 2px solid var(--sim-bg);
+  border-radius: var(--slider-thumb-radius);
+  background: var(--slider-thumb-color);
+}
+
+/* Dynamic PLG Footer CTA */
+.dl-sim-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--sim-border);
+}
+
+.dl-sim-diagnosis {
+  margin: 0 !important;
+  font-size: 0.84rem;
+  line-height: 1.48;
+  color: var(--sim-primary);
+}
+
+.dl-sim-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.dl-sim-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 9px;
+  background: var(--sim-accent);
+  color: #ffffff !important;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.16s ease, transform 0.12s ease;
+}
+
+:root.dark .dl-sim-cta-btn,
+body.dark .dl-sim-cta-btn {
+  color: #0b0f17 !important;
+}
+
+.dl-sim-cta-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.dl-sim-secondary-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--sim-accent) !important;
+  text-decoration: none !important;
+  padding: 6px 2px;
+}
+
+.dl-sim-secondary-link:hover {
+  text-decoration: underline !important;
+}
+
+/* Container Queries (size-aware-styling) */
+@container (min-width: 540px) {
+  .dl-sim {
+    padding: 22px 24px;
+  }
+  .dl-sim-kpis {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .dl-sim-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dl-sim-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .dl-sim-diagnosis {
+    flex: 1 1 260px;
+  }
+  .dl-sim-footer-actions {
+    flex-shrink: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dl-sim-preset-btn,
+  .dl-sim-cta-btn {
+    transition: none;
+  }
+  .dl-sim-cta-btn:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,70 @@
+en:
+  x:
+    hook: "In 1952, Marvin Minsky and Claude Shannon built the 'Useless Box'. Its only job: extending a mechanical hand to switch itself off."
+    thread:
+      - "1/5 In 1952, Marvin Minsky and Claude Shannon crafted the 'Ultimate Machine' (the Useless Box): a wooden box whose sole function upon being switched on was extending a mechanical hand to switch itself off. Arthur C. Clarke called it the supreme symbol of cybernetic irony."
+      - "2/5 In 1967, while advising Stanley Kubrick on the set of '2001: A Space Odyssey' designing the supercomputer HAL 9000, a heavy wrench plummeted 30 feet from the studio rafters, nearly killing him. Minsky survived by mere inches."
+      - "3/5 In 1969, he published 'Perceptrons' with Seymour Papert, mathematically proving that a single-layer neural network could not compute the simple XOR function. The book triggered a 15-year freeze in neural network funding—the first AI Winter."
+      - "4/5 Yet his magnum opus was 'The Society of Mind' (1986): intelligence is not a monolithic magic brain, but hundreds of tiny, mindless agents cooperating, competing, and censoring one another. In 2026, the surge in multi-agent systems proves him right."
+      - "5/5 Explore the biography, Kubrick anecdotes, and the multi-agent architecture of Marvin Minsky that charts the path to AGI at Datalaria: https://datalaria.com/en/posts/marvin_minsky/"
+    hashtags:
+      - "MarvinMinsky"
+      - "SocietyOfMind"
+      - "AIAgents"
+      - "MultiAgent"
+      - "AGI"
+  linkedin:
+    text: |-
+      🤖 In 1952, inside Bell Labs, Marvin Minsky and Claude Shannon built a small wooden box they ironically named the "Ultimate Machine": it had a single switch on top. When flipped, the lid opened, a mechanical hand emerged, flipped the switch back off, and retreated inside.
+
+      Science fiction visionary Arthur C. Clarke remarked that nothing was more terrifying than a machine whose sole purpose in life was to return to perpetual silence.
+
+      That same young researcher went on to co-found the MIT AI Lab in 1959, invent the confocal microscope and robotic hands with computer vision, advise Stanley Kubrick on '2001: A Space Odyssey' to bring HAL 9000 to life (narrowly dodging death from a falling wrench on set), and author the foundational bible of agent architecture: 'The Society of Mind' (1986).
+
+      Three architectural principles from Minsky for the era of frontier LLMs and AGI: 👇
+
+      🧩 The mind is a swarm, not a monolith: real intelligence never emerges from an omnipotent black-box processor, but from dozens of specialized, "mindless" agencies that negotiate, check, and coordinate with one another.
+
+      ⚖️ Symbolic reasoning meets distributed agency: Minsky cautioned that pure connectionism (neural nets) would struggle with common-sense reasoning without frames, supervisory hierarchies, and explicit censors to veto nonsensical impulses.
+
+      🛡️ From theory to modern engineering: today, multi-agent squads at Datalaria (featuring specialized builder agents and independent QA verifiers with veto power) represent the exact realization of Minsky's agencies applied to autonomous software engineering.
+
+      📖 Read the full biographical and technical deep dive on Marvin Minsky: https://datalaria.com/en/posts/marvin_minsky/
+
+      💬 Do you believe a single giant monolithic foundation model will achieve AGI, or does the future belong to modular multi-agent swarms as Minsky envisioned?
+    hashtags:
+      - "MarvinMinsky"
+      - "SocietyOfMind"
+      - "MultiAgent"
+      - "ArtificialIntelligence"
+      - "SoftwareArchitecture"
+      - "AGI"
+  newsletter:
+    archetype: "architecture_inside"
+    subject: "Inside The Society of Mind: Why AGI Will Never Be a Monolithic LLM"
+    preheader: "From Shannon's Useless Box to HAL 9000: Marvin Minsky's multi-agent architecture powering frontier intelligence today."
+    hook_paragraphs:
+      - "In 1952, Marvin Minsky and Claude Shannon built a wooden box with a mechanical hand whose sole purpose was to switch itself off. That playful contraption contained a profound cybernetic truth: complex intelligent behavior arises from simple coordinated mechanisms."
+      - "In this holiday edition of Pioneers & Icons, we step inside Marvin Minsky's MIT AI Lab: from his near-fatal accident on the set of Stanley Kubrick's 2001 to his magnum opus, 'The Society of Mind', and why multi-agent design remains the true road to AGI."
+    insights_60s:
+      - "The monolith paradox: scaling parameters in a single transformer yields diminishing returns and unpredictable hallucinations; Minsky's modular agencies solve functional specialization."
+      - "Censors and suppressors: in 'The Society of Mind', higher cognition relies on inhibitory agencies that veto faulty reasoning—the direct predecessor of modern QA verification gates."
+      - "From the useless box to autonomous systems: true AGI will not be a lonely black box, but a disciplined federation of subagents operating under strict contracts and shared memory."
+    secondary_cta_label: "Explore Quantitative Tools & Resources on Datalaria"
+    secondary_cta_url: "https://datalaria.com/en/recursos/"
+    ps_referral_text: "If you believe modularity and multi-agent systems represent the future of software and AI, share this historical and technical deep dive with your team."
+  devto:
+    enabled: true
+    title: "Marvin Minsky: The Society of Mind, the Useless Box and Why AGI Is Multi-Agent"
+    description: "The life and legacy of Marvin Minsky: from Shannon's 'Ultimate Machine' to HAL 9000, and why his Society of Mind theory governs AI agents in 2026."
+    tags:
+      - "ai"
+      - "multiagent"
+      - "architecture"
+      - "history"
+    canonical_url: "https://datalaria.com/en/posts/marvin_minsky/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Marvin Minsky: Society of Mind and Multi-Agent Systems"
+    description: "Historical and architectural profile of Marvin Minsky and distributed intelligence."

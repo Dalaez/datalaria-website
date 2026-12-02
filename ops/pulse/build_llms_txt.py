@@ -16,7 +16,7 @@ Guardas obligatorias:
 - Solo activos publicados de verticales `executive_b2b` y `ai_systems` (+ mención secundaria breve a Open Lab).
 - Embargo estricto `INV-AUTO-6`: excluye todo activo con status en
   (`incubating`, `coming`, `draft`, `scheduled`, `idea`, `review`) o `publish_date`/`launch_date` > fecha actual
-  (incluyendo `pack-obs` pre-2026-12-09, `reading` pre-2026-12-17 y `helix`/`pack-sdd`/`suite-sdd` pre-2027-01-19).
+  (incluyendo `pack-obs` pre-2026-12-09, `reading` pre-2026-12-17 y `helix`/`pack-sdd`/`suite-sdd` pre-2027-01-12).
 - Cero PII y cero métricas absolutas privadas (`INV-PULSE-2` / `INV-PULSE-13`).
 """
 

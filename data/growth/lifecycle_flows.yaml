@@ -155,10 +155,10 @@ flows:
           cta_url: "https://datalaria.com/en/resources/?utm_source=brevo_auto&utm_medium=email&utm_campaign=welcome_d9#b2b-team-license"
 
   - id: "helix_waitlist_nurture"
-    name_es: "Flujo 2 — Nutrición Waitlist Datalaria Helix (Pre-19 Ene 2027)"
-    name_en: "Flow 2 — Datalaria Helix Waitlist Nurture (Pre-Jan 19, 2027)"
+    name_es: "Flujo 2 — Nutrición Waitlist Datalaria Helix (Pre-12 Ene 2027)"
+    name_en: "Flow 2 — Datalaria Helix Waitlist Nurture (Pre-Jan 12, 2027)"
     status: "ready_to_activate"
-    embargo_until: "2027-01-19"
+    embargo_until: "2027-01-12"
     trigger: "Contact added to List #5 (Helix ES) or List #6 (Helix EN)"
     emails:
       - step: 1
@@ -168,7 +168,7 @@ flows:
           subject: "Plaza Early-Bird reservada: el Caso Crisol detrás de Datalaria Helix"
           preheader: "Por qué el vibe-coding colapsa en producción y cómo SDD + 12 agentes lo resuelven."
           value_60s:
-            - "Tu plaza queda bloqueada para el precio Early-Bird de 19 € (PVP 39 €) el 19 de enero de 2027."
+            - "Tu plaza queda bloqueada para el precio Early-Bird de 19 € (PVP 39 €) el 12 de enero de 2027."
             - "Caso Crisol: cómo pasamos de prompts frágiles a especificaciones ejecutables con cero regresiones."
             - "Mientras llega el estreno, puedes leer la guía fundacional SDD vs. Vibe Coding."
           cta_label: "Leer SDD vs. Vibe Coding →"
@@ -177,7 +177,7 @@ flows:
           subject: "Early-Bird spot locked: Operation Crucible behind Datalaria Helix"
           preheader: "Why vibe-coding breaks in production and how SDD + 12 agents fix it."
           value_60s:
-            - "Your Early-Bird rate of 19 € (List 39 €) is locked for the January 19, 2027 release."
+            - "Your Early-Bird rate of 19 € (List 39 €) is locked for the January 12, 2027 release."
             - "Operation Crucible: moving from brittle prompts to executable specs with zero regressions."
             - "While you wait, read the foundational SDD vs. Vibe Coding breakdown."
           cta_label: "Read SDD vs. Vibe Coding →"
@@ -206,21 +206,21 @@ flows:
       - step: 3
         scheduled_date: "2027-01-16"
         delay_days_fallback: 10
-        goal: "T-3 days launch countdown preserving embargo until 2027-01-19"
+        goal: "T-3 days launch countdown preserving embargo until 2027-01-12"
         es:
           subject: "Faltan 72 horas: acceso prioritario a Datalaria Helix (19 € Early-Bird)"
-          preheader: "El 19 de enero a las 09:00 CET recibirás tu enlace privado antes de subir a 39 €."
+          preheader: "El 12 de enero a las 09:00 CET recibirás tu enlace privado antes de subir a 39 €."
           value_60s:
-            - "Fecha de apertura oficial: martes 19 de enero de 2027 (embargo activo hasta día de estreno)."
+            - "Fecha de apertura oficial: martes 12 de enero de 2027 (embargo activo hasta día de estreno)."
             - "Incluye Starter Kit gratuito + opción de compra Early-Bird 19 € (PVP 39 €) y Licencia Equipo 99 €."
             - "Si necesitas factura corporativa o múltiples asientos para tu squad, puedes adelantarlo aquí."
           cta_label: "Consultar Licencia Equipo Helix (5–20 asientos) →"
           cta_url: "https://datalaria.com/es/contact/?topic=b2b-license&product=helix&utm_source=brevo_auto&utm_medium=email&utm_campaign=helix_wl_3"
         en:
           subject: "72 hours to go: Datalaria Helix priority access (19 € Early-Bird)"
-          preheader: "On Jan 19 at 09:00 CET your private launch link goes live before the 39 € list price."
+          preheader: "On Jan 12 at 09:00 CET your private launch link goes live before the 39 € list price."
           value_60s:
-            - "Official release date: Tuesday, January 19, 2027 (checkout remains locked until launch day)."
+            - "Official release date: Tuesday, January 12, 2027 (checkout remains locked until launch day)."
             - "Includes free Starter Kit + 19 € Early-Bird access (List 39 €) and 99 € Team License tier."
             - "Need corporate invoicing or multi-seat rollout for your engineering squad? Reserve below."
           cta_label: "Inquire About Helix Team License (5–20 seats) →"

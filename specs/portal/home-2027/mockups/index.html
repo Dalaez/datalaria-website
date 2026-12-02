@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<title>Datalaria · Home 2027 — Prototipos de rediseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070b14; --bg-2:#0d1424; --bg-3:#121b30;
+  --border:rgba(255,255,255,.09); --border-2:rgba(255,255,255,.16);
+  --text:#ecf1fa; --muted:#9aa8be; --dim:#6a7890;
+  --blue:#5b9cf0; --teal:#2ec4a0; --violet:#8b7cf6; --amber:#f5b84c;
+  --grad:linear-gradient(120deg,#5b9cf0 0%,#2ec4a0 100%);
+  --maxw:1260px; --radius:20px;
+  --f-display:"Outfit",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--f-mono)}
+
+/* Header */
+.hero{position:relative;padding:44px 0 36px;border-bottom:1px solid var(--border);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(50% 90% at 85% 0%,rgba(46,196,160,.14),transparent 65%),
+             radial-gradient(45% 80% at 10% 0%,rgba(91,156,240,.16),transparent 65%)}
+.notice{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid rgba(46,196,160,.35);background:rgba(46,196,160,.09);font:600 .78rem var(--f-mono);color:#9bf2dc;margin-bottom:18px}
+.notice i{width:8px;height:8px;border-radius:50%;background:var(--teal);flex:none}
+h1{font:800 clamp(1.9rem,4vw,3rem)/1.08 var(--f-display);letter-spacing:-.03em;margin:0 0 12px;text-wrap:balance}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{color:var(--muted);max-width:68ch;margin:0}
+
+/* Grid de tarjetas */
+section.block{padding:48px 0 0}
+.sec-title{font:700 clamp(1.35rem,2.4vw,1.85rem)/1.15 var(--f-display);letter-spacing:-.02em;margin:0 0 8px}
+.sec-desc{color:var(--muted);margin:0 0 24px}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cards--hist{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--border-2);transform:translateY(-2px)}
+
+.preview{position:relative;aspect-ratio:16/10;width:100%;overflow:hidden;background:#050811;border-bottom:1px solid var(--border)}
+.preview iframe{position:absolute;top:0;left:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(.26);pointer-events:none;background:#060a13}
+.preview-tag{position:absolute;top:10px;left:10px;z-index:2;padding:4px 10px;border-radius:999px;font:600 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;background:rgba(7,11,20,.82);border:1px solid var(--border-2);backdrop-filter:blur(6px)}
+
+.card-body{padding:22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card-head small{display:block;font:600 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.card-head h2{font:700 1.35rem/1.2 var(--f-display);margin:0 0 6px;letter-spacing:-.015em}
+.card-head p{margin:0;color:var(--muted);font-size:.93rem}
+
+.traits{margin:0;padding:0 0 0 18px;display:grid;gap:6px;font-size:.88rem;color:#cbd5e1}
+.meta-box{display:grid;gap:8px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid var(--border);font-size:.84rem}
+.meta-box div strong{color:var(--text);font-weight:600}
+.meta-box div{color:var(--muted)}
+.risk strong{color:var(--amber)}
+
+.actions{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:11px;font:600 .88rem var(--f-body);border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn-primary{background:var(--grad);color:#04121a;flex:1 1 auto}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--border-2);color:var(--text);flex:1 1 auto}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+/* Tabla comparativa */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-2)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--border)}
+thead th{font:600 .78rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:rgba(255,255,255,.02)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:600;color:var(--text)}
+.stars{font:600 .95rem var(--f-mono);letter-spacing:.08em;color:var(--amber);white-space:nowrap}
+.stars .off{color:var(--dim);opacity:.45}
+.table-note{margin:10px 0 0;font-size:.82rem;color:var(--dim)}
+
+/* Recomendacion + Como verlos */
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:40px}
+.box{border-radius:var(--radius);border:1px solid var(--border);background:var(--bg-2);padding:26px}
+.box--rec{border-color:rgba(46,196,160,.35);background:radial-gradient(80% 100% at 100% 0%,rgba(46,196,160,.12),transparent 65%),var(--bg-2)}
+.box .tag{display:inline-block;font:600 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.box h3{font:700 1.25rem/1.2 var(--f-display);margin:0 0 10px}
+.box p{margin:0 0 12px;color:var(--muted);font-size:.93rem}
+.box ul,.box ol{margin:0;padding-left:18px;display:grid;gap:8px;font-size:.9rem;color:#cbd5e1}
+.box code{font:500 .82rem var(--f-mono);background:rgba(255,255,255,.06);border:1px solid var(--border);padding:2px 6px;border-radius:6px;color:#dbeafe;word-break:break-all}
+.badge-val{display:inline-flex;margin-top:14px;padding:5px 10px;border-radius:8px;font:600 .75rem var(--f-mono);background:rgba(139,124,246,.15);border:1px solid rgba(139,124,246,.35);color:#cfc8ff}
+
+footer{margin-top:56px;border-top:1px solid var(--border);padding:24px 0 40px;color:var(--dim);font-size:.84rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* Dialogo nativo vista movil */
+dialog.mob-dialog{margin:auto;padding:0;border:1px solid var(--border-2);border-radius:24px;background:var(--bg-2);color:var(--text);max-width:min(440px,calc(100vw - 24px));width:fit-content;max-height:calc(100dvh - 24px);box-shadow:0 30px 90px rgba(0,0,0,.75);overflow:hidden}
+dialog.mob-dialog::backdrop{background:rgba(3,6,14,.78);backdrop-filter:blur(6px)}
+.dlg-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--bg-3)}
+.dlg-head strong{font:600 .92rem var(--f-display)}
+.dlg-head span{font:500 .74rem var(--f-mono);color:var(--muted)}
+.dlg-close{min-width:40px;min-height:40px;border-radius:10px;border:1px solid var(--border-2);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:1.1rem}
+.dlg-close:hover{background:rgba(255,255,255,.12)}
+.dlg-body{padding:14px;display:grid;place-items:center;overflow:auto;max-height:calc(100dvh - 96px)}
+.phone-frame{position:relative;width:390px;height:min(760px,calc(100dvh - 130px));border-radius:20px;border:2px solid var(--border-2);overflow:hidden;background:#050811}
+.phone-frame iframe{width:390px;height:100%;border:0;display:block}
+@media (max-width:440px){
+  .dlg-body{padding:8px}
+  .phone-frame{width:320px}
+  .phone-frame iframe{width:390px;height:121.8%;transform:scale(.8205);transform-origin:0 0}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .card,.btn{transition:none}
+}
+@media (max-width:900px){
+  .cards{grid-template-columns:1fr}
+  .card--featured{grid-template-columns:1fr !important}
+  .split{grid-template-columns:1fr}
+}
+.card--featured{display:grid;grid-template-columns:1.1fr 1fr;border-color:rgba(46,196,160,.45);background:radial-gradient(60% 100% at 100% 0%,rgba(46,196,160,.12),transparent 65%),var(--bg-2);margin-bottom:24px}
+.card--featured .preview{height:100%;border-bottom:0;border-right:1px solid var(--border)}
+@media (max-width:900px){.card--featured .preview{border-right:0;border-bottom:1px solid var(--border)}}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hero{padding:30px 0 26px}
+  .box{padding:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="notice"><i aria-hidden="true"></i>Prototipos paralelos: el diseño actual no se ha modificado</div>
+    <h1>Datalaria · Home 2027 — <span>Prototipos de rediseño</span></h1>
+    <p class="subtitle">Tres direcciones visuales y funcionales para abrir la nueva etapa (tráfico, usuarios, proyectos a medida y monetización), manteniendo la identidad de nodos de Datalaria sin tocar la web en producción.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block" aria-labelledby="prop-title">
+    <h2 class="sec-title" id="prop-title">Golden Master propuesto (Hito H27.1-P2)</h2>
+    <p class="sec-desc">Evolución minimalista final tras auditoría conjunta de 00, 00B-board-advisor y Datalaria Mercator (50 % menos altura que D, logo 3D orgánico azul→teal y panel lateral de 3 miniaturas).</p>
+
+    <article class="card card--featured">
+      <div class="preview">
+        <span class="preview-tag" style="color:#9bf2dc">Golden Master E · Dual EN/ES</span>
+        <iframe src="e-executive-minimal.html?lang=en&theme=dark" width="1440" height="900" loading="lazy" tabindex="-1" aria-hidden="true" title="Vista previa de Mockup E Executive Minimal Lab"></iframe>
+      </div>
+      <div class="card-body">
+        <div class="card-head">
+          <small>Executive Minimal Lab · 4 Bandas · Zero-CDN</small>
+          <h2>E · Executive Minimal Lab</h2>
+          <p>Logo 3D SVG estático (paleta azul→teal de A con esferas translúcidas) + panel lateral estilo C con 3 miniaturas reales + cuerpo compacto de 4 bandas.</p>
+        </div>
+        <ul class="traits">
+          <li>Reducción del ~50 % de altura vertical frente a D manteniendo jerarquía EN-first, kits data-driven y Licencias Equipo (99–249 €).</li>
+          <li>Bento de 3 bloques sin parrilla de 9 apps ni 6 portadas gigantes: 2 sistemas insignia (`Agentic Radar` + `Pulse`), 3 últimos posts por pilar y B2B Teams.</li>
+          <li>Embargo estricto <code>INV-AUTO-6</code> (<code>26 Nov</code> / <code>17 Dic</code> / <code>19 Ene</code>), paleta <code>Ctrl K</code> local + Ops Copilot AI y checkout <code>?embed=1</code>.</li>
+          <li>Cero peticiones externas (<code>strict=1</code>), <code>Datalaria</code> puro en texto/SEO + conmutador opcional en barra para <code>ia</code> y 1 formulario Brevo móvil.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="e-executive-minimal.html?lang=en&theme=dark">Open EN · dark →</a>
+          <a class="btn btn-ghost" href="e-executive-minimal.html?lang=es&theme=light">Abrir ES · claro →</a>
+          <button class="btn btn-ghost" type="button" data-mobile="e-executive-minimal.html?lang=en&theme=dark" data-title="E · Executive Minimal Lab">Ver en móvil (390 px)</button>
+        </div>
+      </div>
+    </article>
+
+    <h3 class="sec-title" style="font-size:1.35rem;margin-top:34px">Histórico exploratorio (D, A, B, C)</h3>
+    <p class="sec-desc">Consolidado previo (D) y conceptos iniciales (A–C) conservados como referencia evolutiva.</p>
+
+    <div class="cards cards--hist">
+      <!-- Consolidado previo D -->
+      <article class="card">
+        <div class="preview">
+          <span class="preview-tag" style="color:#9bf2dc">Consolidado previo D · Dual EN/ES</span>
+          <iframe src="d-executive-bento-v2.html?lang=en&theme=dark" width="1440" height="900" loading="lazy" tabindex="-1" aria-hidden="true" title="Vista previa de Mockup D Executive Bento v2"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <small>Consolidado previo · H27.1-P</small>
+            <h2>D · Executive Bento v2 · Branded House</h2>
+            <p>Versión completa previa de 6 bandas con cuadrantes en cruz alrededor del logo 3D y catálogo extendido de apps/posts.</p>
+          </div>
+          <ul class="traits">
+            <li>Precedencia estricta de 3 verticales + Helix Release Radar + checkout <code>?embed=1</code>.</li>
+            <li>Catálogo completo de apps y parrilla de 6 artículos por pilar (referencia extendida).</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="d-executive-bento-v2.html?lang=en&theme=dark">Open EN · dark →</a>
+            <a class="btn btn-ghost" href="d-executive-bento-v2.html?lang=es&theme=light">Abrir ES · claro →</a>
+            <button class="btn btn-ghost" type="button" data-mobile="d-executive-bento-v2.html?lang=en&theme=dark" data-title="D · Executive Bento v2">Ver en móvil (390 px)</button>
+          </div>
+        </div>
+      </article>
+      <!-- Propuesta A -->
+      <article class="card">
+        <div class="preview">
+          <span class="preview-tag" style="color:#8dc2ff">Propuesta A · Oscuro</span>
+          <iframe src="a-neural-core.html" width="1440" height="900" loading="lazy" tabindex="-1" aria-hidden="true" title="Vista previa de Mockup A Neural Core"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <small>Identidad AI-First</small>
+            <h2>A · Neural Core</h2>
+            <p>Logo 3D interactivo en Canvas que actúa como mapa vivo del ecosistema.</p>
+          </div>
+          <ul class="traits">
+            <li>Núcleo 3D arrastrable con 17 nodos, pulsos de datos y tooltip por área.</li>
+            <li>Titular directo y descripción corta (&lt; 18 palabras) sobre fondo oscuro técnico.</li>
+            <li>Bento de ecosistema + rail horizontal de Apps + bloque de consultoría.</li>
+            <li>Píldoras interactivas conectadas en tiempo real al grafo 3D.</li>
+          </ul>
+          <div class="meta-box">
+            <div><strong>Ideal si…</strong> priorizas impacto visual de marca IA/tecnología y diferenciación instantánea.</div>
+            <div class="risk"><strong>Riesgo principal:</strong> mayor carga de Canvas 2D en móviles modestos (mitigado con pausa automática fuera de viewport).</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="a-neural-core.html">Abrir a pantalla completa →</a>
+            <button class="btn btn-ghost" type="button" data-mobile="a-neural-core.html" data-title="A · Neural Core">Ver en móvil (390 px)</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Propuesta B -->
+      <article class="card">
+        <div class="preview">
+          <span class="preview-tag" style="color:#9bf2dc">Propuesta B · Claro</span>
+          <iframe src="b-executive-bento.html" width="1440" height="900" loading="lazy" tabindex="-1" aria-hidden="true" title="Vista previa de Mockup B Executive Bento"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <small>Claridad y conversión</small>
+            <h2>B · Executive Bento</h2>
+            <p>Estética clara ejecutiva con buscador central, bento y comparativa de Kits.</p>
+          </div>
+          <ul class="traits">
+            <li>Logo 3D por capas CSS con inclinación suave y tarjetas flotantes de valor.</li>
+            <li>Buscador protagonista (<code>Ctrl K</code>) con accesos directos por problema.</li>
+            <li>Explorador de los 5 pilares con View Transitions nativas y tabla de precios.</li>
+            <li>Sección explícita de método en 3 pasos para captar proyectos B2B.</li>
+          </ul>
+          <div class="meta-box">
+            <div><strong>Ideal si…</strong> buscas máxima claridad en &lt; 3 s, conversión comercial (Kits/Proyectos), mejor LCP/INP e implantación rápida en Hugo.</div>
+            <div class="risk"><strong>Riesgo principal:</strong> efecto «wow» más sobrio que A o C en la primera impresión.</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="b-executive-bento.html">Abrir a pantalla completa →</a>
+            <button class="btn btn-ghost" type="button" data-mobile="b-executive-bento.html" data-title="B · Executive Bento">Ver en móvil (390 px)</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Propuesta C -->
+      <article class="card">
+        <div class="preview">
+          <span class="preview-tag" style="color:#cfc8ff">Propuesta C · Dual</span>
+          <iframe src="c-orbit-navigator.html" width="1440" height="900" loading="lazy" tabindex="-1" aria-hidden="true" title="Vista previa de Mockup C Orbit Navigator"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <small>Exploración guiada</small>
+            <h2>C · Orbit Navigator</h2>
+            <p>El logo como sol central con 7 áreas orbitando y panel de detalle acoplado.</p>
+          </div>
+          <ul class="traits">
+            <li>Sistema orbital arrastrable (y teclado <code>← →</code>) con pulsos SVG en el logo.</li>
+            <li>Panel contextual vivo por categoría (posts, apps o kits) y cambio de tema <code>light-dark()</code>.</li>
+            <li>Enrutador «¿Por dónde empiezo?» por perfil (Directivo, Ingeniero, Empresa).</li>
+            <li>Radar cronológico de lanzamientos y bloque de newsletter.</li>
+          </ul>
+          <div class="meta-box">
+            <div><strong>Ideal si…</strong> quieres convertir la portada en un mapa interactivo que ordene toda la oferta por usuario.</div>
+            <div class="risk"><strong>Riesgo principal:</strong> descubribilidad — parte del contenido exige pulsar o rotar las órbitas.</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="c-orbit-navigator.html">Abrir a pantalla completa →</a>
+            <button class="btn btn-ghost" type="button" data-mobile="c-orbit-navigator.html" data-title="C · Orbit Navigator">Ver en móvil (390 px)</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Tabla comparativa -->
+  <section class="block" aria-labelledby="cmp-title">
+    <h2 class="sec-title" id="cmp-title">Comparativa de criterios</h2>
+    <p class="sec-desc">Valoración orientativa sobre objetivos de negocio, rendimiento web y coste de mantenimiento en Hugo.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Criterio</th>
+            <th scope="col">A · Neural Core</th>
+            <th scope="col">B · Executive Bento</th>
+            <th scope="col">C · Orbit Navigator</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Impacto visual / IA</th><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="5 de 5">★★★★★</span></td></tr>
+          <tr><th scope="row">Claridad en &lt; 3 s</th><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="3 de 5">★★★<span class="off">★★</span></span></td></tr>
+          <tr><th scope="row">Conversión Kits / Proyectos</th><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td></tr>
+          <tr><th scope="row">Rendimiento LCP / INP</th><td><span class="stars" aria-label="3 de 5">★★★<span class="off">★★</span></span></td><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td></tr>
+          <tr><th scope="row">Accesibilidad</th><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td></tr>
+          <tr><th scope="row">Facilidad de implantación en Hugo</th><td><span class="stars" aria-label="3 de 5">★★★<span class="off">★★</span></span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="3 de 5">★★★<span class="off">★★</span></span></td></tr>
+          <tr><th scope="row">Coherencia de marca</th><td><span class="stars" aria-label="5 de 5">★★★★★</span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td><td><span class="stars" aria-label="4 de 5">★★★★<span class="off">★</span></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">Nota: en «Facilidad de implantación en Hugo», más estrellas (★) significa menor esfuerzo y menor complejidad de mantenimiento.</p>
+  </section>
+
+  <!-- Recomendacion Helix y Como verlos -->
+  <section class="split" aria-label="Recomendación e instrucciones">
+    <article class="box box--rec">
+      <span class="tag">Recomendación Helix</span>
+      <h3>Enfoque híbrido (B + Hero de A + Perfiles de C)</h3>
+      <p>Para maximizar tráfico orgánico, conversión de Kits y captación de proyectos B2B sin sacrificar el efecto memorable del logo:</p>
+      <ul>
+        <li><strong>Base estructural de B (Executive Bento):</strong> bento limpio, comparativa clara de precios/Kits, buscador en el hero y sección de «Cómo trabajo».</li>
+        <li><strong>Hero interactivo con el núcleo 3D de A:</strong> logo protagonista que reacciona al ratón y conecta visualmente con las 4 grandes áreas.</li>
+        <li><strong>Router de perfiles de C:</strong> bloque «¿Por dónde empiezo?» (Directivo · Ingeniero · Empresa) para guiar al visitante en 1 clic.</li>
+      </ul>
+      <span class="badge-val">Propuesta preliminar pendiente de tu validación</span>
+    </article>
+
+    <article class="box">
+      <span class="tag">Modo de inspección</span>
+      <h3>Cómo verlos en tu navegador</h3>
+      <ol>
+        <li><strong>Directo (doble clic):</strong> abre este archivo <code>specs/portal/home-2027/mockups/index.html</code> o cualquiera de los tres prototipos HTML directamente en Edge/Chrome.</li>
+        <li><strong>Con servidor local (desde la raíz del repo):</strong><br><code>python -m http.server 8000</code><br>y visita <code>http://localhost:8000/specs/portal/home-2027/mockups/</code></li>
+      </ol>
+      <p style="margin-top:14px;margin-bottom:0;font-size:.84rem;color:var(--dim)">Estos archivos viven aislados bajo <code>/specs/</code>: Hugo no los compila ni altera la home publicada.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Datalaria Helix · Hito H27.1-P2 (Prototipos paralelos)</span>
+    <span class="mono">2026-11-27</span>
+  </div>
+</footer>
+
+<dialog class="mob-dialog" id="mob-dialog" closedby="any" aria-labelledby="dlg-title">
+  <div class="dlg-head">
+    <div><strong id="dlg-title">Vista móvil</strong> · <span>390 × 844 px</span></div>
+    <button class="dlg-close" id="dlg-close" type="button" command="close" commandfor="mob-dialog" aria-label="Cerrar vista móvil">✕</button>
+  </div>
+  <div class="dlg-body">
+    <div class="phone-frame">
+      <iframe id="mob-frame" title="Simulador móvil del prototipo"></iframe>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  // Escala proporcional de las miniaturas 1440x900 sin desbordamiento
+  const previews = Array.from(document.querySelectorAll('.preview'));
+  function fitPreviews() {
+    previews.forEach(box => {
+      const frame = box.querySelector('iframe');
+      if (!frame) return;
+      const scale = box.clientWidth / 1440;
+      frame.style.transform = `scale(${scale.toFixed(4)})`;
+    });
+  }
+  const ro = new ResizeObserver(fitPreviews);
+  previews.forEach(p => ro.observe(p));
+  fitPreviews();
+
+  // Modal nativo <dialog> para inspeccion movil 390 px
+  const dlg = document.getElementById('mob-dialog');
+  const frame = document.getElementById('mob-frame');
+  const title = document.getElementById('dlg-title');
+
+  document.querySelectorAll('[data-mobile]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      title.textContent = btn.dataset.title || 'Vista móvil';
+      frame.src = btn.dataset.mobile;
+      if (typeof dlg.showModal === 'function') {
+        dlg.showModal();
+      } else {
+        window.open(btn.dataset.mobile, '_blank', 'noopener');
+      }
+    });
+  });
+
+  if (!('commandForElement' in HTMLButtonElement.prototype)) {
+    document.addEventListener('click', e => {
+      const b = e.target.closest('button[command="close"][commandfor]');
+      if (b) document.getElementById(b.getAttribute('commandfor'))?.close();
+    });
+  }
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const outside = (e, d) => { const r = d.getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; };
+    let down = false;
+    dlg.addEventListener('pointerdown', e => { down = outside(e, dlg); });
+    dlg.addEventListener('pointerup', e => { if (down && outside(e, dlg)) dlg.close(); });
+  }
+  dlg.addEventListener('close', () => {
+    frame.removeAttribute('src');
+  });
+})();
+</script>
+</body>
+</html>

@@ -36,6 +36,10 @@ _HELIX_WAITLIST_RE = re.compile(
     r"\{\{[<%]\s*helix-waitlist\b[^>%]*[>%]\}\}(?:\s*\{\{[<%]\s*/helix-waitlist\s*[>%]\}\})?",
     re.DOTALL | re.IGNORECASE,
 )
+_SIM_WIDGET_RE = re.compile(
+    r"\{\{[<%]\s*(sim-[a-zA-Z0-9_-]+)\b(.*?)[>%]\}\}",
+    re.DOTALL | re.IGNORECASE,
+)
 _PRODUCT_CARD_PAIRED_RE = re.compile(
     r"\{\{[<%]\s*product-card\b(.*?)[>%]\}\}(.*?)\{\{[<%]\s*/product-card\s*[>%]\}\}",
     re.DOTALL | re.IGNORECASE,
@@ -473,8 +477,32 @@ def _transform_shortcodes(
         alt = attrs.get("alt") or attrs.get("caption") or attrs.get("title") or "Image"
         return f"![{alt}]({src})"
 
+    def replace_sim_widget(match: re.Match[str]) -> str:
+        attrs = _parse_shortcode_attrs(match.group(2))
+        anchor = (attrs.get("id") or "").strip()
+        base_post_url = f"{base_url}/{lang}/posts/{slug}/"
+        tracked_url = append_utm_params(
+            base_post_url,
+            source=platform,
+            medium="syndication",
+            campaign=slug,
+            content="interactive_sim",
+        )
+        if anchor:
+            tracked_url = f"{tracked_url}#{anchor}"
+        if lang == "es":
+            return (
+                "> ⚡ **Simulador Interactivo en Vivo**: Las plataformas externas no ejecutan widgets en navegador. "
+                f"[Prueba este simulador interactivo en Datalaria →]({tracked_url})"
+            )
+        return (
+            "> ⚡ **Interactive Browser Simulator**: External syndication feeds do not execute interactive widgets. "
+            f"[Test-drive the live simulator on Datalaria →]({tracked_url})"
+        )
+
     transformed = _APP_REF_RE.sub(replace_app_ref, content)
     transformed = _HELIX_WAITLIST_RE.sub(replace_helix_waitlist, transformed)
+    transformed = _SIM_WIDGET_RE.sub(replace_sim_widget, transformed)
     transformed = _PRODUCT_CARD_PAIRED_RE.sub(
         lambda m: _render_commercial_card(_parse_shortcode_attrs(m.group(1)), m.group(2), lang, "product", file_path=file_path, slug=slug),
         transformed,

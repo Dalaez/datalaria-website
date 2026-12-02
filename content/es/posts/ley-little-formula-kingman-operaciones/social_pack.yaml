@@ -1,0 +1,76 @@
+es:
+  x:
+    hook: "¿Tu equipo va al 85% de carga y de repente todo tarda 5 veces más? No es falta de actitud: son las matemáticas de Little y Kingman. Simulación Python + 4 palancas:"
+    thread:
+      - "1/5 Al 70% de ocupación tu backlog fluye. Metes un 15% más de trabajo para 'exprimir recursos' y las entregas saltan de 9,6 h a 23,6 h de cola (y al 95% se disparan a 79,9 h). Es pura física de colas."
+      - "2/5 La Ley de Little (L = λ·W) no perdona: si cierras 5 proyectos al mes y abres 20 a la vez, cada uno tardará matemáticamente 4 meses. Limitar el WIP recorta el plazo sin añadir horas extra."
+      - "3/5 La Fórmula de Kingman (V × U × T) explica el precipicio del 85%: su factor de utilización ρ/(1−ρ) sube de 1x (50% carga) a 5,7x (85%) y 19x (95%). Con interrupciones (CV²=2) la espera llega a 155,9 h."
+      - "4/5 ¿La solución sin contratar? Techo del 75-80% en cuellos de botella, límite estricto de WIP, lotes pequeños y carril separado para urgencias (combinado con buffers PERT de Suite 03)."
+      - "5/5 Explicación visual paso a paso, script Python reproducible (120.000 colas) y puente directo a Suite 03 + Radar IEC 62402: https://datalaria.com/es/posts/ley-little-formula-kingman-operaciones/?utm_source=x&utm_medium=social&utm_campaign=little_kingman_2026_12_07"
+    hashtags:
+      - "Operaciones"
+      - "GestionDeProyectos"
+      - "TeoriaDeColas"
+      - "Python"
+    web_intent_url: "https://x.com/intent/tweet?text=%C2%BFTu+equipo+va+al+85%25+de+carga+y+de+repente+todo+tarda+5+veces+m%C3%A1s%3F+No+es+falta+de+actitud%3A+son+las+matem%C3%A1ticas+de+Little+y+Kingman.+Simulaci%C3%B3n+Python+%2B+4+palancas%3A&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fley-little-formula-kingman-operaciones%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dlittle_kingman_2026_12_07&hashtags=Operaciones%2CGestionDeProyectos%2CTeoriaDeColas%2CPython"
+  linkedin:
+    text: |-
+      ¿Te ha pasado alguna vez? Tu equipo o planta opera cómodo al 70 % de capacidad, aceptas "solo un par de urgencias más" hasta rozar el 90 % y, de la noche a la mañana, las entregas tardan cinco veces más.
+
+      El problema no es el talento del equipo. Son dos ecuaciones sencillas que todo director de operaciones debería visualizar antes de llenar un backlog: 👇
+
+      🔹 Ley de Little (L = λ · W): si cierras 5 proyectos al mes y mantienes 20 abiertos en paralelo, la aritmética obliga a que cada uno tarde 4 meses. Meter más tareas al principio del tubo solo engorda la cola.
+
+      🔹 Fórmula de Kingman (V × U × T): al cruzar el 85 % de ocupación, el multiplicador ρ/(1−ρ) se dispara como un palo de hockey:
+
+      • 50 % carga → 4,1 h | 85 % carga → 23,6 h (5,7x) | 95 % carga → 79,9 h (19x, y hasta 155,9 h con interrupciones).
+
+      Cuatro palancas gratuitas para desatascar hoy sin contratar: proteger un 20 % de margen en cuellos de botella, limitar el WIP activo, trocear lotes grandes y aislar urgencias en un carril propio.
+
+      Lee la explicación visual con derivación clara, simulación en Python de 120.000 tareas y enlace a Suite 03 (PERT/RACI) aquí: https://datalaria.com/es/posts/ley-little-formula-kingman-operaciones/?utm_source=linkedin&utm_medium=social&utm_campaign=little_kingman_2026_12_07
+
+      ¿En qué porcentaje de ocupación real estimas que trabaja hoy tu principal cuello de botella?
+    hashtags:
+      - "Operaciones"
+      - "ControlOperativo"
+      - "PMO"
+      - "Lean"
+      - "Python"
+  newsletter:
+    standalone_dispatch: false
+    archetype: "counterintuitive_question"
+    subject: "¿Por qué subir la carga del 70% al 85% quintuplica tus tiempos de espera?"
+    preheader: "Ley de Little y Fórmula de Kingman explicadas fácil + simulación Python (120.000 tareas) y digest semanal."
+    hook_paragraphs:
+      - "Sobre el papel, llevar a un equipo del 70 % al 90 % de ocupación parece eficiencia pura. En la práctica, es cruzar el precipicio exponencial de Kingman."
+      - "En esta guía visual mostramos cómo simular 120.000 colas en Python puro y qué 4 palancas usar antes de contratar más personal."
+    insights_60s:
+      - "Ley de Little (L = λ·W): reducir el WIP activo recorta el Lead Time sin trabajar horas extra."
+      - "Muro del 85 %: nuestra simulación G/G/1 pasa de 4,1 h (50%) a 23,6 h (85%) y 79,9 h (95%)."
+      - "Puente directo con Suite 03 (PERT 6 € / Pack 22 €) y adelanto del Radar IEC 62402 (9 Dic)."
+    secondary_cta_label: "Ver Suite 03 Control Operativo (22 €)"
+    secondary_cta_url: "https://datalaria.com/es/recursos/?utm_source=newsletter&utm_medium=email&utm_campaign=little_kingman_2026_12_07#suite-03"
+    ps_referral_text: "Nota D5: entrega programada sin envío Brevo individual (recopilada en el Digest Fin de Año D14)."
+  devto:
+    enabled: true
+    title: "Ley de Little y Fórmula de Kingman: Por Qué Tu Backlog Colapsa al 85% (Con Python)"
+    description: "Explicación visual de Ley de Little y ecuación VUT de Kingman + simulación FIFO reproducible de 120.000 tareas en Python puro."
+    tags:
+      - "python"
+      - "productivity"
+      - "management"
+      - "algorithms"
+    canonical_url: "https://datalaria.com/es/posts/ley-little-formula-kingman-operaciones/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Ley de Little y Fórmula de Kingman: Por Qué Tu Backlog Colapsa al 85%"
+    description: "Física de colas explicada fácil con simulación reproducible en Python."
+    tags:
+      - "python"
+      - "productivity"
+      - "management"
+      - "algorithms"
+    canonical_url: "https://datalaria.com/es/posts/ley-little-formula-kingman-operaciones/"
+    published: false
+    category: 2

@@ -1,6 +1,6 @@
 ---
 title: "La Especificación es el ADN de tu App: Por Qué el Vibe Coding Colapsa a las 48 Horas y Cómo los 12 Agentes de Helix Gobiernan el Desarrollo con IA"
-date: 2027-01-19
+date: 2027-01-12
 draft: false
 cover:
   image: "cover.png"

@@ -1,6 +1,6 @@
 ---
 title: "Empirical Veto in Action: The Datalaria Pulse Audit (\"Operation Crucible\"), MarginGuard B2B Case Study, and Commercial Kits"
-date: 2027-02-16
+date: 2027-01-16
 draft: false
 cover:
   image: "cover.png"

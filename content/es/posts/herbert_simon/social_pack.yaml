@@ -1,0 +1,77 @@
+es:
+  x:
+    hook: "En 1955 Herbert Simon convirtió su salón familiar en un computador humano para ejecutar la primera IA de la historia. Hoy explica cómo razonan los LLMs."
+    thread:
+      - "1/5 En las navidades de 1955 repartió tarjetas de cartulina entre su esposa e hijos para simular una CPU y memoria: nacía Logic Theorist, el primer programa de IA de la historia, capaz de demostrar los teoremas de Russell y Whitehead."
+      - "2/5 En 1956 llegó a la Conferencia de Dartmouth con los resultados impresos mientras los demás apenas debatían qué nombre ponerle al campo. Bertrand Russell quedó fascinado, pero las revistas académicas rechazaron a una máquina como coautora."
+      - "3/5 Único pensador en ganar el Premio Turing (1975) y el Nobel de Economía (1978). Demolió la ficción del cálculo infinito de Von Neumann demostrando que humanos y máquinas operan bajo Racionalidad Limitada y Satisficing."
+      - "4/5 Su parábola de 1962 de los relojeros Hora y Tempus explica por qué el Vibe Coding colapsa ante los agentes modulares de Spec-Driven Development: sin checkpoints ni arquitectura jerárquica, un sistema complejo se desmorona a cero."
+      - "5/5 Repasa la vida, anécdotas y lecciones para la era de la AGI del gran maestro de la toma de decisiones en Datalaria: https://datalaria.com/es/posts/herbert_simon/"
+    hashtags:
+      - "HerbertSimon"
+      - "BoundedRationality"
+      - "Satisficing"
+      - "AGI"
+      - "AIHistory"
+  linkedin:
+    text: |-
+      🎄 En las navidades de 1955, en una casa de Pittsburgh, un profesor repartió fichas de cartulina entre su esposa y sus hijos para que actuaran físicamente como registros de memoria y puertas lógicas. Así nació el primer programa de Inteligencia Artificial de la historia: Logic Theorist.
+
+      Herbert A. Simon fue el único titán intelectual capaz de ganar tanto el Premio Turing de Computación (1975) como el Premio Nobel de Economía (1978).
+
+      Tres lecciones monumentales de Simon que todo líder técnico y de producto debe recordar en plena era de la AGI: 👇
+
+      🧩 Racionalidad Limitada & Satisficing: ni los humanos ni los modelos de IA optimizan de forma infinita. Operamos con tiempo, memoria y cómputo finitos. El arte de la inteligencia consiste en saber cuándo detener la búsqueda ante una solución suficientemente buena.
+
+      ⏱️ La Parábola de los Relojeros (Hora y Tempus): Tempus montaba relojes de 1.000 piezas continuas y quebró; Hora los ensamblaba en módulos de 10 piezas estables y prosperó. Es la demostración exacta de por qué el Vibe Coding colapsa y por qué el Spec-Driven Development (SDD) con checkpoints atómicos triunfa.
+
+      📉 La Economía de la Atención (1971): «Una riqueza de información crea una pobreza de atención». En un mundo donde la IA generativa produce contenido a coste marginal cero, el recurso más escaso y valioso de una organización es la atención humana focalizada.
+
+      En Datalaria aplicamos su legado estructurando decisiones estratégicas en marcos cuantitativos y arquitecturas agénticas modulares que erradican la improvisación.
+
+      📖 Lee el ensayo biográfico y técnico completo sobre Herbert Simon: https://datalaria.com/es/posts/herbert_simon/
+
+      💬 ¿Qué regla de 'satisficing' o parada óptima aplicas en tu equipo para evitar la parálisis por análisis?
+    hashtags:
+      - "HerbertSimon"
+      - "RacionalidadLimitada"
+      - "TomaDeDecisiones"
+      - "InteligenciaArtificial"
+      - "AGI"
+      - "Liderazgo"
+  newsletter:
+    archetype: "counterintuitive_question"
+    subject: "¿Por qué Bertrand Russell felicitó a una máquina en 1956 (y la trampa de la decisión perfecta)?"
+    preheader: "La historia de Herbert Simon: de convertir su salón en la primera IA de 1956 al Nobel de Economía y el razonamiento de los agentes en 2026."
+    hook_paragraphs:
+      - "En la nochebuena de 1955, mientras el resto del vecindario cantaba villancicos, Herbert Simon y Allen Newell convirtieron su salón en un computador humano repartiendo fichas entre su familia para ejecutar la primera IA de la historia."
+      - "En esta entrega de Pioneros y Referentes analizamos la vida del único pensador condecorado con el Premio Turing y el Nobel de Economía, y por qué sus teorías sobre la Racionalidad Limitada y la escasez de atención gobiernan el desarrollo de la AGI en 2026."
+    insights_60s:
+      - "De la optimización al satisficing: buscar la solución 'perfecta' agota presupuestos de cómputo y tiempo; la verdadera inteligencia radica en la detención óptima."
+      - "La parábola de Hora y Tempus: construir software e IA en subsistemas modulares con checkpoints estables reduce el riesgo de fallo en más de 4.000 veces."
+      - "La pobreza de atención: la IA generativa produce información infinita; la ventaja competitiva de las empresas residirá en saber qué ignorar para enfocar la toma de decisiones."
+    secondary_cta_label: "Explorar Modelos Cuantitativos y Recursos en Datalaria"
+    secondary_cta_url: "https://datalaria.com/es/recursos/#suite-02"
+    ps_referral_text: "Si lideras equipos o diseñas sistemas que toman decisiones bajo incertidumbre, comparte este perfil histórico con tus colegas."
+  devto:
+    enabled: true
+    title: "Herbert Simon: Racionalidad Limitada, la Primera IA de 1956 y la Arquitectura de Agentes"
+    description: "Perfil histórico de Herbert A. Simon: de Logic Theorist y el Nobel de Economía al Razonamiento Sistema 2 y la economía de la atención en 2026."
+    tags:
+      - "ai"
+      - "decisionmaking"
+      - "architecture"
+      - "history"
+    canonical_url: "https://datalaria.com/es/posts/herbert_simon/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Herbert Simon: Racionalidad Limitada y Agentes IA"
+    description: "Perfil histórico sobre Herbert Simon y sistemas modulares."
+    tags:
+      - "ai"
+      - "decision-making"
+      - "heuristics"
+      - "history"
+    canonical_url: "https://datalaria.com/es/posts/herbert_simon/"
+    published: false

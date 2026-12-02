@@ -64,7 +64,7 @@ def test_llms_txt_generation_size_and_embargo_pre_dec9(tmp_path: Path) -> None:
         assert expected in llms_text
         assert expected in full_text
 
-    # Embargo estricto INV-AUTO-6 pre-2026-12-09 / pre-2026-12-17 / pre-2027-01-19
+    # Embargo estricto INV-AUTO-6 pre-2026-12-09 / pre-2026-12-17 / pre-2027-01-12
     forbidden_substrings = (
         "/apps/helix",
         "Datalaria Helix",
@@ -144,7 +144,7 @@ def test_llms_txt_embargo_respects_status_even_after_date(tmp_path: Path) -> Non
             "order": 12,
             "brand_vertical": "ai_systems",
             "status": "incubating",
-            "launch_date": "2027-01-19",
+            "launch_date": "2027-01-12",
             "current_version": "v1.0.0",
             "app_url": "/apps/helix/",
             "title": {"en": "Datalaria Helix", "es": "Datalaria Helix"},

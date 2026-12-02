@@ -126,7 +126,7 @@ Secciones en este orden (todas generadas desde `data/apps/<slug>.yaml`):
 | 7 | **Historial evolutivo** | Timeline vertical de `releases` (versión, fecha, tipo con icono, título, cambios). Las `planned` se muestran como "Próximamente". |
 | 8 | **CTA** | `related_products` (Lemon Squeezy, con atributos de telemetría existentes) o, si vacío, la newsletter del footer. |
 
-**SEO:** `title` = `"<title> — App | Datalaria"`, `description` = `summary`, OpenGraph con `cover` (reutiliza `partials/templates/opengraph.html`). Hreflang ES/EN automático por traducción Hugo (mismo `translationKey`).
+**SEO & Schema JSON-LD (`ADR-036` / Hito 9.5c):** `title` = `"<title> — App | Datalaria"`, `description` = `summary`, OpenGraph con `cover` (reutiliza `partials/templates/opengraph.html`), hreflang ES/EN automático por traducción Hugo (`translationKey`), y bloque `<script type="application/ld+json">` con `@type: "SoftwareApplication"` (`name`, `softwareVersion` desde `current_version` en `data/apps/*.yaml`, `applicationCategory` derivada de `brand_vertical` — `BusinessApplication` para `executive_b2b`, `DeveloperApplication` para `ai_systems`, `UtilitiesApplication` para `open_lab` — `operatingSystem: "Web"`, `offers` con `price: "0"`, `priceCurrency: "EUR"` para Sandbox gratuito y `url` canónica de la app).
 
 ---
 

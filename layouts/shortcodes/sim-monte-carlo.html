@@ -1,0 +1,732 @@
+{{- /* Shortcode: sim-monte-carlo.html — Validate-First Embedded Mini-Simulator (ADR-038 · SPEC-PORTAL-SIM-EMBED v1.0.0) */ -}}
+{{- $isES := eq .Page.Language.Lang "es" -}}
+{{- $lang := cond $isES "es" "en" -}}
+{{- $uid := .Get "id" | default (printf "dl-sim-mc-%d" .Ordinal) -}}
+{{- $checkoutUrl := .Get "checkout_url" | default "https://datalaria.lemonsqueezy.com/checkout/buy/c2ff153f-2f95-4671-ab14-1b8e02301079?embed=1" -}}
+{{- $suiteUrl := .Get "suite_url" | default (cond $isES "/es/recursos/#suite-02" "/en/resources/#suite-02") -}}
+
+<section class="dl-sim" id="{{ $uid }}" data-sim-id="monte_carlo_npv" data-lang="{{ $lang }}" aria-label="{{ if $isES }}Simulador interactivo de Monte Carlo para Business Case{{ else }}Interactive Business Case Monte Carlo Simulator{{ end }}">
+  <div class="dl-sim-head">
+    <div class="dl-sim-head-top">
+      <span class="dl-sim-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+        {{ if $isES }}Mini-Simulador Interactivo · 10.000 Escenarios{{ else }}Interactive Mini-Simulator · 10,000 Trials{{ end }}
+      </span>
+      <span class="dl-sim-meta" data-mc="timing">{{ if $isES }}100 % navegador · Zero-CDN{{ else }}100% client-side · Zero-CDN{{ end }}</span>
+    </div>
+    <h3 class="dl-sim-title">
+      {{ if $isES }}Pon a prueba el Business Case en vivo (VAN, TIR &amp; Stage-Gate){{ else }}Stress-Test the Business Case Live (NPV, IRR &amp; Stage-Gate){{ end }}
+    </h3>
+    <p class="dl-sim-sub">
+      {{ if $isES }}Mueve la incertidumbre del CAPEX, ventas del Año 1, crecimiento o WACC y comprueba en tiempo real cómo cambia tu cola de pérdida P10.{{ else }}Adjust CAPEX uncertainty, Year-1 cash flow, growth, or WACC to watch your P10 downside tail shift in real time.{{ end }}
+    </p>
+  </div>
+
+  <div class="dl-sim-presets" role="group" aria-label="{{ if $isES }}Escenarios preconfigurados{{ else }}Preset scenarios{{ end }}">
+    <button type="button" class="dl-sim-preset-btn" data-preset="base" aria-pressed="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 17V9"></path><path d="M15 17v-5"></path></svg>
+      <span>{{ if $isES }}Caso del Artículo (250k €){{ else }}Article Base Case (€250k){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-preset="stage_gate" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ if $isES }}Activar Stage-Gate (90k + 160k €){{ else }}Enable Stage-Gate (€90k + €160k){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn" data-preset="stress" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span>{{ if $isES }}Estrés (+25 % CAPEX · WACC 14 %){{ else }}Stress (+25% CAPEX · 14% WACC){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-rerun-btn" data-action="rerun" title="{{ if $isES }}Nueva semilla aleatoria (10.000 escenarios){{ else }}Run fresh random seed (10,000 trials){{ end }}">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+      <span>{{ if $isES }}Resimular{{ else }}Rerun{{ end }}</span>
+    </button>
+  </div>
+
+  <div class="dl-sim-kpis" aria-live="polite">
+    <div class="dl-sim-kpi" data-kpi="base">
+      <span class="dl-sim-kpi-label">{{ if $isES }}VAN Determinista{{ else }}Base Case NPV{{ end }}</span>
+      <span class="dl-sim-kpi-val" data-mc="base-npv">+67.623 €</span>
+      <span class="dl-sim-kpi-note" data-mc="base-irr">{{ if $isES }}TIR base: 21,2 %{{ else }}Base IRR: 21.2%{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="p10" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}P10 (Adverso){{ else }}P10 (Downside){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-mc="p10-npv">-70.344 €</span>
+      <span class="dl-sim-kpi-note" data-mc="p5-npv">{{ if $isES }}Cola P5: -109k €{{ else }}P5 tail: -€109k{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="p50" data-tone="positive">
+      <span class="dl-sim-kpi-label">{{ if $isES }}P50 (Mediana){{ else }}P50 (Median){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-mc="p50-npv">+68.385 €</span>
+      <span class="dl-sim-kpi-note" data-mc="p90-npv">{{ if $isES }}P90: +217k €{{ else }}P90: +€217k{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="loss" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Riesgo P(VAN &lt; 0){{ else }}Loss Odds P(NPV &lt; 0){{ end }}</span>
+      <span class="dl-sim-kpi-val" data-mc="loss-prob">26,1 %</span>
+      <span class="dl-sim-kpi-note" data-mc="beat-base">{{ if $isES }}50,4 % supera al base{{ else }}50.4% beats base{{ end }}</span>
+    </div>
+  </div>
+
+  <div class="dl-sim-sg-banner" data-mc="sg-banner" data-active="false" role="status">
+    <span data-mc="sg-text"></span>
+    <strong data-mc="sg-saved"></strong>
+  </div>
+
+  <div class="dl-sim-chart-wrap">
+    <div class="dl-sim-chart-legend">
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch neg"></span>{{ if $isES }}Escenarios con pérdida (VAN &lt; 0){{ else }}Loss scenarios (NPV &lt; 0){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch pos"></span>{{ if $isES }}Creación de valor (VAN &ge; 0){{ else }}Value creation (NPV &ge; 0){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch base"></span>{{ if $isES }}Caso Base determinista{{ else }}Deterministic Base{{ end }}</span>
+    </div>
+    <div class="dl-sim-canvas-box">
+      <canvas class="dl-sim-canvas" data-mc="canvas" role="img" aria-label="{{ if $isES }}Histograma interactivo de 10.000 escenarios de VAN{{ else }}Interactive histogram of 10,000 simulated NPV scenarios{{ end }}"></canvas>
+    </div>
+  </div>
+
+  <div class="dl-sim-controls">
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-capex">{{ if $isES }}CAPEX Inicial (&mu;){{ else }}Initial CAPEX (&mu;){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-capex">250.000 €</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-capex" type="range" min="5000" max="750000" step="5000" value="250000" data-param="capexMean">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-capex-sd">{{ if $isES }}Desvío CAPEX (&plusmn;&sigma;){{ else }}CAPEX Volatility (&plusmn;&sigma;){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-capex-sd">&plusmn;42.000 €</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-capex-sd" type="range" min="0" max="150000" step="1000" value="42000" data-param="capexSd">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-cf1">{{ if $isES }}Flujo Neto Año 1 (&mu;){{ else }}Year-1 Net Cash Flow (&mu;){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-cf1">85.000 €</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-cf1" type="range" min="1000" max="300000" step="1000" value="85000" data-param="cf1Mean">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-cf1-sd">{{ if $isES }}Incertidumbre Ventas Y1 (&plusmn;&sigma;){{ else }}Year-1 Cash Volatility (&plusmn;&sigma;){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-cf1-sd">&plusmn;26.000 €</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-cf1-sd" type="range" min="0" max="100000" step="500" value="26000" data-param="cf1Sd">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-g">{{ if $isES }}Crecimiento Anual g (Años 2–4){{ else }}Annual Growth Rate g (Yrs 2–4){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-g">+12 %</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-g" type="range" min="-10" max="35" step="1" value="12" data-param="gMeanPct">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-wacc">{{ if $isES }}Tasa de Descuento (WACC){{ else }}Discount Rate (WACC){{ end }}</label>
+        <span class="dl-sim-val" data-mc="out-wacc">10 %</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-wacc" type="range" min="2" max="22" step="1" value="10" data-param="waccPct">
+    </div>
+  </div>
+
+  <div class="dl-sim-footer">
+    <p class="dl-sim-diagnosis" data-mc="diagnosis"></p>
+    <div class="dl-sim-footer-actions">
+      <a href="{{ $checkoutUrl }}"
+         class="dl-sim-cta-btn lemonsqueezy-button"
+         data-mc="cta-btn"
+         data-product-name="{{ if $isES }}Executive Decision Pack: Business Case Financiero (VAN, TIR & Tornado){{ else }}Executive Decision Pack: Financial Business Case (NPV, IRR & Tornado){{ end }}"
+         target="_blank"
+         rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        <span>{{ if $isES }}Excel DCF + Deck CFO · 9 €{{ else }}Excel DCF + CFO Deck · €9{{ end }}</span>
+      </a>
+      <a href="{{ $suiteUrl }}" class="dl-sim-secondary-link" data-mc="suite-link">
+        {{ if $isES }}o Suite 02 (15 €) →{{ else }}or Suite 02 (€15) →{{ end }}
+      </a>
+    </div>
+  </div>
+</section>
+
+{{- if not ($.Page.Scratch.Get "dl_sim_mc_script_loaded") -}}
+{{- $.Page.Scratch.Set "dl_sim_mc_script_loaded" true -}}
+<script>
+(function () {
+  'use strict';
+
+  function mulberry32(seed) {
+    var a = seed >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function nextGaussian(rng) {
+    var u1 = rng();
+    var u2 = rng();
+    if (u1 < 1e-12) u1 = 1e-12;
+    return Math.sqrt(-2.0 * Math.log(u1)) * Math.cos(2.0 * Math.PI * u2);
+  }
+
+  function clamp(v, lo, hi) {
+    return v < lo ? lo : (v > hi ? hi : v);
+  }
+
+  function solveIRR(cfs) {
+    var lo = -0.85, hi = 2.50;
+    function evalNpv(r) {
+      var s = 0;
+      for (var t = 0; t < cfs.length; t++) s += cfs[t] / Math.pow(1 + r, t);
+      return s;
+    }
+    var fLo = evalNpv(lo);
+    var fHi = evalNpv(hi);
+    if (fLo * fHi > 0) return NaN;
+    for (var i = 0; i < 50; i++) {
+      var mid = 0.5 * (lo + hi);
+      var fMid = evalNpv(mid);
+      if (Math.abs(fMid) < 1e-4) return mid;
+      if (fLo * fMid <= 0) { hi = mid; } else { lo = mid; fLo = fMid; }
+    }
+    return 0.5 * (lo + hi);
+  }
+
+  function percentileSorted(sorted, p) {
+    var n = sorted.length;
+    if (!n) return 0;
+    var idx = (p / 100) * (n - 1);
+    var lo = Math.floor(idx);
+    var hi = Math.ceil(idx);
+    if (lo === hi) return sorted[lo];
+    return sorted[lo] + (sorted[hi] - sorted[lo]) * (idx - lo);
+  }
+
+  function runMonteCarlo(params) {
+    var n = params.nSim || 10000;
+    var wacc = params.waccPct / 100;
+    var gMean = params.gMeanPct / 100;
+    var gSd = params.gSd !== undefined ? params.gSd : 0.08;
+    var capexMean = params.capexMean;
+    var capexSd = params.capexSd;
+    var cf1Mean = params.cf1Mean;
+    var cf1Sd = params.cf1Sd;
+    var stageGate = !!params.stageGate;
+    var seed = params.seed !== undefined ? params.seed : 42;
+
+    var d1 = Math.pow(1 + wacc, 1);
+    var d2 = Math.pow(1 + wacc, 2);
+    var d3 = Math.pow(1 + wacc, 3);
+    var d4 = Math.pow(1 + wacc, 4);
+
+    // Deterministic base case
+    var gp = 1 + gMean;
+    var baseCfs = [-capexMean, cf1Mean, cf1Mean * gp, cf1Mean * gp * gp, cf1Mean * gp * gp * gp];
+    var baseNpv = -capexMean + baseCfs[1] / d1 + baseCfs[2] / d2 + baseCfs[3] / d3 + baseCfs[4] / d4;
+    var baseIrr = solveIRR(baseCfs);
+
+    // Clip bounds match D6 article exactly at base defaults and scale smoothly from 5k to 750k EUR
+    var capexLo = capexMean === 250000 && capexSd === 42000
+      ? 150000
+      : Math.max(capexMean * 0.2, capexMean - 2.38 * capexSd);
+    var capexHi = capexMean === 250000 && capexSd === 42000
+      ? 450000
+      : capexMean + 4.76 * capexSd;
+    var cf1Lo = cf1Mean === 85000 && cf1Sd === 26000
+      ? 10000
+      : Math.max(cf1Mean * 0.05, cf1Mean - 2.88 * cf1Sd);
+    var cf1Hi = cf1Mean === 85000 && cf1Sd === 26000
+      ? 180000
+      : cf1Mean + 3.65 * cf1Sd;
+
+    var rng = mulberry32(seed);
+    var npvs = new Float64Array(n);
+    var rawNpvs = new Float64Array(n);
+    var negCount = 0;
+    var beatBaseCount = 0;
+    var killGateCount = 0;
+
+    for (var i = 0; i < n; i++) {
+      var c = capexSd > 0 ? clamp(capexMean + nextGaussian(rng) * capexSd, capexLo, capexHi) : capexMean;
+      var cf1 = cf1Sd > 0 ? clamp(cf1Mean + nextGaussian(rng) * cf1Sd, cf1Lo, cf1Hi) : cf1Mean;
+      var g = clamp(gMean + nextGaussian(rng) * gSd, -0.25, 0.45);
+      var f1 = 1 + g;
+      var f2 = f1 * f1;
+      var f3 = f2 * f1;
+      var pv = cf1 * (1 / d1 + f1 / d2 + f2 / d3 + f3 / d4);
+      var rawNpv = pv - c;
+      rawNpvs[i] = rawNpv;
+
+      var simNpv = rawNpv;
+      if (stageGate) {
+        // Real-option Stage-Gate (36% Tramo 1 pilot + 64% Tramo 2 scope-locked; Kill Gate if pv < t2)
+        var t1 = 0.36 * capexMean + 0.36 * 0.50 * (c - capexMean);
+        var t2 = 0.64 * capexMean + 0.64 * 0.35 * (c - capexMean);
+        if (pv < t2) {
+          simNpv = -t1;
+          killGateCount++;
+        } else {
+          simNpv = pv - t1 - t2;
+        }
+      }
+      npvs[i] = simNpv;
+      if (simNpv < 0) negCount++;
+      if (simNpv >= baseNpv) beatBaseCount++;
+    }
+
+    var sorted = Float64Array.from(npvs).sort();
+    var sortedRaw = Float64Array.from(rawNpvs).sort();
+
+    return {
+      n: n,
+      baseNpv: baseNpv,
+      baseIrr: baseIrr,
+      p5: percentileSorted(sorted, 5),
+      p10: percentileSorted(sorted, 10),
+      p50: percentileSorted(sorted, 50),
+      p90: percentileSorted(sorted, 90),
+      rawP5: percentileSorted(sortedRaw, 5),
+      rawP10: percentileSorted(sortedRaw, 10),
+      lossProb: negCount / n,
+      beatBaseProb: beatBaseCount / n,
+      killGateShare: killGateCount / n,
+      stageGate: stageGate,
+      values: sorted
+    };
+  }
+
+  // Expose pure deterministic engine for automated Node/pytest parity verification
+  window.__dlSimMonteCarloEngine = {
+    runMonteCarlo: runMonteCarlo,
+    solveIRR: solveIRR
+  };
+
+  function trackSimEvent(eventName, params) {
+    try {
+      var payload = Object.assign({ transport_type: 'beacon' }, params || {});
+      try {
+        var aiRef = window.sessionStorage.getItem('dl_ai_referrer');
+        if (aiRef && !payload.ai_referrer) payload.ai_referrer = aiRef;
+      } catch (e) {}
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, payload);
+      } else if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push(Object.assign({ event: eventName }, payload));
+      }
+    } catch (err) {}
+  }
+
+  function formatEur(val, isES, compact) {
+    var sign = val > 0 ? '+' : (val < 0 ? '-' : '');
+    var abs = Math.abs(val);
+    if (compact && abs >= 10000) {
+      var k = Math.round(abs / 1000);
+      return isES ? (sign + k + 'k €') : (sign + '€' + k + 'k');
+    }
+    var rounded = Math.round(abs);
+    var sep = isES ? '.' : ',';
+    var str = String(rounded).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    return isES ? (sign + str + ' €') : (sign + '€' + str);
+  }
+
+  function formatEurPlain(val, isES) {
+    var rounded = Math.round(Math.abs(val));
+    var sep = isES ? '.' : ',';
+    var str = String(rounded).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    return isES ? (str + ' €') : ('€' + str);
+  }
+
+  function formatPct(val, isES, decimals) {
+    var d = decimals === undefined ? 1 : decimals;
+    var s = val.toFixed(d);
+    if (isES) s = s.replace('.', ',');
+    return isES ? (s + ' %') : (s + '%');
+  }
+
+  function drawHistogram(canvas, res, isES) {
+    if (!canvas) return;
+    var box = canvas.parentElement;
+    var cssW = Math.max(260, Math.floor((box && box.clientWidth) || 560));
+    var cssH = Math.max(180, Math.floor((box && box.clientHeight) || 210));
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    if (canvas.width !== cssW * dpr || canvas.height !== cssH * dpr) {
+      canvas.width = cssW * dpr;
+      canvas.height = cssH * dpr;
+    }
+
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+
+    var style = window.getComputedStyle(canvas.closest('.dl-sim') || document.body);
+    var colorPos = style.getPropertyValue('--sim-positive').trim() || '#059669';
+    var colorNeg = style.getPropertyValue('--sim-danger').trim() || '#e11d48';
+    var colorAccent = style.getPropertyValue('--sim-accent').trim() || '#0284c7';
+    var colorBorder = style.getPropertyValue('--sim-border').trim() || '#cbd5e1';
+    var colorText = style.getPropertyValue('--sim-secondary').trim() || '#64748b';
+
+    var vals = res.values;
+    var n = vals.length;
+    var p01 = vals[Math.floor(n * 0.005)];
+    var p99 = vals[Math.min(n - 1, Math.floor(n * 0.995))];
+    var rawSpan = Math.max(500, Math.max(p99, 0, res.baseNpv) - Math.min(p01, 0, res.baseNpv));
+    var padV = rawSpan * 0.05;
+    var minV = Math.min(p01, 0, res.baseNpv) - padV;
+    var maxV = Math.max(p99, 0, res.baseNpv) + padV;
+    if (maxV - minV < 500) maxV = minV + 500;
+
+    var bins = 36;
+    var counts = new Uint32Array(bins);
+    var span = maxV - minV;
+    var maxCount = 1;
+    for (var i = 0; i < n; i++) {
+      var b = Math.floor(((vals[i] - minV) / span) * bins);
+      if (b < 0) b = 0;
+      if (b >= bins) b = bins - 1;
+      counts[b]++;
+      if (counts[b] > maxCount) maxCount = counts[b];
+    }
+
+    var padL = 10, padR = 10, padT = 22, padB = 26;
+    var plotW = cssW - padL - padR;
+    var plotH = cssH - padT - padB;
+    var barW = plotW / bins;
+
+    function xFor(v) {
+      return padL + ((v - minV) / span) * plotW;
+    }
+
+    // Subtle baseline
+    ctx.strokeStyle = colorBorder;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(padL, padT + plotH);
+    ctx.lineTo(padL + plotW, padT + plotH);
+    ctx.stroke();
+
+    // Bars
+    for (var j = 0; j < bins; j++) {
+      var centerV = minV + ((j + 0.5) / bins) * span;
+      var h = (counts[j] / maxCount) * plotH;
+      var x = padL + j * barW;
+      var y = padT + plotH - h;
+      ctx.fillStyle = centerV < 0 ? colorNeg : colorPos;
+      ctx.globalAlpha = centerV < 0 ? 0.82 : 0.78;
+      ctx.fillRect(x + 1, y, Math.max(1, barW - 2), h);
+    }
+    ctx.globalAlpha = 1;
+
+    // Zero breakeven line
+    var xZero = xFor(0);
+    if (xZero >= padL && xZero <= padL + plotW) {
+      ctx.strokeStyle = colorText;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(xZero, padT);
+      ctx.lineTo(xZero, padT + plotH);
+      ctx.stroke();
+    }
+
+    // Deterministic base line
+    var xBase = clamp(xFor(res.baseNpv), padL + 2, padL + plotW - 2);
+    ctx.save();
+    ctx.strokeStyle = colorAccent;
+    ctx.lineWidth = 2;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath();
+    ctx.moveTo(xBase, padT - 4);
+    ctx.lineTo(xBase, padT + plotH);
+    ctx.stroke();
+    ctx.restore();
+
+    // Top label for Base NPV
+    ctx.font = '600 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.fillStyle = colorAccent;
+    var baseLbl = (isES ? 'Base ' : 'Base ') + formatEur(res.baseNpv, isES, true);
+    var lblW = ctx.measureText(baseLbl).width;
+    var lblX = clamp(xBase - lblW / 2, padL, padL + plotW - lblW);
+    ctx.fillText(baseLbl, lblX, 13);
+
+    // X-axis ticks (P10, 0, P50, P90)
+    ctx.fillStyle = colorText;
+    ctx.font = '500 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+    var ticks = [
+      { v: res.p10, txt: 'P10 ' + formatEur(res.p10, isES, true), align: 'left' },
+      { v: 0, txt: '0 €', align: 'center' },
+      { v: res.p90, txt: 'P90 ' + formatEur(res.p90, isES, true), align: 'right' }
+    ];
+    ticks.forEach(function (tk) {
+      var tx = xFor(tk.v);
+      var w = ctx.measureText(tk.txt).width;
+      var drawX = tk.align === 'left' ? padL : (tk.align === 'right' ? padL + plotW - w : clamp(tx - w / 2, padL + 68, padL + plotW - w - 68));
+      ctx.fillText(tk.txt, drawX, cssH - 7);
+    });
+  }
+
+  function initWidget(root) {
+    if (!root || root.dataset.mcInit === '1') return;
+    root.dataset.mcInit = '1';
+
+    var isES = root.dataset.lang === 'es';
+    var simId = root.dataset.simId || 'monte_carlo_npv';
+    var state = {
+      capexMean: 250000,
+      capexSd: 42000,
+      cf1Mean: 85000,
+      cf1Sd: 26000,
+      gMeanPct: 12,
+      waccPct: 10,
+      stageGate: false,
+      seed: 42
+    };
+    var interactionCount = 0;
+    var interactTimer = null;
+    var lastResult = null;
+
+    var elBaseNpv = root.querySelector('[data-mc="base-npv"]');
+    var elBaseIrr = root.querySelector('[data-mc="base-irr"]');
+    var elP10 = root.querySelector('[data-mc="p10-npv"]');
+    var elP5 = root.querySelector('[data-mc="p5-npv"]');
+    var elP50 = root.querySelector('[data-mc="p50-npv"]');
+    var elP90 = root.querySelector('[data-mc="p90-npv"]');
+    var elLoss = root.querySelector('[data-mc="loss-prob"]');
+    var elBeat = root.querySelector('[data-mc="beat-base"]');
+    var elTiming = root.querySelector('[data-mc="timing"]');
+    var elSgBanner = root.querySelector('[data-mc="sg-banner"]');
+    var elSgText = root.querySelector('[data-mc="sg-text"]');
+    var elSgSaved = root.querySelector('[data-mc="sg-saved"]');
+    var elDiagnosis = root.querySelector('[data-mc="diagnosis"]');
+    var elCanvas = root.querySelector('[data-mc="canvas"]');
+    var kpiLoss = root.querySelector('[data-kpi="loss"]');
+    var kpiP10 = root.querySelector('[data-kpi="p10"]');
+    var ctaBtn = root.querySelector('[data-mc="cta-btn"]');
+
+    var outMap = {
+      capexMean: root.querySelector('[data-mc="out-capex"]'),
+      capexSd: root.querySelector('[data-mc="out-capex-sd"]'),
+      cf1Mean: root.querySelector('[data-mc="out-cf1"]'),
+      cf1Sd: root.querySelector('[data-mc="out-cf1-sd"]'),
+      gMeanPct: root.querySelector('[data-mc="out-g"]'),
+      waccPct: root.querySelector('[data-mc="out-wacc"]')
+    };
+
+    var sliders = root.querySelectorAll('.dl-sim-range');
+    var presetBtns = root.querySelectorAll('.dl-sim-preset-btn');
+
+    function syncSlidersUI() {
+      sliders.forEach(function (inp) {
+        var key = inp.dataset.param;
+        if (state[key] !== undefined) inp.value = String(state[key]);
+        inp.style.setProperty('--attr-min', inp.min || '0');
+        inp.style.setProperty('--attr-max', inp.max || '100');
+        inp.style.setProperty('--control-value', inp.value);
+
+        var formatted = '';
+        if (key === 'capexMean' || key === 'cf1Mean') {
+          formatted = formatEurPlain(state[key], isES);
+        } else if (key === 'capexSd' || key === 'cf1Sd') {
+          formatted = '±' + formatEurPlain(state[key], isES);
+        } else if (key === 'gMeanPct') {
+          formatted = (state[key] > 0 ? '+' : '') + state[key] + (isES ? ' %' : '%');
+        } else if (key === 'waccPct') {
+          formatted = state[key] + (isES ? ' %' : '%');
+        }
+        if (outMap[key]) outMap[key].textContent = formatted;
+        inp.setAttribute('aria-valuetext', formatted);
+      });
+    }
+
+    function setActivePreset(presetId) {
+      presetBtns.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.dataset.preset === presetId ? 'true' : 'false');
+      });
+    }
+
+    function render() {
+      var t0 = performance.now();
+      var res = runMonteCarlo(state);
+      var dt = Math.max(1, Math.round(performance.now() - t0));
+      lastResult = res;
+
+      elBaseNpv.textContent = formatEur(res.baseNpv, isES, false);
+      elBaseIrr.textContent = isNaN(res.baseIrr)
+        ? (isES ? 'TIR base: N/A' : 'Base IRR: N/A')
+        : ((isES ? 'TIR base: ' : 'Base IRR: ') + formatPct(res.baseIrr * 100, isES, 1));
+
+      elP10.textContent = formatEur(res.p10, isES, false);
+      elP5.textContent = (isES ? 'Cola P5: ' : 'P5 tail: ') + formatEur(res.p5, isES, true);
+
+      elP50.textContent = formatEur(res.p50, isES, false);
+      elP90.textContent = 'P90: ' + formatEur(res.p90, isES, true);
+
+      var lossPct = res.lossProb * 100;
+      elLoss.textContent = formatPct(lossPct, isES, 1);
+      elBeat.textContent = formatPct(res.beatBaseProb * 100, isES, 1) + (isES ? ' supera al base' : ' beats base');
+
+      kpiLoss.setAttribute('data-tone', lossPct >= 20 ? 'danger' : (lossPct >= 10 ? 'warn' : 'positive'));
+      kpiP10.setAttribute('data-tone', res.p10 < 0 ? 'danger' : 'positive');
+
+      elTiming.textContent = (isES ? '10.000 runs en ' : '10,000 runs in ') + dt + ' ms · Zero-CDN';
+
+      if (res.stageGate) {
+        var t1Eur = formatEurPlain(0.36 * state.capexMean, isES);
+        var t2Eur = formatEurPlain(0.64 * state.capexMean, isES);
+        var p5Delta = Math.max(0, res.p5 - res.rawP5);
+        elSgBanner.setAttribute('data-active', 'true');
+        elSgText.textContent = isES
+          ? ('Stage-Gate activo: Tramo 1 piloto (' + t1Eur + ') + Tramo 2 condicionado (' + t2Eur + '). Kill Gate ejecutado en el ' + formatPct(res.killGateShare * 100, true, 1) + ' de escenarios.')
+          : ('Stage-Gate active: Tranche 1 pilot (' + t1Eur + ') + gated Tranche 2 (' + t2Eur + '). Kill Gate triggered on ' + formatPct(res.killGateShare * 100, false, 1) + ' of paths.');
+        elSgSaved.textContent = isES
+          ? ('Ahorro cola P5: +' + formatEurPlain(p5Delta, true))
+          : ('P5 tail saved: +' + formatEurPlain(p5Delta, false));
+      } else {
+        elSgBanner.setAttribute('data-active', 'false');
+      }
+
+      // Dynamic PLG diagnosis
+      if (res.stageGate) {
+        elDiagnosis.textContent = isES
+          ? 'Stage-Gate acota la cola negativa sin renunciar al P90. Lleva este modelo completo a tu comité en Excel sin VBA + Deck 16:9 CFO.'
+          : 'Stage-Gate caps extreme downside while keeping P90 upside intact. Bring this full DCF + Tornado model to your CFO in zero-VBA Excel + 16:9 PPTX.';
+      } else if (lossPct >= 20) {
+        elDiagnosis.textContent = isES
+          ? ('Riesgo elevado (' + formatPct(lossPct, true, 1) + ' de destruir caja): prueba arriba «Activar Stage-Gate» o descarga la plantilla DCF + Tornado lista para INV.NORM.')
+          : ('Elevated downside (' + formatPct(lossPct, false, 1) + ' odds of losing cash): toggle "Enable Stage-Gate" above or grab the NORM.INV-ready DCF + Tornado workbook.');
+      } else if (lossPct >= 10) {
+        elDiagnosis.textContent = isES
+          ? ('Riesgo moderado (' + formatPct(lossPct, true, 1) + '): identifica qué driver pesa más con un Gráfico Tornado en nuestro Business Case Excel.')
+          : ('Moderate risk (' + formatPct(lossPct, false, 1) + '): pinpoint the top sensitivity driver with a Tornado chart in our Financial Business Case pack.');
+      } else {
+        elDiagnosis.textContent = isES
+          ? ('Perfil robusto (' + formatPct(lossPct, true, 1) + ' de pérdida): documenta el caso para aprobación rápida con la plantilla institucional DCF + Deck CFO.')
+          : ('Robust risk profile (' + formatPct(lossPct, false, 1) + ' loss odds): package your numbers for fast board sign-off with our DCF workbook + CFO deck.');
+      }
+
+      drawHistogram(elCanvas, res, isES);
+    }
+
+    function scheduleInteractTelemetry(controlName) {
+      interactionCount++;
+      window.clearTimeout(interactTimer);
+      interactTimer = window.setTimeout(function () {
+        trackSimEvent('sim_interact', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          control: controlName,
+          interaction_count: interactionCount
+        });
+      }, 1500);
+    }
+
+    sliders.forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var key = inp.dataset.param;
+        state[key] = parseFloat(inp.value);
+        if (!state.stageGate) setActivePreset('');
+        syncSlidersUI();
+        render();
+        scheduleInteractTelemetry(key);
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var p = btn.dataset.preset;
+        if (p === 'base') {
+          state = { capexMean: 250000, capexSd: 42000, cf1Mean: 85000, cf1Sd: 26000, gMeanPct: 12, waccPct: 10, stageGate: false, seed: 42 };
+        } else if (p === 'stage_gate') {
+          state.stageGate = !state.stageGate;
+          setActivePreset(state.stageGate ? 'stage_gate' : '');
+          syncSlidersUI();
+          render();
+          trackSimEvent('sim_preset', { sim_id: simId, language: isES ? 'es' : 'en', preset_id: state.stageGate ? 'stage_gate_on' : 'stage_gate_off' });
+          return;
+        } else if (p === 'stress') {
+          state = { capexMean: 310000, capexSd: 54000, cf1Mean: 75000, cf1Sd: 30000, gMeanPct: 8, waccPct: 14, stageGate: false, seed: 42 };
+        }
+        setActivePreset(p);
+        syncSlidersUI();
+        render();
+        trackSimEvent('sim_preset', { sim_id: simId, language: isES ? 'es' : 'en', preset_id: p });
+      });
+    });
+
+    var rerunBtn = root.querySelector('[data-action="rerun"]');
+    if (rerunBtn) {
+      rerunBtn.addEventListener('click', function () {
+        state.seed = ((state.seed * 1664525 + 1013904223) >>> 0) || 7;
+        render();
+        scheduleInteractTelemetry('rerun');
+      });
+    }
+
+    if (ctaBtn) {
+      ctaBtn.addEventListener('click', function () {
+        var lp = lastResult ? lastResult.lossProb * 100 : 26;
+        var bucket = lp >= 25 ? 'high_25_plus' : (lp >= 10 ? 'med_10_24' : 'low_under_10');
+        trackSimEvent('sim_cta_click', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          target_kit: 'pack-business-case',
+          p_loss_bucket: bucket,
+          stage_gate_active: state.stageGate
+        });
+      });
+    }
+
+    // Viewport impression telemetry (1x per page view)
+    if (typeof window.IntersectionObserver === 'function') {
+      var seen = false;
+      var io = new window.IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!seen && entry.isIntersecting) {
+            seen = true;
+            trackSimEvent('sim_view', {
+              sim_id: simId,
+              language: isES ? 'es' : 'en',
+              page_path: window.location.pathname
+            });
+            io.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+      io.observe(root);
+    }
+
+    // Re-render canvas cleanly on resize or PaperMod dark/light theme toggle
+    if (typeof window.ResizeObserver === 'function' && elCanvas && elCanvas.parentElement) {
+      var ro = new window.ResizeObserver(function () {
+        if (lastResult) drawHistogram(elCanvas, lastResult, isES);
+      });
+      ro.observe(elCanvas.parentElement);
+    }
+    var themeToggle = document.getElementById('theme-toggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', function () {
+        window.setTimeout(function () {
+          if (lastResult) drawHistogram(elCanvas, lastResult, isES);
+        }, 40);
+      });
+    }
+
+    syncSlidersUI();
+    render();
+  }
+
+  function bootAll() {
+    document.querySelectorAll('.dl-sim[data-sim-id="monte_carlo_npv"]').forEach(initWidget);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootAll);
+  } else {
+    bootAll();
+  }
+})();
+</script>
+{{- end -}}

@@ -174,9 +174,8 @@ pygmentsCodefences: true
 pygmentsUseClasses: true
 pygmentsStyle: "monokai"
 
-# --- OUTPUTS (robots.txt) ---
+# --- OUTPUTS (robots.txt servido desde static/robots.txt) ---
 outputs:
   home:
     - HTML
     - RSS
-    - robots

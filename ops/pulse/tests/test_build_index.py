@@ -36,11 +36,19 @@ def test_public_json_security_invariants():
 
 
 def test_post_bilingual_pairing_parity():
-    """Verifica que los 109 posts están emparejados con paridad 'complete'."""
+    """Verifica que los posts materializados en content/ están emparejados con paridad 'complete'."""
+    import yaml
+
     with open("data/pulse/private/index.json", "r", encoding="utf-8") as f:
         assets = json.load(f)
-        
-    posts = [a for a in assets if a["asset_type"] == "post"]
+
+    backlog_ids = set()
+    if os.path.isfile("data/editorial/backlog.yaml"):
+        with open("data/editorial/backlog.yaml", "r", encoding="utf-8") as bf:
+            bdata = yaml.safe_load(bf) or {}
+        backlog_ids = {item["id"] for item in (bdata.get("ideas") or []) if isinstance(item, dict) and "id" in item}
+
+    posts = [a for a in assets if a["asset_type"] == "post" and a["id"] not in backlog_ids]
     assert len(posts) >= 109
     
     for p in posts:

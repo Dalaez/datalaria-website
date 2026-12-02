@@ -1,6 +1,6 @@
 ---
 title: "Triaje Determinista XS–XL y Adaptadores Multi-Herramienta: Cómo Reducir un 87 % el Gasto de Tokens en Antigravity, Claude Code, Cursor y Codex"
-date: 2027-01-26
+date: 2027-01-13
 draft: false
 cover:
   image: "cover.png"

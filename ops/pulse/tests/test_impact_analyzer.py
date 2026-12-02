@@ -273,8 +273,9 @@ def test_backlog_prioritization_formula_determinism() -> None:
     scores = [b.editorial_roi_score for b in report.prioritized_backlog]
     assert scores == sorted(scores, reverse=True)
 
-    # La idea de subagentes y contratos SDD lidera
-    assert report.prioritized_backlog[0].id == "idea-claude-subagents-sdd-contracts"
+    # La pieza estrella de Production Agent Harnesses lidera, seguida por subagentes con veto
+    assert report.prioritized_backlog[0].id == "idea-llm-agent-harness-car-analogy"
+    assert report.prioritized_backlog[1].id == "idea-claude-subagents-sdd-contracts"
 
 
 def test_executive_markdown_report_generated_and_complete() -> None:

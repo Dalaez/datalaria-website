@@ -1,0 +1,76 @@
+en:
+  x:
+    hook: "Why does pushing a team from 70% to 85% load make delivery 5x slower? It isn't hustle—it's Little's Law & Kingman's Formula. Simple math + Python simulation:"
+    thread:
+      - "1/5 At 70% capacity your backlog flows smoothly. Add just 15% more load to 'maximize efficiency' and queue waits jump from 9.6h to 23.6h—and at 95% explode to 79.9h."
+      - "2/5 Little's Law (L = λ·W) is unforgiving: if you finish 5 projects/month and open 20 in parallel, math forces every project to take 4 months. Capping WIP cuts lead time without overtime."
+      - "3/5 Kingman's VUT equation explains the 85% cliff: its ρ/(1−ρ) factor jumps from 1.0x (50% load) to 5.7x (85%) and 19x (95%). Add frequent interruptions (CV²=2) and wait hits 155.9h."
+      - "4/5 Four fixes without hiring: cap bottleneck utilization at 75–80%, enforce WIP limits, shrink batch sizes, and isolate urgent interrupts (paired with PERT buffers in Suite 03)."
+      - "5/5 Visual walkthrough, reproducible 120,000-job Python simulation & live Ops Radar link: https://datalaria.com/en/posts/littles-law-kingman-formula-operations/?utm_source=x&utm_medium=social&utm_campaign=little_kingman_2026_12_07"
+    hashtags:
+      - "Operations"
+      - "ProjectManagement"
+      - "QueueingTheory"
+      - "Python"
+    web_intent_url: "https://x.com/intent/tweet?text=Why+does+pushing+a+team+from+70%25+to+85%25+load+make+delivery+5x+slower%3F+It+isn%27t+hustle%E2%80%94it%27s+Little%27s+Law+%26+Kingman%27s+Formula.+Simple+math+%2B+Python+simulation%3A&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Flittles-law-kingman-formula-operations%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dlittle_kingman_2026_12_07&hashtags=Operations%2CProjectManagement%2CQueueingTheory%2CPython"
+  linkedin:
+    text: |-
+      Have you seen this happen? Your engineering or operations team runs smoothly at 70% load, leadership pulls in "just two small urgent requests" to hit 90%, and overnight lead times jump fivefold.
+
+      It is rarely a motivation problem. It is queueing physics governed by two simple equations every operator should see before overloading a backlog: 👇
+
+      🔹 Little's Law (L = λ · W): if you ship 5 projects per month and open 20 simultaneously, arithmetic forces an average 4-month wait. Stuffing more work into the top only slows everything already inside.
+
+      🔹 Kingman's VUT Formula: past 85% capacity, the ρ/(1−ρ) multiplier shoots up like a hockey stick:
+
+      • 50% load → 4.1h | 85% load → 23.6h (5.7x) | 95% load → 79.9h (19x, or 155.9h under high variance).
+
+      Four zero-budget levers to unclog flow without hiring: protect a 20% slack buffer on bottlenecks, enforce WIP limits, ship smaller batches, and separate urgent interrupts into their own lane.
+
+      Read the visual guide, reproducible 120k-job Python script & Suite 03 bridge: https://datalaria.com/en/posts/littles-law-kingman-formula-operations/?utm_source=linkedin&utm_medium=social&utm_campaign=little_kingman_2026_12_07
+
+      At what real utilization % is your team's main bottleneck operating right now?
+    hashtags:
+      - "Operations"
+      - "ProjectManagement"
+      - "Lean"
+      - "EngineeringManagement"
+      - "Python"
+  newsletter:
+    standalone_dispatch: false
+    archetype: "counterintuitive_question"
+    subject: "Why pushing team load from 70% to 85% multiplies wait times by 5x?"
+    preheader: "Little's Law & Kingman's Formula made visual + 120,000-job Python simulation and 4 zero-budget fixes."
+    hook_paragraphs:
+      - "On a spreadsheet, running your team at 90% utilization looks like peak efficiency. In reality, you just pushed your backlog off Kingman's exponential cliff."
+      - "In this approachable guide, we validate Little's Law and Kingman's VUT equation with 120,000 simulated jobs in pure Python and share four practical fixes."
+    insights_60s:
+      - "Little's Law (L = λ·W): capping open WIP slashes Lead Time without overtime."
+      - "The 85% cliff: our G/G/1 simulation climbs from 4.1h (50%) to 23.6h (85%) and 79.9h (95%)."
+      - "Direct bridge to Suite 03 (PERT €6 / Full Suite €22) plus Dec 9 Supply Risk launch teaser."
+    secondary_cta_label: "Explore Suite 03 Operations Control (€22)"
+    secondary_cta_url: "https://datalaria.com/en/resources/?utm_source=newsletter&utm_medium=email&utm_campaign=little_kingman_2026_12_07#suite-03"
+    ps_referral_text: "Milestone D5 note: scheduled without standalone Brevo email (bundled into Dec 31 Year-End Digest D14)."
+  devto:
+    enabled: true
+    title: "Little's Law & Kingman's Formula: Why Backlogs Collapse at 85% Load (With Python)"
+    description: "Visual guide to Little's Law & Kingman VUT queueing formula + reproducible 120,000-job FIFO simulation in pure Python."
+    tags:
+      - "python"
+      - "productivity"
+      - "management"
+      - "algorithms"
+    canonical_url: "https://datalaria.com/en/posts/littles-law-kingman-formula-operations/"
+    published: true
+  coderlegion:
+    enabled: true
+    title: "Little's Law & Kingman's Formula: Why Backlogs Collapse at 85% Load"
+    description: "Queueing physics explained visually with a reproducible 120,000-job pure-Python simulation and four practical WIP levers."
+    tags:
+      - "python"
+      - "productivity"
+      - "management"
+      - "algorithms"
+    canonical_url: "https://datalaria.com/en/posts/littles-law-kingman-formula-operations/"
+    published: true
+    category: 2

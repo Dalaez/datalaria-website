@@ -1,0 +1,78 @@
+es:
+  x:
+    hook: "Un Business Case con un único VAN 'promedio' ante el CFO es cruzar un río de 1 metro de media sin mirar si en el centro hay un pozo de 3. Monte Carlo en Python + Excel sin VBA:"
+    thread:
+      - "1/5 Metes promedios en Excel y sale VAN +67.623 € y TIR 21,2%. Parece infalible. Corres 10.000 escenarios reales en NumPy y descubres un 26,1% de probabilidad de perder dinero (P10: -70.344 €)."
+      - "2/5 Es el Defecto de los Promedios: nadie acierta CAPEX, flujo del Año 1 y crecimiento a la vez. La simulación de Monte Carlo sustituye celdas fijas por distribuciones de probabilidad."
+      - "3/5 En nuestro ejemplo reproducible con NumPy (wacc=10%): Mediana P50 = +68.385 € y P90 = +217.502 €, pero 1 de cada 4 escenarios cae por debajo de cero."
+      - "4/5 ¿Lo mejor? Se replica en Excel sin VBA en 4 clics con =INV.NORM(ALEATORIO(); media; desv) + Análisis de hipótesis → Tabla de datos, y se blinda ante el CFO dividiendo el CAPEX en tramos (stage gates)."
+      - "5/5 Prueba tus propios supuestos en el simulador interactivo de 10.000 escenarios en el navegador + script Python y Excel sin VBA: https://datalaria.com/es/posts/simulacion-monte-carlo-excel-python-business-cases/?utm_source=x&utm_medium=social&utm_campaign=monte_carlo_2026_12_13#simulador-monte-carlo"
+    hashtags:
+      - "BusinessCase"
+      - "MonteCarlo"
+      - "Excel"
+      - "Python"
+    web_intent_url: "https://x.com/intent/tweet?text=Un+Business+Case+con+un+%C3%BAnico+VAN+%27promedio%27+ante+el+CFO+es+cruzar+un+r%C3%ADo+de+1+metro+de+media+sin+mirar+si+en+el+centro+hay+un+pozo+de+3.+Monte+Carlo+en+Python+%2B+Excel+sin+VBA%3A&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Fsimulacion-monte-carlo-excel-python-business-cases%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dmonte_carlo_2026_12_13&hashtags=BusinessCase%2CMonteCarlo%2CExcel%2CPython"
+  linkedin:
+    text: |-
+      ¿Alguna vez viste aprobar un Business Case en Excel porque "el VAN base daba positivo" y seis meses después el proyecto destruía caja?
+
+      En estadística financiera esto se llama el Defecto de los Promedios: cruzar un río cuya profundidad media es de 1 metro sin mirar si en el centro hay un pozo de 3. 👇
+
+      En nuestro ejemplo paso a paso con un proyecto de 250.000 € de CAPEX (WACC 10 %): la hoja determinista clásica prometía +67.623 € de VAN y 21,2 % de TIR.
+
+      Pero al simular 10.000 futuros coherentes en Python (NumPy), la fotografía real cambia por completo:
+
+      🔹 P90 Optimista: +217.502 € (TIR 46,6 %) · P50 Mediana: +68.385 € (TIR 21,5 %).
+
+      🔹 P10 Adverso: -70.344 € (TIR -2,3 %) con un 26,1 % de probabilidad real de perder dinero.
+
+      Lo más práctico: no necesitas software caro ni macros VBA para replicarlo en Excel mañana con =INV.NORM(ALEATORIO(); media; desv) y una Tabla de datos.
+
+      Prueba tus propias cifras en el simulador interactivo de 10.000 escenarios embebido en el artículo (incluyendo botón Stage-Gate 90k+160k €), más código NumPy y receta Excel sin VBA: https://datalaria.com/es/posts/simulacion-monte-carlo-excel-python-business-cases/?utm_source=linkedin&utm_medium=social&utm_campaign=monte_carlo_2026_12_13#simulador-monte-carlo
+
+      ¿Tus comités de inversión siguen decidiendo con una sola columna o ya exigen percentiles P10/P50/P90?
+    hashtags:
+      - "FinanzasCorporativas"
+      - "BusinessCase"
+      - "MonteCarlo"
+      - "Excel"
+      - "Python"
+  newsletter:
+    standalone_dispatch: false
+    archetype: "real_case_number"
+    subject: "VAN +67k €, pero 26,1 % de riesgo de pérdida: Monte Carlo en Excel y Python"
+    preheader: "Cómo pasar del promedio optimista a curvas P10/P50/P90 en 10.000 escenarios NumPy y Excel sin VBA."
+    hook_paragraphs:
+      - "Defender una inversión de CAPEX con un único VAN 'promedio' ante el CFO oculta casi siempre una cola negativa de sobrecostes y arranque lento."
+      - "En esta guía visual comparamos el caso base determinista frente a 10.000 iteraciones en NumPy y enseñamos a replicarlo en Excel sin VBA con INV.NORM."
+    insights_60s:
+      - "Resultado real (10.000 escenarios): VAN Base +67.623 € oculta un P10 de -70.344 € y un 26,1 % de riesgo de perder caja."
+      - "Excel sin macros en 4 clics: combina =INV.NORM(ALEATORIO(); media; desv) con Tabla de datos en 1.000 filas."
+      - "Puente completo: Business Case Financiero (9 €), Suite 02 Decisiones (15 €) y Mega Bundle Total (39 €)."
+    secondary_cta_label: "Descargar Business Case Financiero (9 €)"
+    secondary_cta_url: "https://datalaria.com/es/posts/business-case-financiero-van-tir/?utm_source=newsletter&utm_medium=email&utm_campaign=monte_carlo_2026_12_13"
+    ps_referral_text: "Nota D6: entrega programada sin envío Brevo individual (incluida en el Digest Fin de Año D14)."
+  devto:
+    enabled: true
+    title: "Simulación de Monte Carlo en Excel y Python para Business Cases (+ Simulador Interactivo 10.000 Escenarios)"
+    description: "Prueba tus supuestos CAPEX/WACC en el simulador interactivo embebido y aprende a pasar del VAN determinista a P10/P50/P90 en NumPy y Excel sin VBA."
+    tags:
+      - "python"
+      - "finance"
+      - "excel"
+      - "datascience"
+    canonical_url: "https://datalaria.com/es/posts/simulacion-monte-carlo-excel-python-business-cases/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Simulación de Monte Carlo en Excel y Python: Más Allá del VAN Determinista"
+    description: "10.000 escenarios en NumPy y Excel sin VBA para evaluar inversiones CAPEX."
+    tags:
+      - "python"
+      - "finance"
+      - "excel"
+      - "datascience"
+    canonical_url: "https://datalaria.com/es/posts/simulacion-monte-carlo-excel-python-business-cases/"
+    published: false
+    category: 2

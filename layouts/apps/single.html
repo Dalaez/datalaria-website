@@ -30,6 +30,29 @@
 {{- $title := index $app.title $lang | default $app.title.es | default $app.slug -}}
 {{- $tagline := index $app.tagline $lang | default $app.tagline.es | default "" -}}
 {{- $summary := index $app.summary $lang | default $app.summary.es | default "" -}}
+{{- $vertical := $app.brand_vertical | default "" -}}
+{{- if not $vertical -}}
+  {{- if or (eq $slug "obs-management") (and (eq $app.tier "b2b") (ne $slug "pulse") (ne $slug "helix")) -}}
+    {{- $vertical = "executive_b2b" -}}
+  {{- else if or (eq $slug "pulse") (eq $slug "helix") -}}
+    {{- $vertical = "ai_systems" -}}
+  {{- else -}}
+    {{- $vertical = "open_lab" -}}
+  {{- end -}}
+{{- end -}}
+{{- $appCategory := "UtilitiesApplication" -}}
+{{- if eq $vertical "executive_b2b" -}}
+  {{- $appCategory = "BusinessApplication" -}}
+{{- else if eq $vertical "ai_systems" -}}
+  {{- $appCategory = "DeveloperApplication" -}}
+{{- end -}}
+{{- $absAppUrl := $app.app_url | absURL -}}
+{{- $schemaOffer := dict "@type" "Offer" "name" (cond (eq $lang "es") "Sandbox Ejecutivo Gratuito" "Free Executive Sandbox") "price" "0" "priceCurrency" "EUR" "availability" "https://schema.org/InStock" "url" $absAppUrl -}}
+{{- $schemaApp := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "name" $title "description" ($summary | default $tagline) "softwareVersion" $app.current_version "applicationCategory" $appCategory "operatingSystem" "Web" "inLanguage" $lang "url" $absAppUrl "mainEntityOfPage" .Permalink "offers" $schemaOffer "publisher" (dict "@type" "Organization" "name" "Datalaria" "url" "https://datalaria.com/") -}}
+
+<script type="application/ld+json">
+{{ $schemaApp | jsonify (dict "indent" "  ") | safeJS }}
+</script>
 
 <article class="app-single-container">
   {{- partial "breadcrumbs.html" . }}

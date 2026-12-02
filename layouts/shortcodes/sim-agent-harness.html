@@ -1,0 +1,595 @@
+{{- /* Shortcode: sim-agent-harness.html — Validate-First Embedded Mini-Emulator (ADR-038 · SPEC-PORTAL-SIM-EMBED v1.2.0) */ -}}
+{{- $isES := eq .Page.Language.Lang "es" -}}
+{{- $lang := cond $isES "es" "en" -}}
+{{- $uid := .Get "id" | default (printf "dl-sim-ah-%d" .Ordinal) -}}
+{{- $waitlistHref := .Get "waitlist_href" | default "#helix-waitlist" -}}
+{{- $pulseHref := .Get "pulse_href" | default (cond $isES "/es/apps/pulse/" "/en/apps/pulse/") -}}
+
+<section class="dl-sim" id="{{ $uid }}" data-sim-id="agent_harness_crash_test" data-lang="{{ $lang }}" aria-label="{{ if $isES }}Emulador interactivo de prueba de pista: Motor V12 frente a Production Agent Harness{{ else }}Interactive crash-test emulator: Bare V12 Engine versus Production Agent Harness{{ end }}">
+  <div class="dl-sim-head">
+    <div class="dl-sim-head-top">
+      <span class="dl-sim-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        {{ if $isES }}Emulador de Pista · Motor V12 vs. Agent Harness{{ else }}Track Emulator · Bare V12 vs. Agent Harness{{ end }}
+      </span>
+      <span class="dl-sim-meta" data-ah="score-badge">{{ if $isES }}0/5 piezas activas · Zero-CDN{{ else }}0/5 subsystems active · Zero-CDN{{ end }}</span>
+    </div>
+    <h3 class="dl-sim-title">
+      {{ if $isES }}Monta tu propio coche agéntico: ¿aguanta tu LLM una curva en producción?{{ else }}Build Your Own Agentic Car: Can Your LLM Survive a Production Turn?{{ end }}
+    </h3>
+    <p class="dl-sim-sub">
+      {{ if $isES }}Enciende o apaga las 5 piezas del Harness (Chasis, Volante, Frenos ABS, Airbag y Cuadro FinOps) y observa cómo cambia la trazada en las 5 curvas del ciclo de ingeniería.{{ else }}Toggle the 5 Harness subsystems (Chassis, Steering, ABS Brakes, Airbag, and FinOps Dashboard) to watch the trajectory shift across 5 engineering turns.{{ end }}
+    </p>
+  </div>
+
+  <div class="dl-sim-presets" role="group" aria-label="{{ if $isES }}Configuraciones rápidas{{ else }}Quick presets{{ end }}">
+    <button type="button" class="dl-sim-preset-btn" data-preset="bare_v12" aria-pressed="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span>{{ if $isES }}Solo Motor V12 (0/5){{ else }}Bare V12 Engine (0/5){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn" data-preset="partial_prompt" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+      <span>{{ if $isES }}Prompt + Linter (2/5){{ else }}Prompt + Linter (2/5){{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-preset="full_harness" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ if $isES }}Production Harness Completo (5/5){{ else }}Full Production Harness (5/5){{ end }}</span>
+    </button>
+  </div>
+
+  <div class="dl-sim-presets" role="group" aria-label="{{ if $isES }}Piezas individuales del Harness{{ else }}Individual Harness subsystems{{ end }}">
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-sub="chassis" aria-pressed="false">
+      <span>{{ if $isES }}Chasis · spec.md SDD{{ else }}Chassis · spec.md SDD{{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-sub="steering" aria-pressed="false">
+      <span>{{ if $isES }}Volante · Triaje XS–XL{{ else }}Steering · XS–XL Triage{{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-sub="brakes" aria-pressed="false">
+      <span>{{ if $isES }}Frenos ABS · Veto QA/Sec{{ else }}ABS Brakes · QA/Sec Veto{{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-sub="airbag" aria-pressed="false">
+      <span>{{ if $isES }}Airbag · Rollback 2 fallos{{ else }}Airbag · 2-Fail Rollback{{ end }}</span>
+    </button>
+    <button type="button" class="dl-sim-preset-btn dl-sim-preset-sg" data-sub="dashboard" aria-pressed="false">
+      <span>{{ if $isES }}Cuadro · FinOps Pulse{{ else }}Dashboard · FinOps Pulse{{ end }}</span>
+    </button>
+  </div>
+
+  <div class="dl-sim-kpis" aria-live="polite">
+    <div class="dl-sim-kpi" data-kpi="success" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Entrega Segura{{ else }}Safe Ship Rate{{ end }}</span>
+      <span class="dl-sim-kpi-val" data-ah="success-pct">12 %</span>
+      <span class="dl-sim-kpi-note" data-ah="active-note">{{ if $isES }}0/5 piezas activas{{ else }}0/5 subsystems active{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="risk" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Riesgo Incidente Prod{{ else }}Prod Incident Risk{{ end }}</span>
+      <span class="dl-sim-kpi-val" data-ah="risk-pct">78 %</span>
+      <span class="dl-sim-kpi-note" data-ah="brake-note">{{ if $isES }}Sin veto independiente{{ else }}No independent veto{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="context" data-tone="warn">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Consumo Contexto{{ else }}Context Window Load{{ end }}</span>
+      <span class="dl-sim-kpi-val" data-ah="ctx-pct">96 %</span>
+      <span class="dl-sim-kpi-note" data-ah="ctx-note">{{ if $isES }}12/12 roles cargados{{ else }}12/12 roles loaded{{ end }}</span>
+    </div>
+    <div class="dl-sim-kpi" data-kpi="recovery" data-tone="danger">
+      <span class="dl-sim-kpi-label">{{ if $isES }}Radio de Impacto{{ else }}Blast Radius{{ end }}</span>
+      <span class="dl-sim-kpi-val" data-ah="recovery-val">{{ if $isES }}Sin Airbag{{ else }}No Airbag{{ end }}</span>
+      <span class="dl-sim-kpi-note" data-ah="recovery-note">{{ if $isES }}Bucle de parches manual{{ else }}Manual patch spiral{{ end }}</span>
+    </div>
+  </div>
+
+  <div class="dl-sim-sg-banner" data-ah="safe-banner" data-active="false" role="status">
+    <span data-ah="safe-text"></span>
+    <strong data-ah="safe-delta"></strong>
+  </div>
+
+  <div class="dl-sim-chart-wrap">
+    <div class="dl-sim-chart-legend">
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch base"></span>{{ if $isES }}Trazada activa (Deriva de riesgo){{ else }}Active trajectory (Risk drift){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch neg"></span>{{ if $isES }}Muro de colisión en Prod (&ge;70){{ else }}Prod crash wall (&ge;70){{ end }}</span>
+      <span class="dl-sim-leg-item"><span class="dl-sim-swatch pos"></span>{{ if $isES }}Carril seguro SDD (&le;30){{ else }}Safe SDD corridor (&le;30){{ end }}</span>
+    </div>
+    <div class="dl-sim-canvas-box">
+      <canvas class="dl-sim-canvas" data-ah="canvas" role="img" aria-label="{{ if $isES }}Gráfico de deriva de riesgo en 5 etapas comparando un LLM sin harness frente a un Production Agent Harness{{ else }}5-stage risk drift telemetry chart comparing a bare LLM against a Production Agent Harness{{ end }}"></canvas>
+    </div>
+  </div>
+
+  <div class="dl-sim-controls">
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-complexity">{{ if $isES }}Complejidad de la Misión (1–10){{ else }}Mission Complexity (1–10){{ end }}</label>
+        <span class="dl-sim-val" data-ah="out-complexity">8 / 10</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-complexity" type="range" min="1" max="10" step="1" value="8" data-param="complexity">
+    </div>
+
+    <div class="dl-sim-field">
+      <div class="dl-sim-field-head">
+        <label for="{{ $uid }}-steps">{{ if $isES }}Archivos / Subtareas Encadenadas{{ else }}Chained Files / Subtasks{{ end }}</label>
+        <span class="dl-sim-val" data-ah="out-steps">8</span>
+      </div>
+      <input class="dl-sim-range" id="{{ $uid }}-steps" type="range" min="2" max="12" step="1" value="8" data-param="steps">
+    </div>
+  </div>
+
+  <div class="dl-sim-footer">
+    <p class="dl-sim-diagnosis" data-ah="diagnosis"></p>
+    <div class="dl-sim-footer-actions">
+      <a href="{{ $waitlistHref }}" class="dl-sim-cta-btn" data-ah="cta-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>{{ if $isES }}Waitlist Helix (12 Ene · 19 €){{ else }}Helix Waitlist (Jan 12 · €19){{ end }}</span>
+      </a>
+      <a href="{{ $pulseHref }}" class="dl-sim-secondary-link" data-ah="pulse-link">
+        {{ if $isES }}Ver Cuadro Pulse →{{ else }}Explore Pulse HUD →{{ end }}
+      </a>
+    </div>
+  </div>
+</section>
+
+{{- if not ($.Page.Scratch.Get "dl_sim_ah_script_loaded") -}}
+{{- $.Page.Scratch.Set "dl_sim_ah_script_loaded" true -}}
+<script>
+(function () {
+  'use strict';
+
+  function clamp(v, lo, hi) {
+    return v < lo ? lo : (v > hi ? hi : v);
+  }
+
+  function computeDriftPath(load, subs) {
+    var c0 = subs.steering ? (5 + load * 7) : (18 + load * 26);
+    var c1 = c0 + (subs.chassis ? (3 + load * 5) : (14 + load * 24));
+    var c2Base = subs.dashboard ? (4 + load * 6) : (12 + load * 16);
+    var c2 = c1 + (subs.steering ? c2Base : c2Base * 1.15);
+    var c3 = subs.brakes ? (c2 * 0.42) : (c2 + 16 + load * 22);
+    var c4 = subs.airbag
+      ? (subs.brakes ? Math.min(c3 * 0.65, 22) : c3 * 0.72)
+      : (c3 + 10 + load * 16);
+    return [
+      clamp(c0, 3, 98),
+      clamp(c1, 3, 98),
+      clamp(c2, 3, 98),
+      clamp(c3, 3, 98),
+      clamp(c4, 3, 98)
+    ];
+  }
+
+  function runAgentHarness(params) {
+    var complexity = clamp(Number(params.complexity !== undefined ? params.complexity : 8), 1, 10);
+    var steps = clamp(Number(params.steps !== undefined ? params.steps : 8), 2, 12);
+    var subs = {
+      chassis: !!params.chassis,
+      steering: !!params.steering,
+      brakes: !!params.brakes,
+      airbag: !!params.airbag,
+      dashboard: !!params.dashboard
+    };
+
+    var activeCount = (subs.chassis ? 1 : 0) + (subs.steering ? 1 : 0) + (subs.brakes ? 1 : 0) + (subs.airbag ? 1 : 0) + (subs.dashboard ? 1 : 0);
+    var load = (complexity / 10.0) * 0.65 + (steps / 12.0) * 0.35;
+
+    var trackDrift = computeDriftPath(load, subs);
+    var bareDrift = computeDriftPath(load, { chassis: false, steering: false, brakes: false, airbag: false, dashboard: false });
+
+    var finalDrift = trackDrift[4];
+    var incidentRiskPct = clamp(Math.round(finalDrift * 0.80), 2, 95);
+    var bareRiskPct = clamp(Math.round(bareDrift[4] * 0.80), 2, 95);
+    var safeSuccessPct = clamp(Math.round(100 - incidentRiskPct - (5 - activeCount) * 2), 4, 98);
+
+    var rawContext = clamp(Math.round(78 + steps * 2.2), 70, 100);
+    var contextUsagePct = clamp(rawContext - (subs.steering ? 48 : 0) - (subs.dashboard ? 8 : 0), 18, 100);
+    var rolesLoaded = subs.steering ? clamp(Math.round(2 + complexity * 0.35), 3, 6) : 12;
+
+    return {
+      complexity: complexity,
+      steps: steps,
+      activeCount: activeCount,
+      subs: subs,
+      trackDrift: trackDrift,
+      bareDrift: bareDrift,
+      incidentRiskPct: incidentRiskPct,
+      bareRiskPct: bareRiskPct,
+      riskDropPct: Math.max(0, bareRiskPct - incidentRiskPct),
+      safeSuccessPct: safeSuccessPct,
+      contextUsagePct: contextUsagePct,
+      contextSavedPct: Math.max(0, rawContext - contextUsagePct),
+      rolesLoaded: rolesLoaded,
+      rollbackSafe: subs.airbag,
+      crashed: finalDrift >= 70
+    };
+  }
+
+  window.__dlSimAgentHarnessEngine = {
+    runAgentHarness: runAgentHarness
+  };
+
+  function trackSimEvent(eventName, params) {
+    try {
+      var payload = Object.assign({ transport_type: 'beacon' }, params || {});
+      try {
+        var aiRef = window.sessionStorage.getItem('dl_ai_referrer');
+        if (aiRef && !payload.ai_referrer) payload.ai_referrer = aiRef;
+      } catch (e) {}
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, payload);
+      } else if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push(Object.assign({ event: eventName }, payload));
+      }
+    } catch (err) {}
+  }
+
+  function drawTrack(canvas, res, isES) {
+    if (!canvas) return;
+    var box = canvas.parentElement;
+    var cssW = Math.max(260, Math.floor((box && box.clientWidth) || 560));
+    var cssH = Math.max(180, Math.floor((box && box.clientHeight) || 210));
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    if (canvas.width !== cssW * dpr || canvas.height !== cssH * dpr) {
+      canvas.width = cssW * dpr;
+      canvas.height = cssH * dpr;
+    }
+
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+
+    var style = window.getComputedStyle(canvas.closest('.dl-sim') || document.body);
+    var colorPos = style.getPropertyValue('--sim-positive').trim() || '#059669';
+    var colorWarn = style.getPropertyValue('--sim-warn').trim() || '#d97706';
+    var colorNeg = style.getPropertyValue('--sim-danger').trim() || '#e11d48';
+    var colorAccent = style.getPropertyValue('--sim-accent').trim() || '#0284c7';
+    var colorBorder = style.getPropertyValue('--sim-border').trim() || '#cbd5e1';
+    var colorText = style.getPropertyValue('--sim-secondary').trim() || '#64748b';
+
+    var padL = 34, padR = 22, padT = 20, padB = 28;
+    var plotW = cssW - padL - padR;
+    var plotH = cssH - padT - padB;
+
+    function xFor(idx) {
+      return padL + (idx / 4) * plotW;
+    }
+    function yFor(val) {
+      return padT + plotH - (clamp(val, 0, 100) / 100) * plotH;
+    }
+
+    // Crash wall (>=70) and safe corridor (<=30)
+    var y70 = yFor(70);
+    var y30 = yFor(30);
+    ctx.fillStyle = colorNeg;
+    ctx.globalAlpha = 0.09;
+    ctx.fillRect(padL, padT, plotW, y70 - padT);
+    ctx.fillStyle = colorPos;
+    ctx.globalAlpha = 0.08;
+    ctx.fillRect(padL, y30, plotW, padT + plotH - y30);
+    ctx.globalAlpha = 1;
+
+    // Gridlines
+    ctx.font = '500 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.fillStyle = colorText;
+    ctx.strokeStyle = colorBorder;
+    ctx.lineWidth = 1;
+    [0, 30, 70, 100].forEach(function (v) {
+      var gy = yFor(v);
+      ctx.beginPath();
+      ctx.moveTo(padL, gy);
+      ctx.lineTo(padL + plotW, gy);
+      ctx.stroke();
+      ctx.fillText(String(v), 6, gy + 3);
+    });
+
+    // Crash threshold dashed line
+    ctx.save();
+    ctx.strokeStyle = colorNeg;
+    ctx.lineWidth = 1.2;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(padL, y70);
+    ctx.lineTo(padL + plotW, y70);
+    ctx.stroke();
+    ctx.restore();
+
+    // Ghost bare V12 trajectory
+    ctx.save();
+    ctx.strokeStyle = colorText;
+    ctx.globalAlpha = 0.42;
+    ctx.lineWidth = 1.6;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath();
+    for (var i = 0; i < 5; i++) {
+      var gx = xFor(i), gy2 = yFor(res.bareDrift[i]);
+      if (i === 0) ctx.moveTo(gx, gy2); else ctx.lineTo(gx, gy2);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    // Active trajectory
+    var activeColor = res.crashed ? colorNeg : (res.trackDrift[4] > 30 ? colorWarn : colorPos);
+    ctx.save();
+    ctx.strokeStyle = res.activeCount === 5 ? colorPos : colorAccent;
+    ctx.lineWidth = 2.8;
+    ctx.beginPath();
+    for (var j = 0; j < 5; j++) {
+      var ax = xFor(j), ay = yFor(res.trackDrift[j]);
+      if (j === 0) ctx.moveTo(ax, ay); else ctx.lineTo(ax, ay);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    // Nodes along active trajectory
+    for (var k = 0; k < 5; k++) {
+      var nx = xFor(k), ny = yFor(res.trackDrift[k]);
+      var dotColor = res.trackDrift[k] >= 70 ? colorNeg : (res.trackDrift[k] > 30 ? colorWarn : colorPos);
+      ctx.beginPath();
+      ctx.arc(nx, ny, k === 4 ? 5.5 : 3.8, 0, Math.PI * 2);
+      ctx.fillStyle = dotColor;
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#ffffff';
+      ctx.stroke();
+    }
+
+    // End status badge
+    var endX = xFor(4), endY = yFor(res.trackDrift[4]);
+    ctx.font = '700 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.fillStyle = activeColor;
+    var statusTxt = res.crashed
+      ? (isES ? 'COLISIÓN PROD' : 'PROD CRASH')
+      : (res.activeCount === 5 ? (isES ? 'DEPLOY SEGURO' : 'SAFE DEPLOY') : (isES ? 'RIESGO MEDIO' : 'PARTIAL RISK'));
+    var sw = ctx.measureText(statusTxt).width;
+    var sx = clamp(endX - sw, padL + 4, padL + plotW - sw);
+    var sy = endY > padT + 22 ? endY - 10 : endY + 18;
+    ctx.fillText(statusTxt, sx, sy);
+
+    // Stage X labels
+    var labels = isES
+      ? ['1.Contexto', '2.Spec', '3.Código', '4.QA/Sec', '5.Deploy']
+      : ['1.Context', '2.Spec', '3.Code', '4.QA/Sec', '5.Deploy'];
+    ctx.fillStyle = colorText;
+    ctx.font = '500 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+    labels.forEach(function (lbl, idx) {
+      var tw = ctx.measureText(lbl).width;
+      var tx = clamp(xFor(idx) - tw / 2, padL - 6, padL + plotW - tw + 8);
+      ctx.fillText(lbl, tx, cssH - 7);
+    });
+  }
+
+  function initWidget(root) {
+    if (!root || root.dataset.ahInit === '1') return;
+    root.dataset.ahInit = '1';
+
+    var isES = root.dataset.lang === 'es';
+    var simId = root.dataset.simId || 'agent_harness_crash_test';
+    var state = {
+      complexity: 8,
+      steps: 8,
+      chassis: false,
+      steering: false,
+      brakes: false,
+      airbag: false,
+      dashboard: false
+    };
+    var interactionCount = 0;
+    var interactTimer = null;
+    var lastResult = null;
+
+    var elScoreBadge = root.querySelector('[data-ah="score-badge"]');
+    var elSuccess = root.querySelector('[data-ah="success-pct"]');
+    var elActiveNote = root.querySelector('[data-ah="active-note"]');
+    var elRisk = root.querySelector('[data-ah="risk-pct"]');
+    var elBrakeNote = root.querySelector('[data-ah="brake-note"]');
+    var elCtx = root.querySelector('[data-ah="ctx-pct"]');
+    var elCtxNote = root.querySelector('[data-ah="ctx-note"]');
+    var elRecovery = root.querySelector('[data-ah="recovery-val"]');
+    var elRecoveryNote = root.querySelector('[data-ah="recovery-note"]');
+    var elBanner = root.querySelector('[data-ah="safe-banner"]');
+    var elBannerText = root.querySelector('[data-ah="safe-text"]');
+    var elBannerDelta = root.querySelector('[data-ah="safe-delta"]');
+    var elDiagnosis = root.querySelector('[data-ah="diagnosis"]');
+    var elCanvas = root.querySelector('[data-ah="canvas"]');
+    var kpiSuccess = root.querySelector('[data-kpi="success"]');
+    var kpiRisk = root.querySelector('[data-kpi="risk"]');
+    var kpiCtx = root.querySelector('[data-kpi="context"]');
+    var kpiRec = root.querySelector('[data-kpi="recovery"]');
+    var ctaBtn = root.querySelector('[data-ah="cta-btn"]');
+
+    var outMap = {
+      complexity: root.querySelector('[data-ah="out-complexity"]'),
+      steps: root.querySelector('[data-ah="out-steps"]')
+    };
+
+    var sliders = root.querySelectorAll('.dl-sim-range');
+    var presetBtns = root.querySelectorAll('[data-preset]');
+    var subBtns = root.querySelectorAll('[data-sub]');
+
+    function syncControlsUI() {
+      sliders.forEach(function (inp) {
+        var key = inp.dataset.param;
+        if (state[key] !== undefined) inp.value = String(state[key]);
+        inp.style.setProperty('--attr-min', inp.min || '0');
+        inp.style.setProperty('--attr-max', inp.max || '100');
+        inp.style.setProperty('--control-value', inp.value);
+        var txt = key === 'complexity' ? (state[key] + ' / 10') : String(state[key]);
+        if (outMap[key]) outMap[key].textContent = txt;
+        inp.setAttribute('aria-valuetext', txt);
+      });
+      subBtns.forEach(function (btn) {
+        var k = btn.dataset.sub;
+        btn.setAttribute('aria-pressed', state[k] ? 'true' : 'false');
+      });
+    }
+
+    function setActivePreset(presetId) {
+      presetBtns.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.dataset.preset === presetId ? 'true' : 'false');
+      });
+    }
+
+    function render() {
+      var res = runAgentHarness(state);
+      lastResult = res;
+
+      elScoreBadge.textContent = res.activeCount + '/5 ' + (isES ? 'piezas activas · Zero-CDN' : 'subsystems active · Zero-CDN');
+      elSuccess.textContent = res.safeSuccessPct + (isES ? ' %' : '%');
+      elActiveNote.textContent = res.activeCount + '/5 ' + (isES ? 'controles del Harness' : 'Harness controls');
+
+      elRisk.textContent = res.incidentRiskPct + (isES ? ' %' : '%');
+      elBrakeNote.textContent = state.brakes
+        ? (isES ? 'Frenos ABS QA/Sec activos' : 'QA/Sec ABS veto active')
+        : (isES ? 'Sin veto independiente' : 'No independent veto');
+
+      elCtx.textContent = res.contextUsagePct + (isES ? ' %' : '%');
+      elCtxNote.textContent = res.rolesLoaded + '/12 ' + (isES ? 'roles cargados' : 'roles loaded');
+
+      elRecovery.textContent = res.rollbackSafe
+        ? (isES ? 'Rollback <10s' : '<10s Rollback')
+        : (isES ? 'Sin Airbag' : 'No Airbag');
+      elRecoveryNote.textContent = res.rollbackSafe
+        ? (isES ? 'Checkpoint + tope 2 fallos' : 'Checkpoint + 2-fail cap')
+        : (isES ? 'Bucle de parches manual' : 'Manual patch spiral');
+
+      kpiSuccess.setAttribute('data-tone', res.safeSuccessPct >= 80 ? 'positive' : (res.safeSuccessPct >= 45 ? 'warn' : 'danger'));
+      kpiRisk.setAttribute('data-tone', res.incidentRiskPct <= 15 ? 'positive' : (res.incidentRiskPct <= 45 ? 'warn' : 'danger'));
+      kpiCtx.setAttribute('data-tone', res.contextUsagePct <= 55 ? 'positive' : (res.contextUsagePct <= 80 ? 'warn' : 'danger'));
+      kpiRec.setAttribute('data-tone', res.rollbackSafe ? 'positive' : 'danger');
+
+      if (res.activeCount >= 4) {
+        elBanner.setAttribute('data-active', 'true');
+        elBannerText.textContent = isES
+          ? ('Harness operativo: el riesgo cae del ' + res.bareRiskPct + ' % (V12 suelto) al ' + res.incidentRiskPct + ' % con ' + res.rolesLoaded + '/12 agentes.')
+          : ('Harness engaged: incident risk drops from ' + res.bareRiskPct + '% (bare V12) to ' + res.incidentRiskPct + '% loading only ' + res.rolesLoaded + '/12 roles.');
+        elBannerDelta.textContent = (isES ? 'Riesgo evitado: -' : 'Risk cut: -') + res.riskDropPct + ' pts';
+      } else {
+        elBanner.setAttribute('data-active', 'false');
+      }
+
+      if (res.activeCount === 0) {
+        elDiagnosis.textContent = isES
+          ? 'Motor V12 sobre un palé: altísima potencia, pero deriva directa al muro de producción. Pulsa «Production Harness Completo» arriba o enciende las 5 piezas una a una.'
+          : 'Bare V12 engine on a wooden pallet: massive horsepower heading straight for the production wall. Click "Full Production Harness" above or toggle subsystems one by one.';
+      } else if (res.activeCount < 5) {
+        elDiagnosis.textContent = isES
+          ? ('Coche a medio montar (' + res.activeCount + '/5): cada pieza ausente deja un ángulo muerto en contexto, seguridad o rollback. Completa las 5 piezas para ver la trazada limpia.')
+          : ('Half-built car (' + res.activeCount + '/5): every missing subsystem leaves a blind spot in context, security, or rollback. Enable all 5 to trace the safe corridor.');
+      } else {
+        elDiagnosis.textContent = isES
+          ? 'Production Agent Harness al 100 %: la misma arquitectura de 12 agentes con veto y rollback que liberaremos en Datalaria Helix el 12 de enero.'
+          : 'Full Production Agent Harness engaged: the exact 12-agent veto & rollback architecture launching in Datalaria Helix on January 12.';
+      }
+
+      drawTrack(elCanvas, res, isES);
+    }
+
+    function scheduleInteractTelemetry(controlName) {
+      interactionCount++;
+      window.clearTimeout(interactTimer);
+      interactTimer = window.setTimeout(function () {
+        trackSimEvent('sim_interact', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          control: controlName,
+          interaction_count: interactionCount
+        });
+      }, 1500);
+    }
+
+    sliders.forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var key = inp.dataset.param;
+        state[key] = parseInt(inp.value, 10);
+        syncControlsUI();
+        render();
+        scheduleInteractTelemetry(key);
+      });
+    });
+
+    subBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.dataset.sub;
+        state[key] = !state[key];
+        setActivePreset('');
+        syncControlsUI();
+        render();
+        scheduleInteractTelemetry('toggle_' + key);
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var p = btn.dataset.preset;
+        if (p === 'bare_v12') {
+          state.chassis = false; state.steering = false; state.brakes = false; state.airbag = false; state.dashboard = false;
+        } else if (p === 'partial_prompt') {
+          state.chassis = true; state.steering = false; state.brakes = true; state.airbag = false; state.dashboard = false;
+        } else if (p === 'full_harness') {
+          state.chassis = true; state.steering = true; state.brakes = true; state.airbag = true; state.dashboard = true;
+        }
+        setActivePreset(p);
+        syncControlsUI();
+        render();
+        trackSimEvent('sim_preset', { sim_id: simId, language: isES ? 'es' : 'en', preset_id: p });
+      });
+    });
+
+    if (ctaBtn) {
+      ctaBtn.addEventListener('click', function () {
+        trackSimEvent('sim_cta_click', {
+          sim_id: simId,
+          language: isES ? 'es' : 'en',
+          target_kit: 'helix-waitlist',
+          harness_score: lastResult ? lastResult.activeCount : 0
+        });
+      });
+    }
+
+    if (typeof window.IntersectionObserver === 'function') {
+      var seen = false;
+      var io = new window.IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!seen && entry.isIntersecting) {
+            seen = true;
+            trackSimEvent('sim_view', {
+              sim_id: simId,
+              language: isES ? 'es' : 'en',
+              page_path: window.location.pathname
+            });
+            io.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+      io.observe(root);
+    }
+
+    if (typeof window.ResizeObserver === 'function' && elCanvas && elCanvas.parentElement) {
+      var ro = new window.ResizeObserver(function () {
+        if (lastResult) drawTrack(elCanvas, lastResult, isES);
+      });
+      ro.observe(elCanvas.parentElement);
+    }
+
+    var themeToggle = document.getElementById('theme-toggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', function () {
+        window.setTimeout(function () {
+          if (lastResult) drawTrack(elCanvas, lastResult, isES);
+        }, 40);
+      });
+    }
+
+    syncControlsUI();
+    render();
+  }
+
+  function bootAll() {
+    document.querySelectorAll('.dl-sim[data-sim-id="agent_harness_crash_test"]').forEach(initWidget);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootAll);
+  } else {
+    bootAll();
+  }
+})();
+</script>
+{{- end -}}

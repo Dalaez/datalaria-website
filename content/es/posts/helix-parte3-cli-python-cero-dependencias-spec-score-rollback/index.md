@@ -1,6 +1,6 @@
 ---
 title: "El Músculo Determinista: CLI helix.py en Python Puro, Evaluación SpecQualityScore (0..100) y Rollback Automático al Segundo Fallo"
-date: 2027-02-02
+date: 2027-01-14
 draft: false
 cover:
   image: "cover.png"

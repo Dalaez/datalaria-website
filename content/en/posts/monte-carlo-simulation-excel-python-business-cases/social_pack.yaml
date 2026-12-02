@@ -1,0 +1,78 @@
+en:
+  x:
+    hook: "Pitching a single 'average' NPV to your CFO is like crossing a river averaging 3 feet deep without checking for a 12-foot drop. Monte Carlo in Python + macro-free Excel:"
+    thread:
+      - "1/5 Plug averages into Excel and you get +€67,623 NPV and 21.2% IRR—easy approval. Run 10,000 realistic NumPy scenarios and you uncover a 26.1% chance of losing cash (P10: -€70,344)."
+      - "2/5 That's the Flaw of Averages: nobody nails CAPEX, Year-1 cash flow, and growth rate simultaneously. Monte Carlo swaps fixed cells for live probability distributions."
+      - "3/5 In our reproducible NumPy model (WACC=10%): median P50 sits at +€68,385 and P90 reaches +€217,502—yet 1 in 4 simulated futures ends underwater."
+      - "4/5 Best part: replicate it in Excel with zero VBA in 4 clicks using =NORM.INV(RAND(), mean, stdev) + Data Table, then cap downside by tranching CAPEX behind stage gates."
+      - "5/5 Stress-test your own CAPEX/WACC in our live 10,000-trial browser simulator + full NumPy script & zero-VBA Excel guide: https://datalaria.com/en/posts/monte-carlo-simulation-excel-python-business-cases/?utm_source=x&utm_medium=social&utm_campaign=monte_carlo_2026_12_13#monte-carlo-simulator"
+    hashtags:
+      - "BusinessCase"
+      - "MonteCarlo"
+      - "Excel"
+      - "Python"
+    web_intent_url: "https://x.com/intent/tweet?text=Pitching+a+single+%27average%27+NPV+to+your+CFO+is+like+crossing+a+river+averaging+3+feet+deep+without+checking+for+a+12-foot+drop.+Monte+Carlo+in+Python+%2B+macro-free+Excel%3A&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Fmonte-carlo-simulation-excel-python-business-cases%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dmonte_carlo_2026_12_13&hashtags=BusinessCase%2CMonteCarlo%2CExcel%2CPython"
+  linkedin:
+    text: |-
+      Have you seen a CAPEX proposal sail through committee on a single "green" NPV column, only to destroy cash six months later?
+
+      Statisticians call that the Flaw of Averages: wading across a river whose average depth is 3 feet without spotting the 12-foot drop in the middle. 👇
+
+      In our step-by-step €250k CAPEX example (10% WACC), the static spreadsheet promised +€67,623 NPV and a 21.2% IRR.
+
+      Run 10,000 coherent scenarios in Python (NumPy) and the real risk profile snaps into focus:
+
+      🔹 P90 Upside: +€217,502 (IRR 46.6%) · P50 Median: +€68,385 (IRR 21.5%).
+
+      🔹 P10 Downside: -€70,344 (IRR -2.3%)—revealing a 26.1% real probability of negative NPV.
+
+      Best of all, you need zero paid add-ins or VBA macros to mirror this in Excel tomorrow via =NORM.INV(RAND(), mean, stdev) and a Data Table.
+
+      Stress-test your own assumptions in the live 10,000-scenario browser simulator embedded in the guide (including the 1-click Stage-Gate toggle), plus NumPy script & zero-VBA Excel steps: https://datalaria.com/en/posts/monte-carlo-simulation-excel-python-business-cases/?utm_source=linkedin&utm_medium=social&utm_campaign=monte_carlo_2026_12_13#monte-carlo-simulator
+
+      Does your investment committee still sign off on single-point forecasts or already require P10/P50/P90 odds?
+    hashtags:
+      - "CorporateFinance"
+      - "BusinessCase"
+      - "MonteCarlo"
+      - "Excel"
+      - "Python"
+  newsletter:
+    standalone_dispatch: false
+    archetype: "real_case_number"
+    subject: "+€67k base NPV, yet 26.1% odds of losing cash: Monte Carlo in Excel & Python"
+    preheader: "Turn fragile point forecasts into P10/P50/P90 distributions across 10,000 NumPy runs and zero-VBA Excel."
+    hook_paragraphs:
+      - "Pitching CAPEX to a CFO with one static average NPV hides the true downside tail when costs slip or Year-1 revenue ramps slower."
+      - "In this approachable guide, we compare a static base case against 10,000 NumPy simulations and show how to build the exact same model in Excel with NORM.INV."
+    insights_60s:
+      - "10,000-run benchmark: a +€67,623 deterministic NPV conceals a -€70,344 P10 downside and 26.1% loss odds."
+      - "Zero-VBA Excel in 4 clicks: pair =NORM.INV(RAND(), mean, stdev) with a 1,000-row Data Table."
+      - "Boardroom tooling: Financial Business Case (€9), Suite 02 (€15) & Total Mega Bundle (€39)."
+    secondary_cta_label: "Get Financial Business Case Pack (€9)"
+    secondary_cta_url: "https://datalaria.com/en/posts/financial-business-case-npv-irr/?utm_source=newsletter&utm_medium=email&utm_campaign=monte_carlo_2026_12_13"
+    ps_referral_text: "Milestone D6 note: scheduled without standalone Brevo send (bundled into Dec 31 Year-End Digest D14)."
+  devto:
+    enabled: true
+    title: "Monte Carlo Simulation in Excel & Python for Business Cases (+ Live 10,000-Trial Browser Simulator)"
+    description: "Stress-test your own CAPEX/WACC/Stage-Gate assumptions in our embedded simulator and move beyond fragile NPV with NumPy & zero-VBA Excel."
+    tags:
+      - "python"
+      - "finance"
+      - "excel"
+      - "datascience"
+    canonical_url: "https://datalaria.com/en/posts/monte-carlo-simulation-excel-python-business-cases/"
+    published: true
+  coderlegion:
+    enabled: true
+    title: "Monte Carlo Simulation in Excel & Python: Beyond Deterministic NPV"
+    description: "How to simulate 10,000 CAPEX scenarios in NumPy and macro-free Excel to uncover P10/P50/P90 NPV odds."
+    tags:
+      - "python"
+      - "finance"
+      - "excel"
+      - "datascience"
+    canonical_url: "https://datalaria.com/en/posts/monte-carlo-simulation-excel-python-business-cases/"
+    published: true
+    category: 2

@@ -1,0 +1,79 @@
+en:
+  x:
+    hook: "$1B unicorn Altana AI maps half of global trade with a federated AI knowledge graph without forcing Maersk or U.S. Customs to pool private supplier data."
+    thread:
+      - "1/5 Your ERP knows your Tier-1 vendor down to the invoice—but flies blind at Tier-4. Altana AI, the $1B New York unicorn built by Panjiva veterans, solved this with a federated global supply chain graph."
+      - "2/5 Fun origin fact: 'Altana' comes from Renaissance Venice—elevated wooden rooftop terraces ('altane') built above crowded alleys so merchants could spot incoming vessels across the lagoon."
+      - "3/5 The core engineering twist: federated architecture. U.S. CBP, Maersk, and Boston Scientific never dump raw BOMs into one lake; models run inside sovereign nodes and share cryptographic proofs."
+      - "4/5 Backed by $322M+ ($200M Series C led by USIT), Altana partnered with Maersk in 2026 to deploy AI Product Passports across 12 ports handling ~70% of ocean trade—'Global Entry for Goods'."
+      - "5/5 Deep dive into Altana Atlas, funding rounds, 2026–2028 outlook, and how to run graph-based BOM risk analysis today in our free Agentic Radar Sandbox: https://datalaria.com/en/posts/altana_ai/?utm_source=x&utm_medium=social&utm_campaign=altana_ai_2026_12_05"
+    hashtags:
+      - "AltanaAI"
+      - "SupplyChain"
+      - "KnowledgeGraph"
+      - "Startups"
+    web_intent_url: "https://x.com/intent/tweet?text=%241B+unicorn+Altana+AI+maps+half+of+global+trade+with+a+federated+AI+knowledge+graph+without+forcing+Maersk+or+U.S.+Customs+to+pool+private+supplier+data.&url=https%3A%2F%2Fdatalaria.com%2Fen%2Fposts%2Faltana_ai%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Daltana_ai_2026_12_05&hashtags=AltanaAI%2CSupplyChain%2CKnowledgeGraph%2CStartups"
+  linkedin:
+    text: |-
+      A container of semiconductors lands in Rotterdam showing green across every field in your ERP.
+
+      Yet customs detains the cargo because a sanctioned Tier-4 sub-tier supplier never existed in your spreadsheets.
+
+      That $30 trillion blind spot is what turned Altana AI into a $1 billion unicorn.
+
+      With this deep dive, we expand Datalaria's Startups series to category-defining international AI leaders rebuilding the physical economy:
+
+      🔹 Venetian origin story: named after 'altane'—elevated wooden rooftops in Renaissance Venice built above narrow alleys to spot incoming trade ships.
+
+      🔹 True federated learning: U.S. CBP, Maersk, and Boston Scientific never pool raw supplier files; Altana Atlas runs inside sovereign nodes and exchanges cryptographic compliance proofs.
+
+      🔹 Product Passports in 2026: through Maersk's Gemini Cooperation, Altana is rolling out "Global Entry for Goods" across 12 strategic ports handling ~70% of global ocean trade.
+
+      🔹 From theory to your plant: how to deploy graph-based BOM risk diagnostics today in our free Agentic Radar Sandbox (obs-management) and Suite 3 Operations Control.
+
+      Read the full breakdown of Altana Atlas, $322M+ funding rounds, and 2026–2028 trade AI outlook on Datalaria: https://datalaria.com/en/posts/altana_ai/?utm_source=linkedin&utm_medium=social&utm_campaign=altana_ai_2026_12_05
+
+      How many tiers deep (Tier-1, Tier-2, or Tier-3+) does your team actually have verified supplier visibility today?
+    hashtags:
+      - "AltanaAI"
+      - "SupplyChain"
+      - "KnowledgeGraph"
+      - "ArtificialIntelligence"
+      - "Startups"
+  newsletter:
+    archetype: "real_case_number"
+    subject: "$1B to fix the Tier-4 blind spot in global supply chains"
+    preheader: "Inside Altana AI: federated knowledge graphs, Maersk & CBP Product Passports, $322M+ funding, and practical BOM risk takeaways."
+    hook_paragraphs:
+      - "Most manufacturers track Tier-1 suppliers down to the purchase order, yet fly completely blind at Tier-3 or Tier-4. With this edition we expand Datalaria's Startups series to international deep-tech leaders—starting with Altana AI, the $1B New York unicorn founded by Panjiva veterans."
+      - "We unpack its Renaissance Venice origin story, how its federated architecture lets governments and rivals collaborate without pooling raw BOMs, its $322M+ funding path, and how to bring graph-driven risk analysis to your own operations with Agentic Radar and Suite 3."
+    insights_60s:
+      - "Federated trust topology first: raw ERP and BOM files never leave customer perimeters; Altana Atlas exchanges learned signals and cryptographic compliance attestations."
+      - "Product Passports across 12 ports: the 2026 Maersk + Altana partnership introduces pre-cleared 'Global Entry for Goods' spanning ~70% of global ocean trade."
+      - "Bring the pattern to your own BOM: test multilevel component risk and IEC 62402 criticality today in our free Agentic Radar Sandbox ahead of the Dec 9 pack-obs launch."
+    secondary_cta_label: "Try Free Agentic Radar Sandbox (BOM & Risk)"
+    secondary_cta_url: "https://datalaria.com/en/apps/obs-management/?utm_source=newsletter&utm_medium=email&utm_campaign=altana_ai_2026_12_05"
+    ps_referral_text: "Know a Supply Chain Director, COO, or Procurement Lead navigating Tier-N risk and tariff shocks? Forward this case study their way."
+  devto:
+    enabled: true
+    title: "Altana AI: Inside the $1B Federated Knowledge Graph Mapping Global Supply Chains"
+    description: "Technical & strategic breakdown of Altana AI: Altana Atlas federated learning, Maersk & CBP Product Passports, $322M+ funding rounds, and BOM risk graphs."
+    tags:
+      - "ai"
+      - "supplychain"
+      - "startups"
+      - "architecture"
+    canonical_url: "https://datalaria.com/en/posts/altana_ai/"
+    published: true
+  coderlegion:
+    enabled: true
+    title: "Altana AI: Inside the $1B Federated Knowledge Graph Mapping Global Supply Chains"
+    description: "How Panjiva veterans built Altana Atlas—a federated supply chain knowledge graph powering Maersk Product Passports, U.S. CBP enforcement, and agentic trade compliance."
+    tags:
+      - "ai"
+      - "supplychain"
+      - "architecture"
+      - "startups"
+    canonical_url: "https://datalaria.com/en/posts/altana_ai/"
+    published: true
+    category: 2

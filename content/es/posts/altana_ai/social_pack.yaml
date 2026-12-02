@@ -1,0 +1,79 @@
+es:
+  x:
+    hook: "Altana AI (1.000M USD) mapea la mitad del comercio global con un grafo federado de IA sin obligar a Maersk ni a Aduanas a mezclar datos privados."
+    thread:
+      - "1/5 Tu ERP conoce a tu proveedor Tier-1, pero vuela a ciegas en Tier-4. Altana AI, unicornio neoyorquino de 1.000M USD fundado por los veteranos de Panjiva, ha levantado el mayor grafo federado del comercio global."
+      - "2/5 Dato curioso: su nombre viene de las 'altane' de la Venecia renacentista, terrazas de madera sobre los tejados para divisar barcos mercantes entrando a puerto por encima de la niebla urbana."
+      - "3/5 Su truco de ingeniería: arquitectura federada. Ni U.S. CBP ni Maersk ni Boston Scientific suben su BOM a un lago común; los modelos corren en nodos soberanos e intercambian pruebas criptográficas."
+      - "4/5 Con +322M USD captados (Serie C de 200M USD liderada por USIT), en 2026 desplegó Product Passports junto a Maersk en 12 puertos clave (~70 % del comercio marítimo): un 'Global Entry' para mercancías."
+      - "5/5 Análisis técnico completo de Altana Atlas, rondas y cómo bajar el grafo BOM a tu empresa con nuestro Sandbox Agentic Radar: https://datalaria.com/es/posts/altana_ai/?utm_source=x&utm_medium=social&utm_campaign=altana_ai_2026_12_05"
+    hashtags:
+      - "AltanaAI"
+      - "SupplyChain"
+      - "KnowledgeGraph"
+      - "Startups"
+    web_intent_url: "https://x.com/intent/tweet?text=Altana+AI+%281.000M+USD%29+mapea+la+mitad+del+comercio+global+con+un+grafo+federado+de+IA+sin+obligar+a+Maersk+ni+a+Aduanas+a+mezclar+datos+privados.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Faltana_ai%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Daltana_ai_2026_12_05&hashtags=AltanaAI%2CSupplyChain%2CKnowledgeGraph%2CStartups"
+  linkedin:
+    text: |-
+      Un contenedor de semiconductores llega a Rotterdam con todo en verde en tu ERP.
+
+      Pero queda retenido en aduanas por un subproveedor Tier-4 sancionado que jamás figuró en tus hojas de cálculo.
+
+      Ese es el problema de 30 billones de dólares que ha convertido a Altana AI en un unicornio de 1.000 millones de dólares.
+
+      Con este caso abrimos la serie de Startups de Datalaria a referentes internacionales de IA en la economía física:
+
+      🔹 El origen veneciano: su nombre nace de las «altane», las terrazas elevadas de Venecia diseñadas para ver llegar barcos por encima del laberinto urbano.
+
+      🔹 Aprendizaje federado real: ni U.S. Customs (CBP) ni Maersk ni Boston Scientific mezclan datos crudos; el grafo Altana Atlas opera en nodos soberanos e intercambia pruebas criptográficas.
+
+      🔹 Product Passports en 2026: junto a la alianza Gemini de Maersk, despliegan un «Global Entry para mercancías» en 12 puertos que mueven cerca del 70 % del comercio marítimo.
+
+      🔹 De la teoría a tu empresa: cómo aplicar grafos de riesgo BOM hoy mismo en nuestro Sandbox gratuito Agentic Radar (obs-management) y con la Suite 3 de Control Operativo.
+
+      Lee el análisis completo de arquitectura, rondas de financiación (+322M USD) y futuro de Altana AI en Datalaria: https://datalaria.com/es/posts/altana_ai/?utm_source=linkedin&utm_medium=social&utm_campaign=altana_ai_2026_12_05
+
+      ¿Hasta qué nivel de profundidad (Tier-1, Tier-2 o Tier-3+) tiene visibilidad verificada tu empresa sobre sus proveedores críticos?
+    hashtags:
+      - "AltanaAI"
+      - "SupplyChain"
+      - "KnowledgeGraph"
+      - "InteligenciaArtificial"
+      - "Startups"
+  newsletter:
+    archetype: "real_case_number"
+    subject: "1.000M USD por resolver el punto ciego Tier-4 del comercio global"
+    preheader: "Cómo Altana AI combina grafos de conocimiento, aprendizaje federado y Product Passports con Maersk y U.S. CBP sin mezclar datos privados."
+    hook_paragraphs:
+      - "Un fabricante industrial suele conocer al detalle a sus proveedores directos (Tier-1), pero opera completamente a ciegas a partir del Tier-3 o Tier-4. Con este caso inauguramos la cobertura de startups internacionales en Datalaria analizando a Altana AI, el unicornio neoyorquino fundado por los veteranos de Panjiva."
+      - "Desgranamos el origen veneciano de su nombre, su arquitectura de aprendizaje federado (donde gobiernos y rivales comparten inteligencia sin exponer su BOM), sus más de 322M USD en rondas y cómo bajar hoy mismo este enfoque de grafos de riesgo a tu operación con Agentic Radar y la Suite 3."
+    insights_60s:
+      - "Topología federada ante todo: los datos crudos de ERP y BOM nunca salen del perímetro del cliente; el grafo Altana Atlas solo intercambia señales aprendidas y verificaciones criptográficas."
+      - "Product Passports en 12 puertos clave: la alianza Maersk + Altana (2026) introduce pre-despacho digital equivalente a Global Entry sobre cerca del 70 % del comercio marítimo mundial."
+      - "De Altana a tu propia BOM: ya puedes probar el enfoque de grafo de componentes y criticidad IEC 62402 en el Sandbox gratuito de Agentic Radar antes del lanzamiento de pack-obs el 9 de diciembre."
+    secondary_cta_label: "Probar Sandbox Gratuito Agentic Radar (BOM & Riesgo)"
+    secondary_cta_url: "https://datalaria.com/es/apps/obs-management/?utm_source=newsletter&utm_medium=email&utm_campaign=altana_ai_2026_12_05"
+    ps_referral_text: "Si conoces a un Director de Operaciones, Supply Chain o Compras lidiando con disrupciones Tier-N y aranceles, reenvíale este caso de estudio."
+  devto:
+    enabled: true
+    title: "Altana AI: El Grafo Federado de 1.000M USD que Mapea las Cadenas de Suministro Globales"
+    description: "Arquitectura técnica de Altana AI: Altana Atlas, aprendizaje federado sin mezclar datos privados, Product Passports con Maersk y CBP, y grafos de riesgo BOM."
+    tags:
+      - "ai"
+      - "supplychain"
+      - "startups"
+      - "architecture"
+    canonical_url: "https://datalaria.com/es/posts/altana_ai/"
+    published: true
+  coderlegion:
+    enabled: false
+    title: "Altana AI: Grafo Federado de Conocimiento en Supply Chain"
+    description: "Análisis técnico de Altana Atlas y aprendizaje federado aplicado al comercio global."
+    tags:
+      - "ai"
+      - "supplychain"
+      - "architecture"
+      - "startups"
+    canonical_url: "https://datalaria.com/es/posts/altana_ai/"
+    published: false
+    category: 2
