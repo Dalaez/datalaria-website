@@ -232,6 +232,7 @@ jobs:
           BREVO_LIST_ID_ES: ${{ vars.BREVO_LIST_ID_ES }}
           BREVO_LIST_ID_EN: ${{ vars.BREVO_LIST_ID_EN }}
         run: |
+          git pull --rebase --autostash origin main || true
           python -m autopilot.src.wave_scheduler --process-due
           if ! git diff --quiet data/editorial/dispatch_queue.yaml data/pulse/private/distribution_ledger.json 2>/dev/null; then
             git config user.name "Datalaria Bot"
@@ -276,6 +277,7 @@ jobs:
           AUTOPILOT_WAVE: ${{ inputs.wave || 'all' }}
           AUTOPILOT_CHANNELS: ${{ inputs.channels || '' }}
         run: |
+          git pull --rebase --autostash origin main || true
           echo "🚀 Launching Autopilot for: ${{ needs.check_changes.outputs.file_path }} (wave=${AUTOPILOT_WAVE} channels=${AUTOPILOT_CHANNELS})"
           python autopilot/src/orchestrator.py "${{ needs.check_changes.outputs.file_path }}"
           if [ -f data/pulse/private/distribution_ledger.json ] && ! git diff --quiet data/pulse/private/distribution_ledger.json 2>/dev/null; then
