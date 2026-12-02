@@ -472,9 +472,9 @@ entries:
   channels:
   - devto
   scheduled_at_utc: '2026-12-02T19:30:00Z'
-  status: pending
-  executed_at_utc: null
-  notes: 'Ola 3A (T+12h): Dev.to ES con ventaja de indexación canónica'
+  status: completed
+  executed_at_utc: '2026-12-02T19:43:00Z'
+  notes: 'Ola 3A disparada manualmente: Dev.to ES con ventaja de indexación canónica'
   last_error: null
 - id: pulse-part5-2026-12-02-wave3b-en-syndication
   file_path: content/en/posts/pulse-part5-excel-kit-notion-migration-teams/index.md
