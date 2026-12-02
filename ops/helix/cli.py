@@ -135,7 +135,7 @@ def std_calculate_triage(
     surfaces: Sequence[str],
     spec_contract_change: bool = False,
     is_new_app: bool = False,
-    verification_gate: str = "python -m pytest && hugo --renderToMemory",
+    verification_gate: str = "python -m pytest; hugo --renderToMemory",
 ) -> dict[str, Any]:
     """Calcula determinísticamente la talla y selección de agentes Helix."""
     if estimated_files < 1:
@@ -235,22 +235,48 @@ def _find_repo_root(start_dir: Path | None = None) -> Path:
     return curr
 
 
+NON_AGENT_SPEC_FILES = {
+    "README.md",
+    "triage-rubric.md",
+    "triage-editorial-rubric.md",
+    "triage-mercator-rubric.md",
+    "OPPORTUNITY_BACKLOG.md",
+    "series-lifecycle-playbook.md",
+    "NEON4_HARNESS_ROADMAP.md",
+}
+
+ALL_SQUAD_DIRS = (
+    "specs/squad",
+    "specs/squad-editorial",
+    "specs/squad-mercator",
+    "specs/squad-os",
+)
+
+
 def _check_anti_bloat(squad_dir: Path) -> list[str]:
     violations: list[str] = []
     if not squad_dir.exists():
         return violations
-    for fp in squad_dir.glob("*.md"):
-        if fp.name in {"README.md", "triage-rubric.md", "OPPORTUNITY_BACKLOG.md"}:
+    for fp in sorted(squad_dir.glob("*.md")):
+        if fp.name in NON_AGENT_SPEC_FILES:
             continue
         text = fp.read_text(encoding="utf-8")
         lines = text.splitlines()
         if len(lines) > MAX_AGENT_SPEC_LINES:
-            violations.append(f"{fp.name}: {len(lines)} líneas (máximo {MAX_AGENT_SPEC_LINES})")
+            violations.append(f"{squad_dir.name}/{fp.name}: {len(lines)} líneas (máximo {MAX_AGENT_SPEC_LINES})")
         match = re.search(r"## 6\. Reglas de Fricción Real[^\n]*\n([\s\S]*?)(?=\n## |\Z)", text)
         if match:
             rules = [l for l in match.group(1).splitlines() if l.strip().startswith(("-", "*"))]
             if len(rules) > MAX_FRICTION_RULES:
-                violations.append(f"{fp.name}: {len(rules)} reglas en Sección 6 (máximo {MAX_FRICTION_RULES})")
+                violations.append(f"{squad_dir.name}/{fp.name}: {len(rules)} reglas en Sección 6 (máximo {MAX_FRICTION_RULES})")
+    return violations
+
+
+def _check_all_squads_anti_bloat(root: Path) -> list[str]:
+    """Audita anti-bloat (INV-HELIX-8) en Helix y, si existen, en Scriba, Mercator y Datalaria OS."""
+    violations: list[str] = []
+    for rel in ALL_SQUAD_DIRS:
+        violations.extend(_check_anti_bloat(root / rel))
     return violations
 
 
@@ -284,7 +310,7 @@ def cmd_status(args: argparse.Namespace) -> int:
         m_chk = re.search(r"- \*\*Último Checkpoint Verificado:\*\*\s*(.+)", text)
         if m_chk:
             last_checkpoint = m_chk.group(1).strip()
-        m_next = re.search(r"- \*\*Próximo Hito:\*\*\s*(.+)", text)
+        m_next = re.search(r"- \*\*Próximo(?:s)? Hito(?:s)?:\*\*\s*(.+)", text)
         if m_next:
             next_milestone = m_next.group(1).strip()
 
@@ -301,9 +327,8 @@ def cmd_status(args: argparse.Namespace) -> int:
                 "passed": scr["passed"],
             })
 
-    # Inspeccionar Squad
-    squad_dir = root / "specs" / "squad"
-    anti_bloat_errors = _check_anti_bloat(squad_dir)
+    # Inspeccionar Squad(s)
+    anti_bloat_errors = _check_all_squads_anti_bloat(root)
     static_leaks = _check_static_firewall(root / "static")
 
     # Tags Git
@@ -506,8 +531,8 @@ def cmd_verify(args: argparse.Namespace) -> int:
     if leaks:
         failures.extend([f"Firewall static/ violado: {l}" for l in leaks])
 
-    # 3. Anti-Bloat
-    bloat = _check_anti_bloat(root / "specs" / "squad")
+    # 3. Anti-Bloat multi-escuadrón (INV-HELIX-8)
+    bloat = _check_all_squads_anti_bloat(root)
     if bloat:
         failures.extend([f"Anti-Bloat violado: {b}" for b in bloat])
 
@@ -645,7 +670,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_triage.add_argument("--surfaces", required=True, help="Superficies separadas por coma (docs,ui,frontend,backend,...).")
     p_triage.add_argument("--spec-change", action="store_true", help="Si modifica contratos de especificación.")
     p_triage.add_argument("--new-app", action="store_true", help="Si representa una nueva aplicación.")
-    p_triage.add_argument("--gate", default="python -m pytest && hugo --renderToMemory", help="Comando del Verification Gate.")
+    p_triage.add_argument("--gate", default="python -m pytest; hugo --renderToMemory", help="Comando del Verification Gate.")
     p_triage.add_argument("--json", action="store_true", help="Salida en JSON.")
 
     # 3. new-spec

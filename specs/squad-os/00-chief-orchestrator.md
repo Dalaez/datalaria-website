@@ -45,7 +45,7 @@ Gobernar la **estrategia unificada de marca e ingresos pasivos de Datalaria** de
 - ❌ **Prohibido añadir overhead en tareas mono-dominio** que deben enrutarse directo a `01`, `E01` o `M01`.
 
 ## 6. Reglas de Fricción Real y Correcciones ([USER-FIX] / [ENV-FIX] / [RADAR-SKILL])
-- `[USER-FIX]` **Integridad Comercial de Helix (`ADR-017`/`ADR-034`):** Mantener el paquete de 12 agentes en `specs/squad/` intacto y autocontenido para su lanzamiento comercial el `2027-01-19`.
+- `[USER-FIX]` **Integridad Comercial de Helix (`ADR-017`/`ADR-034`):** Mantener el paquete de 12 agentes en `specs/squad/` intacto y autocontenido para su comercialización según `data/pulse/kits.yaml`.
 - `[USER-FIX]` **Bypass de Coste 0 (`INV-OS-1`):** No cargar `00-chief-orchestrator` ni `STRATEGY.md` en tareas rutinarias de un solo escuadrón para proteger la ventana de contexto (`INV-HELIX-8`).
-- `[USER-FIX]` **Enfoque EN-First en Ingresos:** Priorizar experimentos comerciales, distribución externa y pricing hacia audiencia anglosajona (`72.3%` de demanda GSC) manteniendo paridad bilingüe `ES ⇔ EN`.
-- `[RADAR-SKILL]` **Bus de Datos Único (`INV-PULSE-13`):** Basar toda decisión de foco en métricas verificadas de `ops/pulse/` (GA4, GSC, Social, Brevo y Lemon Squeezy sin PII), nunca en intuición subjetiva.
+- `[USER-FIX]` **Enfoque EN-First en Ingresos:** Priorizar experimentos comerciales, distribución externa y pricing hacia audiencia anglosajona (confirmada en `IMPACT_REPORT.md`) manteniendo paridad bilingüe `ES ⇔ EN`.
+- `[RADAR-SKILL]` **Bus de Datos Único (`INV-PULSE-13`):** Basar toda decisión de foco en métricas verificadas de `ops/pulse/` (GA4, GSC, Social, Brevo y Lemon Squeezy sin PII), nunca en intuición subjetiva ni cifras hardcoded.

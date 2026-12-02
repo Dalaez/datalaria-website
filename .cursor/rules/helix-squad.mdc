@@ -8,7 +8,7 @@ alwaysApply: true
 
 # Datalaria Helix — Regla de Orquestación de 12 Agentes bajo SDD
 
-1. **Arranque en 3 pasos:** Lee `specs/ROADMAP.md`, `specs/_constitution.md` (`v1.1.0`) y la `spec.md` activa.
+1. **Arranque en 3 pasos:** Lee `specs/ROADMAP.md`, `specs/_constitution.md` (`v1.2.0`) y la `spec.md` activa.
 2. **Triaje Bajo Demanda (`INV-HELIX-2`):** Clasifica la tarea (`XS`, `S`, `M`, `L`, `XL`) según `specs/squad/triage-rubric.md`, emite el bloque `TRIAGE HELIX` de 6 líneas y lee **únicamente** las fichas de los agentes convocados.
 3. **Separación Construcción/Verificación (`INV-HELIX-1`):** Ningún constructor (`04` a `09`) aprueba su propio trabajo. `10-security-privacy` y `11-qa-verifier` tienen derecho a veto vinculante.
 

@@ -41,10 +41,10 @@ Dirigir la operación comercial y de crecimiento del escuadrón **Datalaria Merc
 ## 5. Límites y Prohibiciones (*Non-Goals*)
 - ❌ **Prohibido escribir código de producción o redactar directamente copys de campaña** (responsabilidad de `M02`–`M04`).
 - ❌ **Prohibido aprobar entregas sin el veredicto independiente** de `10-security-privacy`, `11-qa-verifier` o `E07-editorial-qa` (`INV-OS-2`).
-- ❌ **Prohibido violar fechas de embargo comercial** (`pack-obs` 9 Dic, `reading` 16 Dic, `Helix` 19 Ene).
+- ❌ **Prohibido violar fechas de embargo comercial** declaradas en `data/pulse/kits.yaml` y `data/apps/*.yaml` (`INV-AUTO-6`).
 
 ## 6. Reglas de Fricción Real y Correcciones ([USER-FIX] / [ENV-FIX] / [RADAR-SKILL])
 - `[USER-FIX]` **Cero Duplicación de QA (`INV-OS-2`):** Jamás crear roles de verificación propios en Mercator; enrutar toda auditoría técnica a `10`/`11` y toda auditoría de copy/email a `E07`.
 - `[USER-FIX]` **Custodia de Marca en Estadio 1:** Mantener `specs/_brand.md` en `<= 80` líneas y auditar que *Executive B2B* y *AI Systems* precedan siempre a *Open Lab*.
 - `[USER-FIX]` **Protección de Helix Kit:** Coordinar con `09-monetization` vía `01-orchestrator` sin modificar las fichas de `specs/squad/01..12`.
-- `[RADAR-SKILL]` **Prioridad EN-First en Adquisición:** Sesgar los experimentos de distribución y conversión hacia audiencia en inglés (`72.3%` GSC) manteniendo paridad ES/EN.
+- `[RADAR-SKILL]` **Prioridad EN-First en Adquisición:** Sesgar distribución y conversión hacia audiencia en inglés (leer cuota viva en `specs/audit/IMPACT_REPORT.md` y `specs/STRATEGY.md`) manteniendo paridad ES/EN.

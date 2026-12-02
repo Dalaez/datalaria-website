@@ -269,7 +269,7 @@ def calculate_triage(
     surfaces: list[SurfaceType],
     spec_contract_change: bool = False,
     is_new_app: bool = False,
-    verification_gate: str = "python -m pytest && hugo --renderToMemory",
+    verification_gate: str = "python -m pytest; hugo --renderToMemory",
 ) -> TriageDecision:
     """Ejecuta el algoritmo determinista de triaje (SPEC-APP-HELIX §4.1 e INV-HELIX-2/3)."""
     if estimated_files < 1:
@@ -412,7 +412,7 @@ def calculate_editorial_triage(
     surfaces: list[str],
     is_pillar_series: bool = False,
     is_impact_audit: bool = False,
-    verification_gate: str = "python -m ops.pulse.build_index && hugo --renderToMemory",
+    verification_gate: str = "python -m ops.pulse.build_index; hugo --renderToMemory",
 ) -> EditorialTriageDecision:
     """Ejecuta el algoritmo determinista de triaje editorial de Datalaria Scriba."""
     if estimated_posts < 1:
@@ -564,7 +564,7 @@ def calculate_mercator_triage(
     surfaces: list[MercatorSurfaceType],
     is_pricing_model_change: bool = False,
     is_commercial_sprint: bool = False,
-    verification_gate: str = "python -m pytest ops/helix/tests ops/pulse/tests -v && hugo --renderToMemory",
+    verification_gate: str = "python -m pytest ops/helix/tests ops/pulse/tests -v; hugo --renderToMemory",
 ) -> MercatorTriageDecision:
     """Ejecuta el algoritmo determinista de triaje comercial de Datalaria Mercator (INV-OS-2)."""
     if estimated_files < 1:

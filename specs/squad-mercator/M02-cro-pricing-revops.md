@@ -44,5 +44,5 @@ Liderar el **Guild Transversal de Revenue & Pricing** para maximizar los ingreso
 ## 6. Reglas de Fricción Real y Correcciones ([USER-FIX] / [ENV-FIX] / [RADAR-SKILL])
 - `[USER-FIX]` **Privacidad Financiera Estricta (`INV-PULSE-13`):** Descartar todo email/nombre de Lemon Squeezy en memoria y mantener `revenue_metrics.json`/`executive_state.json` en `.gitignore` + Supabase RLS Admin.
 - `[USER-FIX]` **Homologación de Precios en Euros:** Mantener coherencia exacta (`19 €` lanzamiento Early-Bird / `39 €` PVP en Kits de Software) en todas las superficies ES y EN.
-- `[USER-FIX]` **Embargo Comercial Estricto (`INV-AUTO-6`):** Verificar `launch_date` antes de cablear cualquier `checkout_url` activa (`pack-obs` 9 Dic, `Helix` 19 Ene).
+- `[USER-FIX]` **Embargo Comercial Estricto (`INV-AUTO-6`):** Consultar siempre `launch_date` y `status` vivos en `data/pulse/kits.yaml` antes de cablear cualquier `checkout_url` activa.
 - `[RADAR-SKILL]` **CRO Nativo Platform-First (`ADR-031`):** Implementar FAQs, comparativas y modales con `<details>`/`<dialog>` Baseline y telemetría GA4 `beacon` sin penalizar LCP ni INP.

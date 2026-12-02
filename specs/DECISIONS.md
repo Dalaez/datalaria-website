@@ -732,4 +732,89 @@
   - Compilador `ops/helix/build_adapters.py` escala limpiamente de `58` a `60` adaptadores (`6` en Capa 0) sin alterar Helix (`26`), Scriba (`18`) ni Mercator (`10`).
   - Toda propuesta nueva puede someterse a escrutinio realista de negocio (`BOARD BRIEF`) sobre métricas netas reales antes de consumir tiempo de desarrollo.
 
+---
+
+## ADR-036: Consolidación Estratégica de Monetización Antifrágil AGI (2026–2030), Descarte de *Pay-Per-Crawl* (`0A`) y Plan Escalonado P0/P1/P2 (`Hito 9.5b`)
+- **Fecha:** 2026-11-29
+- **Estado:** Aceptado (Consolidado en `STRATEGY.md v1.2.0` y `ROADMAP.md` — Hito `9.5b`; informe completo en [`docs/strategy/datalaria_roi_agi_evaluation.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/docs/strategy/datalaria_roi_agi_evaluation.md))
+- **Contexto:**
+  1. La auditoría empírica integral cruzando todo el repositorio (`195` activos, `113` posts publicados ES/EN, `10` apps, `21` kits/suites, `~40k` LOC Python reutilizables) con GA4 (`channel_metrics.json`, `monthly_metrics.json` 14 meses) y GSC (`gsc_queries.json`: `1,597` filas) confirmó: (a) **`600` sesiones externas netas/30d** (`3,545` brutas, `76.3%` direct), `23,532` imp. GSC (`71.9%` EN, CTR `0.60%`), `23` suscriptores Brevo y `0.00 €` facturados; (b) **`27` sesiones directas desde asistentes IA** (`chatgpt.com` `13` con **`1` `begin_checkout` real / `992 s`**, `gemini.google.com` `12`, `perplexity.ai` `1` directo a `/en/resources`, `vertexaisearch` `1`) y `10+` queries conversacionales LLM en posiciones `3.0–9.8` sin disponer aún de `static/llms.txt`; y (c) activos de alta intención sin monetización (`pgvector_vs_vectordb` `1,666` imp. / `77.6 s/u`, `economia_oculta_ia` `430` imp. / pos `3.0`, `eu_ai_act` + `evaluacion_agentes_ia` `550` imp. / `0` clics, y Dev.to `8,993` vistas con `0.01%` PTR).
+  2. Paralelamente, el cierre definitivo del procesamiento de pagos en **Lemon Squeezy el `31 de marzo de 2027`** impone una migración obligatoria de Merchant of Record en Q1 2027 (`Hito 9.7b`, futuro `ADR-037`).
+- **Decisión:**
+  1. **Adopción de Opción 0B (Contenido 100 % Abierto + `llms.txt` + GEO/AIO) y Descarte de Opción 0A (*Pay-Per-Crawl* / `HTTP 402`):** A nuestra escala actual, *Pay-Per-Crawl* rendiría `0,92–8,00 €/mes` (base) destruyendo recomendaciones de LLMs que ya generan intención de compra (`0B` ofrece `37×–48×` mayor retorno). Se ejecuta el cimiento técnico GEO (`build_llms_txt.py` con guarda `INV-AUTO-6`, `static/robots.txt`, Schema `SoftwareApplication` y telemetría AI/in-app) en **`Hito 9.5c` (P0)**.
+  2. **Doble Motor Principal Antifrágil ante la AGI (2026–2030):**
+     - **Foco #1 (`Opción 2`, Score `86.4/100` — Vertical `ai_systems`):** *Datalaria Helix* + ***Production Agent Harnesses*** asíncronos (`19–39 €` Core · `79 €` Pro Harness con *circuit breakers* FinOps y contratos Pydantic/OpenAPI · `149–249 €` Team License + `helix-starter` MIT + auditor CLI `verify_agent_constitution.py`), desplegado en **`Hito 9.7` ampliado (P1)**.
+     - **Foco #2 (`Opción 4`, Score `78.6/100` — Vertical `executive_b2b`):** Evolución BYOD (`/apps/`, empezando por `OBS-Radar` PDF/XLSX sobre CSV propio + `Datalaria Apex` tras compuerta `>= 3` señales) como embudo automático hacia Licencias Equipo (`99–299 €`) y ***Deployable Architecture as a Service*** en VPC privada del cliente (`3.500–15.000 €`, **`Hito 9.8` / `9.8b`**).
+  3. **Experimento Asimétrico Controlado (`Opción 5`, Score `68.1/100`):** Inyectar afiliación B2B transparente en los `5` posts de infraestructura huérfanos + rescate PTR Dev.to en **`Hito 9.5d` (P1)** y ejecutar `1` benchmark empírico reproducible (*DevRel 2.0*, **`Hito 9.7c`**) como palanca GEO/backlinks antes de comercializar patrocinios (`>= 500–1.500 €/pieza`).
+  4. **Posposición Disciplinada con Semillas de Bajo Coste:**
+     - **Opción 1 (MCP Remoto de Pago `x402`/API Key, Score `59.0`):** Pospuesta a `Q4 2027+` por demanda orgánica nula hoy (`mcp_protocol`: `0` imp. GSC) y madurez temprana de `x402`; se publicará `1` servidor **MCP local gratuito MIT (`datalaria-obs-mcp`)** en Mes 3 (`Hito 9.8b`) como motor de distribución.
+     - **Opción 3 (Suite EU AI Act + Agent Evals, Score `59.3`):** Pospuesta a `H2 2027` (`~95 h` de construcción). En Dic (`Hito 9.5d`) se optimiza SEO/GEO de los `2` posts existentes; en **Enero 2027** se crearán las listas Brevo dedicadas (`evals`) para validar `>= 15` leads antes de construir.
+  5. **Kill Criteria y Gobernanza de Modelos:** Toda línea se audita a D+30 y D+60 según los umbrales de [`docs/strategy/datalaria_roi_agi_evaluation.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/docs/strategy/datalaria_roi_agi_evaluation.md) §7, asignando **`Gemini 4 Neon`** a estrategia/specs/SEO/GEO/lanzamientos y **`Gemini 4 Hydrogen`** a ingeniería determinista, CLI, integraciones y tests.
+- **Alternativas Descartadas:**
+  - *Activar Cloudflare Pay-Per-Crawl / TollBit en Estadio 1:* Descartada por destruir valor (`< 10 €/mes` frente a pérdida de tráfico GEO cualificado).
+  - *Construir ya un servidor MCP remoto multi-tenant de pago o la Suite EU AI Act completa en Q1 2027:* Descartada por alto coste de oportunidad (`150 h` combinadas) frente a `Helix` (`85%` construido) y `OBS-Radar`/`Apex` (`70%` construido).
+- **Consecuencias:**
+  - `specs/STRATEGY.md` evoluciona a `v1.2.0` preservando `<= 80` líneas (`INV-OS-1`), manteniendo `coste fijo 0 €/mes` (techo `<= 25–50 €/mes` solo si autofinanciado *cash-positive*) y dotando al roadmap de una secuencia atómica P0/P1/P2 alineada con la resiliencia AGI 2026–2030.
+
+---
+
+## ADR-037 (Reservado — Hito 9.7b, 2027-01-26): Sustitución de Merchant of Record (MoR) Post-Lemon Squeezy
+- **Estado:** Reservado (decisión empírica programada el `2027-01-26` tras compras reales Dic–Ene; ver `ROADMAP.md` Hito `9.7b`).
+
+---
+
+## ADR-038: Estrategia *Validate-First* de Mini-Activos Interactivos Embebidos en Artículos → App Dedicada (`Simuladores de Negocio y Técnicos`)
+- **Fecha:** 2026-11-30
+- **Estado:** Aceptado (Registrado en `STRATEGY.md v1.3.0` y `ROADMAP.md` — Piloto `Hito 9.5e` sobre `D6` Monte Carlo)
+- **Contexto:**
+  1. Los datos reales de [`IMPACT_REPORT.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/audit/IMPACT_REPORT.md) (`2026-11-30`) muestran una asimetría clara: la categoría **`Estrategia y Operaciones`** lidera el *Editorial ROI Score* (`78.5`, `36.5` vistas/post, `89.5%` cobertura comercial), pero registra solo **`18.3 s` de engagement medio**; en paralelo, Dev.to acumula `10,135` vistas nativas con apenas **`0.01%` de PTR** por falta de un imán interactivo imposible de replicar en texto estático.
+  2. Construir directamente una Web App independiente Dual-Mode en `/apps/` (`spec.md` + `design.md` + ficha + PWA + tests + mantenimiento) exige `15–40 h` de ingeniería antes de saber si ese modelo cuantitativo concreto despierta demanda real del usuario.
+  3. El artículo `D6` (*Simulación de Monte Carlo en Excel y Python para Business Cases*, `#3` del backlog con ROI `82.3`, ya redactado en ES/EN en la rama `editorial/dec-d5-d13` para el `2026-12-13`) presenta un modelo determinista compacto (`CAPEX`, `CF1`, `g`, `WACC`, `10.000` iteraciones, `P10/P50/P90`, `P(VAN < 0)`, `Stage Gate`) ideal para validar un **mini-simulador interactivo embebido** dentro del propio artículo antes de decidir construir una aplicación dedicada.
+- **Decisión:**
+  1. **Embudo de Graduación en 3 Fases (*Validate-First*):**
+     - **Fase 1 — Mini-Activo Embebido en el Artículo (`coste 2–4 h`, cuota `20 %`):** Shortcode Hugo reutilizable y autocontenido (`Zero-CDN`, `<= 15 KB` comprimido, sin frameworks externos, `100 %` cliente, modo oscuro/claro alineado con PaperMod, paridad bilingüe `ES ⇔ EN` y **paridad matemática exacta** con el código Python/Excel del post, Constitución Art. 1.3 y Art. 5). Incluye presets en 1 clic, canvas/SVG nativo de resultado inmediato (`< 16 ms`) y CTA contextual al Kit/Suite correspondiente (con datos dinámicos del resultado simulado).
+     - **Fase 2 — Telemetría de Tracción Real (`D+30` / `D+60`):** Instrumentación uniforme vía `transport_type: 'beacon'` (`extend_footer.html`) emitiendo `sim_view` (al entrar en viewport con `IntersectionObserver`), `sim_interact` (al mover sliders o recalcular, con *debounce*), `sim_preset` (cambio de escenario/Stage-Gate) y `sim_cta_click` (salto a Kit/Checkout desde el mini-activo), diferenciando además tráfico proveniente de Dev.to/LinkedIn/GEO.
+     - **Fase 3 — Compuerta de Graduación a App Dedicada (`/apps/` o *Hub de Simuladores*):** Un mini-simulador solo se promueve a App Dual-Mode independiente (con exportación PDF/Excel, BYOD CSV, deep-linking y ficha `data/apps/*.yaml`) si supera **al menos uno** de estos umbrales empíricos en `30–60` días: **`>= 100` eventos `sim_interact` externos netos**, **tasa de interacción `>= 15 %`** sobre lecturas del post, o **`>= 5` clics `sim_cta_click` / `>= 2` ventas atribuidas**. Los simuladores que no superen la compuerta permanecen como activos evergreen embebidos de coste de mantenimiento `0 €`.
+  2. **Catálogo Priorizado de Mini-Simuladores (Negocio + Técnicos):**
+     - *Piloto #1 (Negocio — `Hito 9.5e`, `13 Dic`):* **Monte Carlo CAPEX & VAN (`D6`)** → puente directo a `pack-business-case` (`9 €`), `suite-02` (`15 €`) y `mega-bundle` (`39 €`).
+     - *Candidatos Negocio (`executive_b2b`):* **Colas de Little & Kingman (`D5`, ya en rama)** → `suite-03`; **Stock de Seguridad & ROP (`pack-stock`)**; **Frontera Pareto RICE/DAR (`suite-02`)**; **Curva S EVM & PERT 3 Puntos (`suite-03`)**.
+     - *Candidatos Técnicos (`ai_systems`):* **Calculadora de Coste de Tokens, Context Bloat & ROI de Agent Harness (`D7` / `Helix`)**; **Estimador de Memoria y Latencia `pgvector` vs. Vector DB (`pgvector_vs_vectordb`)**.
+  3. **Disciplina de Foco (`70 / 20 / 10`):** El piloto `9.5e` se ejecuta exclusivamente tras proteger la ventana de lanzamiento de `pack-obs` (`9 Dic`) y nunca puede retrasar `Hito 9.6` (`9 Dic`) ni `Hito 9.7` (`Helix` `19 Ene`).
+- **Alternativas Descartadas:**
+  - *Construir directamente una App completa `/apps/montecarlo/` antes del `13 Dic`:* Descartada por alto coste de oportunidad (`20–30 h`) en plena semana de lanzamiento de `pack-obs` y riesgo de sobre-ingeniería pre-validación (`00B-board-advisor`).
+  - *Embeber Pyodide/Streamlit o librerías CDN (`Chart.js`/`Plotly`) en posts:* Descartada por penalizar LCP/INP (`> 500 KB`–`10 MB`), violar el patrón Zero-CDN y depender de terceros.
+- **Consecuencias:**
+  - Convierte artículos clave en **herramientas interactivas citables** imposibles de sustituir por un resumen LLM (reforzando GEO `0B` y el rescate PTR de Dev.to).
+  - Crea una fábrica reproducible de validación de demanda real para futuras Apps y Suites B2B con inversión acotada (`2–4 h` por mini-activo) y coste operativo `0 €/mes`.
+
+---
+
+## ADR-039: Evolución a *Datalaria Agent Harness 2.0* (Alineación con *Building Reliable AI Agents with Gemini Neon 4*, 4 Capas *Learn / Guard / Review / Score* y Plan en 3 Olas)
+- **Fecha:** 2026-12-02
+- **Estado:** Aceptado (Ola 0 implementada en Hito `9.5f`; Ola 1 en Hitos `9.6b`–`9.6c` pre-Helix Launch Week; Ola 2 en Hitos `9.7d`–`9.7e`)
+- **Contexto:**
+  1. La auditoría arquitectónica de los 4 sistemas agénticos de Datalaria (**Datalaria OS**, **Helix**, **Scriba/Autopilot** y **Mercator**) frente al playbook oficial de Google *Building Reliable AI Agents with Gemini Neon 4* (20 secciones; `Agent system = Model + Tools + State + Control flow + Guardrails + Evals`) arrojó una madurez inicial de `6,8 / 10`: alta excelencia en determinismo ("Cerebro vs. Músculo", `ADR-024`) y control anti-bloat de fichas (`47–59` líneas vs. tope `85`), pero **7 brechas estructurales claras**:
+     - **Context Bloat en Arranque (Layer 1):** [`specs/ROADMAP.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/ROADMAP.md) alcanzó **`299,8 KB` (`701` líneas)**, [`specs/DECISIONS.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/DECISIONS.md) **`118,8 KB`** y [`AGENTS.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/AGENTS.md) **`21,1 KB`**, penalizando cada sesión desde el paso 1 de arranque.
+     - **Revisión en el Mismo Contexto (*Same-Context Roleplay*, Layer 3):** `10-security-privacy`, `11-qa-verifier`, `E07-editorial-qa` y `00B-board-advisor` operaban con frecuencia dentro de la misma ventana conversacional del constructor, sin aislamiento real de contexto ni contrato JSON estructurado (§15).
+     - **Controles de Aplicación & Anti-Gaming (Layer 2 / CI):** Ausencia de un workflow CI de gobernanza (`governance.yml`), ausencia de bloqueo anti-gaming de tests/linters (`guard-diff`), `ops/helix/cli.py` limitando anti-bloat solo a `specs/squad/` con `&&` incompatible en PowerShell 5.1, y ausencia de `idempotency_key` *pre-flight* en herramientas de escritura de `autopilot/src/`.
+     - **Evals & Observabilidad (Layer 4):** Cobertura `0 %` de evaluaciones de trayectoria/adversarias (`evals/`), vulnerabilidad de gaming en `score_spec_markdown()` y ausencia de trazas JSONL estructuradas (12 eventos §12) y telemetría de tasa de fallback LLM en `autopilot/src/brain.py`.
+     - **Memoria Semántica & Hechos Efímeros:** Fechas y cifras transitorias incrustadas en fichas de agentes (`M01`–`M03`, `00`) y falta de `provenance`/`TTL` en aprendizajes §6, más solapes de escritura entre roles de los 3 escuadrones.
+  2. La ventana comercial crítica (`pack-obs` Día D el `9 Dic 2026` y **Helix Launch Week** `12–16 Ene 2027`) exige cero distracción pre-`9 Dic` (`00B-board-advisor`: anti-over-engineering pre-venta) y maximizar el doble retorno empaquetando las capacidades de Harness en **Helix Starter (MIT)** y **Helix Pro Harness (`79 €`)**.
+- **Decisión:**
+  1. **Ejecución Disciplinada en 3 Olas (`Hitos 9.5f`, `9.6b`, `9.6c`, `9.7d`, `9.7e`):**
+     - **Ola 0 (`Hito 9.5f`, `2 Dic`, `Gemini 4 Neon`):** Particionado de memoria caliente vs. fría (`ROADMAP.md` caliente `~32 KB < 45 KB` + archivo histórico [`specs/archive/ROADMAP_ARCHIVE_F0_F8.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/archive/ROADMAP_ARCHIVE_F0_F8.md), índice compacto [`specs/DECISIONS_INDEX.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/DECISIONS_INDEX.md), compactación de `AGENTS.md`), correcciones en `ops/helix/{cli,models,build_adapters}.py` (anti-bloat multi-escuadrón, eliminación de `&&` en defaults, `v1.2.0`), desacoplo de hechos efímeros en `M01`–`M03`/`00`, baja de `.github/workflows/debug_twitter.yml` y playbook de prompts en [`specs/squad-os/NEON4_HARNESS_ROADMAP.md`](file:///c:/Users/dalae/OneDrive/Emprendiendo/datalaria/specs/squad-os/NEON4_HARNESS_ROADMAP.md).
+     - **Ola 1A (`Hito 9.6b`, `15–20 Dic`, `Gemini 4 Neon` → `Gemini 4 Hydrogen`):** Revisor independiente en contexto limpio (`ReviewerVerdict` JSON §15 vía subagente aislado para `10`/`11`/`E07`/`00B`), contrato Pydantic `HandoffPacket`, *Single-Writer Ownership Matrix* inter-escuadrón, `helix triage --squad`, CI `.github/workflows/governance.yml` y gate anti-gaming `helix guard-diff`.
+     - **Ola 1B (`Hito 9.6c`, `21–30 Dic`, `Gemini 4 Hydrogen`):** Suite `evals/` v1 (25+ casos dorados y adversarios: triaje, `TRG-SEC`, embargo, PII, calibración *known-good/known-bad* de `SpecQualityScore` endurecido) y `ops/helix/tracing.py` (JSONL 12 eventos §12 sin secretos, coste `0 €`), empaquetables en `Hito 9.7` (*Helix Starter MIT* + *Pro Harness `79 €`*).
+     - **Ola 2A (`Hito 9.7d`, `Feb 2027`, `Gemini 4 Hydrogen`):** Hardening de runtime Scriba (`autopilot/src/brain.py` con `GEMINI_MODEL` env, `response_schema` Pydantic v2, timeout y métrica `fallback_rate`; `idempotency_key` *pre-flight* + persistencia incremental por canal en `SocialMediaManager`/`NewsletterManager`; suite `evals/scriba_autopilot/` con mocks).
+     - **Ola 2B (`Hito 9.7e`, `Feb–Mar 2027`, `Gemini 4 Neon` + `Gemini 4 Hydrogen`):** Nodo de política determinista comercial (`ops/pulse/check_commercial_guards.py` con lock Brevo `E05`/`M03`, coherencia de precios y embargos), skills progresivas para Scriba y Mercator (`.agents/skills/{scriba-editorial-ops,mercator-growth-ops}/`), y `specs/squad-os/lessons_ledger.yaml` (`provenance`, `confidence`, `expires_at`) con flujo obligatorio *Incidente → Regresión*.
+  2. **Invariantes Preservadas (`INV-OS-2` / `ADR-024`):** Los 12 agentes de `specs/squad/01..12` permanecen 100 % intactos para su comercialización; se rechaza introducir frameworks pesados (LangGraph/CrewAI/ADK runtime) o bases vectoriales innecesarias para memoria de reglas en Estadio 1; Mercator mantiene cero duplicación de QA.
+- **Alternativas Descartadas:**
+  - *Reescribir los 3 escuadrones sobre un motor de grafos pesado en runtime:* Descartada por infringir `ADR-024`, `INV-HELIX-5` (0 dependencias) y la propia §2 del playbook de Google (*"When not to use a graph"*).
+  - *Ejecutar toda la Ola 1 antes del 9 Dic:* Descartada por `00B-board-advisor` al poner en riesgo el foco de ejecución del Día D de `pack-obs` (`Hito 9.6`).
+- **Consecuencias:**
+  - Ahorro inmediato de `~89 %` en bytes cargados en el paso 1 de arranque (`ROADMAP.md` `299,8 KB` → `~32 KB < 45 KB`, 1 lectura íntegra) a coste `0 €`.
+  - Eleva el valor comercial tangible de **Datalaria Helix** en la *Helix Launch Week* (`12–16 Ene 2027`) al convertir los patrones de producción de Google Neon 4 en código verificable y vendible.
+
+
+
 

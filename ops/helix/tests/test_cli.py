@@ -212,3 +212,18 @@ def test_no_cli_parity_guide_and_helix_py_in_core_kit() -> None:
         namelist = zf.namelist()
         assert "helix.py" in namelist
         assert any("NO_CLI_PARITY_GUIDE.md" in n for n in namelist)
+
+
+def test_adr039_cli_powershell_safe_gate_and_multi_squad_anti_bloat(tmp_path: Path) -> None:
+    """ADR-039 (Ola 0): Default gate sin '&&' (PowerShell 5.1) y anti-bloat multi-escuadrón."""
+    res = std_calculate_triage("9.5f-test", 1, ["docs"])
+    assert "&&" not in res["verification_gate"]
+
+    # Crear ficha mercator con > 85 líneas en tmp_path y verificar que helix verify la detecta
+    merc_dir = tmp_path / "specs" / "squad-mercator"
+    merc_dir.mkdir(parents=True)
+    bloated = merc_dir / "M99-bloated.md"
+    bloated.write_text("\n".join([f"line {i}" for i in range(95)]), encoding="utf-8")
+
+    ret = main(["verify", "--root", str(tmp_path)])
+    assert ret == 1

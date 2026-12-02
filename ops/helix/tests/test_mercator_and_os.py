@@ -194,3 +194,27 @@ def test_no_mercator_or_os_artifacts_leaked_into_static() -> None:
         if p.is_file() and ("mercator" in p.name.lower() or "squad-os" in p.as_posix().lower())
     ]
     assert not leaked, f"Artefactos prohibidos en static/: {leaked}"
+
+
+def test_adr039_ola0_context_hygiene_and_neon4_roadmap() -> None:
+    """ADR-039 (Hito 9.5f): ROADMAP caliente <= 45 KB, archivo histórico, DECISIONS_INDEX, playbook y sin debug_twitter."""
+    roadmap = Path("specs/ROADMAP.md")
+    assert roadmap.exists()
+    assert roadmap.stat().st_size <= 45_000, (
+        f"ROADMAP.md supera el presupuesto caliente de 45 KB ({roadmap.stat().st_size} bytes)."
+    )
+
+    assert Path("specs/archive/ROADMAP_ARCHIVE_F0_F8.md").exists()
+    decisions_index = Path("specs/DECISIONS_INDEX.md")
+    assert decisions_index.exists()
+    idx_txt = decisions_index.read_text(encoding="utf-8")
+    assert "ADR-039" in idx_txt
+
+    playbook = Path("specs/squad-os/NEON4_HARNESS_ROADMAP.md")
+    assert playbook.exists()
+    pb_txt = playbook.read_text(encoding="utf-8")
+    assert "Gemini 4 Neon" in pb_txt
+    assert "Gemini 4 Hydrogen" in pb_txt
+    assert "9.6b" in pb_txt and "9.6c" in pb_txt and "9.7d" in pb_txt and "9.7e" in pb_txt
+
+    assert not Path(".github/workflows/debug_twitter.yml").exists()
