@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-01T20:41:26.876552+00:00",
+  "generated_at": "2026-12-02T07:03:19.559772+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-01T20:41:26.876552+00:00",
+      "last_synced_at": "2026-12-02T07:03:19.559772+00:00",
       "articles_count": 222,
       "matched_assets_count": 110,
-      "total_views": 10965,
+      "total_views": 11095,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
@@ -90,7 +90,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 1760,
+          "views": 1880,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -234,7 +234,7 @@
           "slug": "from-front-matter-to-index-pydantic-v2-esen-parity-and-github-actions-1bh0",
           "url": "https://dev.to/datalaria/from-front-matter-to-index-pydantic-v2-esen-parity-and-github-actions-1bh0",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part2-pydantic-indexer-bilingual-parity-ci/",
-          "views": 10,
+          "views": 20,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -4012,10 +4012,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-01T20:41:26.876552+00:00",
+      "last_synced_at": "2026-12-02T07:03:19.559772+00:00",
       "articles_count": 5,
       "matched_assets_count": 5,
-      "total_views": 244,
+      "total_views": 266,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4057,7 +4057,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 54,
+          "views": 56,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4073,7 +4073,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 43,
+          "views": 44,
           "reactions": 0,
           "comments": 1,
           "reading_time_min": 0,
@@ -4089,7 +4089,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36886",
           "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-          "views": 31,
+          "views": 50,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4711,9 +4711,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 1800,
+        "views": 1920,
         "views_es": 40,
-        "views_en": 1760,
+        "views_en": 1880,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5573,9 +5573,9 @@
         ]
       },
       "coderlegion": {
-        "views": 31,
+        "views": 50,
         "views_es": 0,
-        "views_en": 31,
+        "views_en": 50,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5661,9 +5661,9 @@
     },
     "pulse-part2": {
       "devto": {
-        "views": 10,
+        "views": 20,
         "views_es": 0,
-        "views_en": 10,
+        "views_en": 20,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5727,9 +5727,9 @@
         ]
       },
       "coderlegion": {
-        "views": 43,
+        "views": 44,
         "views_es": 0,
-        "views_en": 43,
+        "views_en": 44,
         "reactions": 0,
         "comments": 1,
         "articles_count": 1,
@@ -5903,9 +5903,9 @@
         ]
       },
       "coderlegion": {
-        "views": 54,
+        "views": 56,
         "views_es": 0,
-        "views_en": 54,
+        "views_en": 56,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
