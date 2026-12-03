@@ -1,6 +1,6 @@
 # Datalaria — Extended Technical Index (llms-full.txt)
 
-> Deterministic technical catalog of published Executive B2B and AI Systems assets (apps, decision kits, and bilingual EN/ES engineering articles). Generated: 2026-12-02.
+> Deterministic technical catalog of published Executive B2B and AI Systems assets (apps, decision kits, and bilingual EN/ES engineering articles). Generated: 2026-12-03.
 
 - Canonical Portal EN: https://datalaria.com/en/
 - Canonical Portal ES: https://datalaria.com/es/
@@ -21,6 +21,7 @@
 
 ## 2. Executive B2B — Decision Kits & Suites
 
+- **[Total Mega Bundle: All 3 Executive Suites](https://datalaria.com/en/resources/#mega-bundle)** (`mega-bundle`, `v1.0.0`, `39 €`): Full and unlimited access to all 3 Business Model Suites by Datalaria (13 individual packs). Deliverables: Excel .xlsx + PPTX + PDF Guide. ES: https://datalaria.com/es/recursos/#mega-bundle | Guide (EN): https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/
 - **[Suite 1: MBA Strategy](https://datalaria.com/en/resources/#suite-01)** (`suite-01`, `v1.0.0`, `19 €`): Complete collection of 5 strategic decision models: Quantitative SWOT, Porter 5 Forces, PESTEL, BCG and McKinsey / GE. Deliverables: Excel .xlsx + PPTX + PDF Guide. ES: https://datalaria.com/es/recursos/#suite-01 | Guide (EN): https://datalaria.com/en/posts/corporate-strategy-mba-quantitative-framework/
 - **[Suite 2: Decisions & Prioritization](https://datalaria.com/en/resources/#suite-02)** (`suite-02`, `v1.0.0`, `15 €`): Collection of 3 frameworks for prioritization and financial justification: DAR Matrix, RICE/ICE and Financial Business Case. Deliverables: Excel .xlsx + PPTX + PDF Guide. ES: https://datalaria.com/es/recursos/#suite-02
 - **[Suite 3: Operations Control](https://datalaria.com/en/resources/#suite-03)** (`suite-03`, `v1.0.0`, `22 €`): Collection of 5 quantitative PMBOK and industrial models: RACI Matrix, FMEA, PERT Estimation, EVM and Safety Stock. Deliverables: Excel .xlsx + PPTX + PDF Guide. ES: https://datalaria.com/es/recursos/#suite-03 | Guide (EN): https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/
@@ -40,6 +41,7 @@
 
 ## 3. Executive B2B — Engineering & Operations Articles
 
+- **[Executive Decision Packs: The Quantitative Framework for Boardroom Decision-Making](https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/)** [2026-12-03 (27 min)]: From quantitative modeling to Board of Directors approval. Master guide on the 3-layer architecture, the 13 executive tools, and Tier-1 boardroom governance. (ES: https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/ | Tags: Executive Decision Packs, Mega Bundle, Comité de Dirección, C-Level, Pirámide de Minto, Modelos Cuantitativos)
 - **[Quantitative Operational Control & PMBOK: The 5-Pillar Executive Framework for COOs and PMOs](https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/)** [2026-11-30 (41 min)]: From team governance and risk mitigation to project financials and supply chain buffers. How to integrate RACI Matrix, FMEA, 3-Point PERT, EVM S-Curve, and Safety Stock into a unified operational engine. (ES: https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/ | Tags: Control Operativo, PMBOK, Matriz RACI, AMFE, FMEA, Estimación PERT)
 - **[Safety Stock & Reorder Point (ROP) Calculator: Boardroom-Grade Inventory & Working Capital Optimization](https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/)** [2026-11-26 (32 min)]: Quantitative and methodological guide to inventory optimization (APICS / ASCM / MIT CTL & IEC 62402 standards): eradicating naive 3-week rules of thumb, component lifecycle management (PCN, PDN, LTB, EOL), multivariate… (ES: https://datalaria.com/es/posts/calculadora-stock-seguridad-rop/ | Tags: Stock de Seguridad, Punto de Pedido, ROP, Safety Stock, EOQ, Wilson)
 - **[Earned Value Management (EVM) Dashboard: S-Curve & C-Level EAC Forecasting](https://datalaria.com/en/posts/earned-value-management-evm-dashboard/)** [2026-11-23 (21 min)]: Quantitative guide to Earned Value Management (EVM / EIA-748): overcoming the accounting trap, the 10 core EVM concepts, 27 EVMS guidelines, Hybrid Agile-EVM per PMBOK, S-Curves, and EAC/TCPI forecasting. (ES: https://datalaria.com/es/posts/cuadro-mando-evm-valor-ganado/ | Tags: Valor Ganado, EVM, ANSI/EIA-748, Curva S, CPI, SPI)

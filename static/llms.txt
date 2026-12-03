@@ -1,6 +1,6 @@
 # Datalaria
 
-> Quantitative decision engineering, supply chain risk engines, and production-ready AI systems (EN-first with ES parity, zero hype). Catalog snapshot: 2026-12-02.
+> Quantitative decision engineering, supply chain risk engines, and production-ready AI systems (EN-first with ES parity, zero hype). Catalog snapshot: 2026-12-03.
 
 - Portal (EN): https://datalaria.com/en/
 - Portal (ES): https://datalaria.com/es/
@@ -11,6 +11,7 @@
 ## Executive B2B (Operations, Supply Chain & Decision Engineering)
 
 - [Agentic Radar (v2.0.0)](https://datalaria.com/en/apps/obs-management/): AI-powered Executive Dashboard for 24/7 supply chain risk mitigation. | Live Sandbox: https://datalaria.com/apps/obs-management/
+- [Total Mega Bundle: All 3 Executive Suites (39 €)](https://datalaria.com/en/resources/#mega-bundle): Full and unlimited access to all 3 Business Model Suites by Datalaria (13 individual packs).
 - [Suite 1: MBA Strategy (19 €)](https://datalaria.com/en/resources/#suite-01): Complete collection of 5 strategic decision models: Quantitative SWOT, Porter 5 Forces, PESTEL, BCG and McKinsey / GE.
 - [Suite 2: Decisions & Prioritization (15 €)](https://datalaria.com/en/resources/#suite-02): Collection of 3 frameworks for prioritization and financial justification: DAR Matrix, RICE/ICE and Financial Business Case.
 - [Suite 3: Operations Control (22 €)](https://datalaria.com/en/resources/#suite-03): Collection of 5 quantitative PMBOK and industrial models: RACI Matrix, FMEA, PERT Estimation, EVM and Safety Stock.

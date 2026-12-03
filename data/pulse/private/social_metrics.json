@@ -1,17 +1,35 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-02T18:25:42.196455+00:00",
+  "generated_at": "2026-12-03T01:51:32.309598+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-02T18:25:42.196455+00:00",
-      "articles_count": 222,
-      "matched_assets_count": 110,
-      "total_views": 11325,
+      "last_synced_at": "2026-12-03T01:51:32.309598+00:00",
+      "articles_count": 223,
+      "matched_assets_count": 111,
+      "total_views": 11415,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
+        {
+          "external_id": "5170505",
+          "title": "Gestión Editorial para Equipos SEO y Marketing: de Notion a Excel en 5 Minutos",
+          "slug": "gestion-editorial-para-equipos-seo-y-marketing-de-notion-a-excel-en-5-minutos-4ld5",
+          "url": "https://dev.to/datalaria/gestion-editorial-para-equipos-seo-y-marketing-de-notion-a-excel-en-5-minutos-4ld5",
+          "canonical_url": "https://datalaria.com/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos/",
+          "views": 10,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 16,
+          "published_at": "2026-12-02T21:04:51.972Z",
+          "platform": "devto",
+          "asset_id": "pulse-part5",
+          "matched_slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
+          "lang": "es"
+        },
         {
           "external_id": "5160336",
           "title": "Quantitative Operational Control & PMBOK: The 5-Pillar Framework for COOs",
@@ -90,7 +108,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 2110,
+          "views": 2190,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -4012,10 +4030,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-02T18:25:42.196455+00:00",
+      "last_synced_at": "2026-12-03T01:51:32.309598+00:00",
       "articles_count": 5,
       "matched_assets_count": 5,
-      "total_views": 286,
+      "total_views": 295,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4025,7 +4043,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/35848",
           "canonical_url": "https://datalaria.com/en/posts/earned-value-management-evm-dashboard/",
-          "views": 51,
+          "views": 53,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4041,7 +4059,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36135",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 65,
+          "views": 67,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4057,7 +4075,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 57,
+          "views": 60,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4073,7 +4091,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 49,
+          "views": 50,
           "reactions": 0,
           "comments": 1,
           "reading_time_min": 0,
@@ -4089,7 +4107,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36886",
           "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-          "views": 64,
+          "views": 65,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4677,9 +4695,9 @@
         ]
       },
       "coderlegion": {
-        "views": 51,
+        "views": 53,
         "views_es": 0,
-        "views_en": 51,
+        "views_en": 53,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -4711,9 +4729,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 2150,
+        "views": 2230,
         "views_es": 40,
-        "views_en": 2110,
+        "views_en": 2190,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5573,9 +5591,9 @@
         ]
       },
       "coderlegion": {
-        "views": 64,
+        "views": 65,
         "views_es": 0,
-        "views_en": 64,
+        "views_en": 65,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5695,9 +5713,9 @@
         ]
       },
       "coderlegion": {
-        "views": 65,
+        "views": 67,
         "views_es": 0,
-        "views_en": 65,
+        "views_en": 67,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5727,9 +5745,9 @@
         ]
       },
       "coderlegion": {
-        "views": 49,
+        "views": 50,
         "views_es": 0,
-        "views_en": 49,
+        "views_en": 50,
         "reactions": 0,
         "comments": 1,
         "articles_count": 1,
@@ -5738,6 +5756,22 @@
         ],
         "urls": [
           "https://coderlegion.com/posts/36696"
+        ]
+      }
+    },
+    "pulse-part5": {
+      "devto": {
+        "views": 10,
+        "views_es": 10,
+        "views_en": 0,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "5170505"
+        ],
+        "urls": [
+          "https://dev.to/datalaria/gestion-editorial-para-equipos-seo-y-marketing-de-notion-a-excel-en-5-minutos-4ld5"
         ]
       }
     },
@@ -5903,9 +5937,9 @@
         ]
       },
       "coderlegion": {
-        "views": 57,
+        "views": 60,
         "views_es": 0,
-        "views_en": 57,
+        "views_en": 60,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
