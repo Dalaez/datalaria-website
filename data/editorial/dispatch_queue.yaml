@@ -488,3 +488,39 @@ entries:
   executed_at_utc: '2026-12-03T04:36:30Z'
   notes: 'Ola 3B disparada manualmente: Dev.to EN + CoderLegion EN'
   last_error: null
+- id: executive-packs-2026-12-03-wave2-en-native
+  file_path: content/en/posts/executive-decision-packs-quantitative-framework/index.md
+  lang: en
+  wave: 2_en_native
+  channels:
+  - linkedin
+  - x
+  - newsletter
+  scheduled_at_utc: '2026-12-03T13:20:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 2 (T+7h · Apertura USA): EN Native Social'
+  last_error: null
+- id: executive-packs-2026-12-03-wave3a-es-devto
+  file_path: content/es/posts/executive-decision-packs-framework-cuantitativo/index.md
+  lang: es
+  wave: 3a_es_syndication
+  channels:
+  - devto
+  scheduled_at_utc: '2026-12-03T18:20:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 3A (T+12h): Dev.to ES con ventaja de indexación canónica'
+  last_error: null
+- id: executive-packs-2026-12-03-wave3b-en-syndication
+  file_path: content/en/posts/executive-decision-packs-quantitative-framework/index.md
+  lang: en
+  wave: 3b_en_syndication
+  channels:
+  - devto
+  - coderlegion
+  scheduled_at_utc: '2026-12-04T04:20:00Z'
+  status: pending
+  executed_at_utc: null
+  notes: 'Ola 3B (T+22h Día +1): Dev.to EN + CoderLegion EN'
+  last_error: null
