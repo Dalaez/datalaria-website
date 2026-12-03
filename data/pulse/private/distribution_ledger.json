@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-03T04:42:01Z",
+  "updated_at": "2026-12-03T05:02:22Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2422,6 +2422,16 @@
       "external_url": null,
       "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
       "published_at_utc": "2026-12-03T04:42:01Z"
+    },
+    {
+      "asset_id": "executive-decision-packs-framework",
+      "slug": "executive-decision-packs-framework-cuantitativo",
+      "lang": "es",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7534119819110023169",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534119819110023169/",
+      "canonical_url": "https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/",
+      "published_at_utc": "2026-12-03T05:02:22Z"
     }
   ]
 }
