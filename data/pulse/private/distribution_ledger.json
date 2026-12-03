@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-03T05:02:22Z",
+  "updated_at": "2026-12-03T18:41:18Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2432,6 +2432,26 @@
       "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534119819110023169/",
       "canonical_url": "https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/",
       "published_at_utc": "2026-12-03T05:02:22Z"
+    },
+    {
+      "asset_id": "executive-decision-packs-framework",
+      "slug": "executive-decision-packs-quantitative-framework",
+      "lang": "en",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7534325897013809152",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534325897013809152/",
+      "canonical_url": "https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/",
+      "published_at_utc": "2026-12-03T18:41:15Z"
+    },
+    {
+      "asset_id": "executive-decision-packs-framework",
+      "slug": "executive-decision-packs-framework-cuantitativo",
+      "lang": "es",
+      "channel": "devto",
+      "external_id": "5178093",
+      "external_url": "https://dev.to/datalaria/executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg",
+      "canonical_url": "https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/",
+      "published_at_utc": "2026-12-03T18:41:18Z"
     }
   ]
 }
