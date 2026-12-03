@@ -484,7 +484,7 @@ entries:
   - devto
   - coderlegion
   scheduled_at_utc: '2026-12-03T05:30:00Z'
-  status: pending
-  executed_at_utc: null
-  notes: 'Ola 3B (T+22h Día +1): Dev.to EN + CoderLegion EN'
+  status: completed
+  executed_at_utc: '2026-12-03T04:36:30Z'
+  notes: 'Ola 3B disparada manualmente: Dev.to EN + CoderLegion EN'
   last_error: null
