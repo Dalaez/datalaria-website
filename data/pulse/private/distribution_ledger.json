@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-03T18:41:18Z",
+  "updated_at": "2026-12-04T04:00:59Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2405,23 +2405,23 @@
     },
     {
       "asset_id": "pulse-part5",
-      "slug": "pulse-part5-excel-kit-notion-migration-teams",
+      "slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
       "lang": "en",
       "channel": "devto",
       "external_id": "5172494",
       "external_url": "https://dev.to/datalaria/content-ops-for-seo-and-marketing-teams-from-notion-to-excel-in-5-minutes-3hh0",
       "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
-      "published_at_utc": "2026-12-03T04:42:00Z"
+      "published_at_utc": "2026-12-03T04:41:59.930Z"
     },
     {
       "asset_id": "pulse-part5",
-      "slug": "pulse-part5-excel-kit-notion-migration-teams",
+      "slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
       "lang": "en",
       "channel": "coderlegion",
       "external_id": "37029",
-      "external_url": null,
+      "external_url": "https://coderlegion.com/posts/37029",
       "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
-      "published_at_utc": "2026-12-03T04:42:01Z"
+      "published_at_utc": "2026-12-03T04:42:00Z"
     },
     {
       "asset_id": "executive-decision-packs-framework",
@@ -2451,7 +2451,7 @@
       "external_id": "5178093",
       "external_url": "https://dev.to/datalaria/executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg",
       "canonical_url": "https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/",
-      "published_at_utc": "2026-12-03T18:41:18Z"
+      "published_at_utc": "2026-12-03T18:41:18.491Z"
     }
   ]
 }

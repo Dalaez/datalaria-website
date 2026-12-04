@@ -1,6 +1,6 @@
 # Datalaria — Extended Technical Index (llms-full.txt)
 
-> Deterministic technical catalog of published Executive B2B and AI Systems assets (apps, decision kits, and bilingual EN/ES engineering articles). Generated: 2026-12-03.
+> Deterministic technical catalog of published Executive B2B and AI Systems assets (apps, decision kits, and bilingual EN/ES engineering articles). Generated: 2026-12-04.
 
 - Canonical Portal EN: https://datalaria.com/en/
 - Canonical Portal ES: https://datalaria.com/es/

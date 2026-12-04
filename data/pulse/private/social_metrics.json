@@ -1,17 +1,53 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-03T01:51:32.309598+00:00",
+  "generated_at": "2026-12-04T04:00:58.969775+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-03T01:51:32.309598+00:00",
-      "articles_count": 223,
-      "matched_assets_count": 111,
-      "total_views": 11415,
+      "last_synced_at": "2026-12-04T04:00:58.969775+00:00",
+      "articles_count": 225,
+      "matched_assets_count": 112,
+      "total_views": 11575,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
+        {
+          "external_id": "5178093",
+          "title": "Executive Decision Packs: Arquitectura Cuantitativa en 3 Capas para el Board",
+          "slug": "executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg",
+          "url": "https://dev.to/datalaria/executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg",
+          "canonical_url": "https://datalaria.com/es/posts/executive-decision-packs-framework-cuantitativo/",
+          "views": 0,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 24,
+          "published_at": "2026-12-03T18:41:18.491Z",
+          "platform": "devto",
+          "asset_id": "executive-decision-packs-framework",
+          "matched_slug": "executive-decision-packs-framework-cuantitativo",
+          "lang": "es"
+        },
+        {
+          "external_id": "5172494",
+          "title": "Content Ops for SEO and Marketing Teams: From Notion to Excel in 5 Minutes",
+          "slug": "content-ops-for-seo-and-marketing-teams-from-notion-to-excel-in-5-minutes-3hh0",
+          "url": "https://dev.to/datalaria/content-ops-for-seo-and-marketing-teams-from-notion-to-excel-in-5-minutes-3hh0",
+          "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
+          "views": 0,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 14,
+          "published_at": "2026-12-03T04:41:59.930Z",
+          "platform": "devto",
+          "asset_id": "pulse-part5",
+          "matched_slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
+          "lang": "en"
+        },
         {
           "external_id": "5170505",
           "title": "Gestión Editorial para Equipos SEO y Marketing: de Notion a Excel en 5 Minutos",
@@ -90,7 +126,7 @@
           "slug": "google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "url": "https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
-          "views": 50,
+          "views": 60,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -108,7 +144,7 @@
           "slug": "edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "url": "https://dev.to/datalaria/edsger-dijkstra-formal-verification-the-cafe-algorithm-and-the-veto-on-vibe-coding-3pjc",
           "canonical_url": "https://datalaria.com/en/posts/edsger_dijkstra/",
-          "views": 2190,
+          "views": 2260,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -180,7 +216,7 @@
           "slug": "executive-table-kanban-board-and-monthly-calendar-in-react-19-over-static-data-g29",
           "url": "https://dev.to/datalaria/executive-table-kanban-board-and-monthly-calendar-in-react-19-over-static-data-g29",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 10,
+          "views": 20,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -2718,7 +2754,7 @@
           "slug": "sop-engineering-iii-the-end-of-excel-linear-programming-for-supply-planning-20do",
           "url": "https://dev.to/datalaria/sop-engineering-iii-the-end-of-excel-linear-programming-for-supply-planning-20do",
           "canonical_url": "https://datalaria.com/en/posts/sop-engineering-part3-optimization/",
-          "views": 68,
+          "views": 78,
           "reactions": 3,
           "positive_reactions": 3,
           "public_reactions": 3,
@@ -3276,7 +3312,7 @@
           "slug": "graphext-la-startup-espanola-que-invirtio-7-anos-en-crear-el-formula-1-del-analisis-de-datos-267",
           "url": "https://dev.to/datalaria/graphext-la-startup-espanola-que-invirtio-7-anos-en-crear-el-formula-1-del-analisis-de-datos-267",
           "canonical_url": "https://datalaria.com/es/posts/graphext/",
-          "views": 157,
+          "views": 217,
           "reactions": 1,
           "positive_reactions": 1,
           "public_reactions": 1,
@@ -4030,10 +4066,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-03T01:51:32.309598+00:00",
-      "articles_count": 5,
-      "matched_assets_count": 5,
-      "total_views": 295,
+      "last_synced_at": "2026-12-04T04:00:58.969775+00:00",
+      "articles_count": 6,
+      "matched_assets_count": 6,
+      "total_views": 346,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4043,7 +4079,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/35848",
           "canonical_url": "https://datalaria.com/en/posts/earned-value-management-evm-dashboard/",
-          "views": 53,
+          "views": 54,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4059,7 +4095,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36135",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part3-react-dashboard-table-kanban-calendar/",
-          "views": 67,
+          "views": 68,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4075,7 +4111,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36267",
           "canonical_url": "https://datalaria.com/en/posts/safety-stock-reorder-point-calculator/",
-          "views": 60,
+          "views": 61,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4091,7 +4127,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 50,
+          "views": 53,
           "reactions": 0,
           "comments": 1,
           "reading_time_min": 0,
@@ -4107,7 +4143,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36886",
           "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-          "views": 65,
+          "views": 67,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4115,6 +4151,22 @@
           "platform": "coderlegion",
           "asset_id": "operational-control-pmbok-quantitative-framework",
           "matched_slug": "control-operativo-pmbok-framework-cuantitativo",
+          "lang": "en"
+        },
+        {
+          "external_id": "37029",
+          "title": "Content Ops for SEO and Marketing Teams: From Notion to Excel in 5 Minutes",
+          "slug": "",
+          "url": "https://coderlegion.com/posts/37029",
+          "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
+          "views": 43,
+          "reactions": 0,
+          "comments": 0,
+          "reading_time_min": 0,
+          "published_at": "2026-12-03T04:42:00Z",
+          "platform": "coderlegion",
+          "asset_id": "pulse-part5",
+          "matched_slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
           "lang": "en"
         }
       ]
@@ -4695,9 +4747,9 @@
         ]
       },
       "coderlegion": {
-        "views": 53,
+        "views": 54,
         "views_es": 0,
-        "views_en": 53,
+        "views_en": 54,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -4729,9 +4781,9 @@
     },
     "edsger_dijkstra": {
       "devto": {
-        "views": 2230,
+        "views": 2300,
         "views_es": 40,
-        "views_en": 2190,
+        "views_en": 2260,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -4796,6 +4848,22 @@
         "urls": [
           "https://dev.to/datalaria/ex-machina-the-physical-turing-test-theory-of-mind-and-the-emotional-jailbreak-of-ai-415h",
           "https://dev.to/datalaria/ex-machina-el-test-de-turing-fisico-la-teoria-de-la-mente-y-el-jailbreak-emocional-de-la-ia-4enl"
+        ]
+      }
+    },
+    "executive-decision-packs-framework": {
+      "devto": {
+        "views": 0,
+        "views_es": 0,
+        "views_en": 0,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "5178093"
+        ],
+        "urls": [
+          "https://dev.to/datalaria/executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg"
         ]
       }
     },
@@ -4909,8 +4977,8 @@
     },
     "graphext": {
       "devto": {
-        "views": 185,
-        "views_es": 157,
+        "views": 245,
+        "views_es": 217,
         "views_en": 28,
         "reactions": 2,
         "comments": 1,
@@ -5591,9 +5659,9 @@
         ]
       },
       "coderlegion": {
-        "views": 65,
+        "views": 67,
         "views_es": 0,
-        "views_en": 65,
+        "views_en": 67,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5697,9 +5765,9 @@
     },
     "pulse-part3": {
       "devto": {
-        "views": 20,
+        "views": 30,
         "views_es": 10,
-        "views_en": 10,
+        "views_en": 20,
         "reactions": 0,
         "comments": 0,
         "articles_count": 2,
@@ -5713,9 +5781,9 @@
         ]
       },
       "coderlegion": {
-        "views": 67,
+        "views": 68,
         "views_es": 0,
-        "views_en": 67,
+        "views_en": 68,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5729,8 +5797,8 @@
     },
     "pulse-part4": {
       "devto": {
-        "views": 60,
-        "views_es": 50,
+        "views": 70,
+        "views_es": 60,
         "views_en": 10,
         "reactions": 0,
         "comments": 0,
@@ -5745,9 +5813,9 @@
         ]
       },
       "coderlegion": {
-        "views": 50,
+        "views": 53,
         "views_es": 0,
-        "views_en": 50,
+        "views_en": 53,
         "reactions": 0,
         "comments": 1,
         "articles_count": 1,
@@ -5766,12 +5834,28 @@
         "views_en": 0,
         "reactions": 0,
         "comments": 0,
-        "articles_count": 1,
+        "articles_count": 2,
         "external_ids": [
+          "5172494",
           "5170505"
         ],
         "urls": [
+          "https://dev.to/datalaria/content-ops-for-seo-and-marketing-teams-from-notion-to-excel-in-5-minutes-3hh0",
           "https://dev.to/datalaria/gestion-editorial-para-equipos-seo-y-marketing-de-notion-a-excel-en-5-minutos-4ld5"
+        ]
+      },
+      "coderlegion": {
+        "views": 43,
+        "views_es": 0,
+        "views_en": 43,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "37029"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/37029"
         ]
       }
     },
@@ -5937,9 +6021,9 @@
         ]
       },
       "coderlegion": {
-        "views": 60,
+        "views": 61,
         "views_es": 0,
-        "views_en": 60,
+        "views_en": 61,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -6007,9 +6091,9 @@
     },
     "sop-ingenieria-parte3-optimizacion": {
       "devto": {
-        "views": 123,
+        "views": 133,
         "views_es": 55,
-        "views_en": 68,
+        "views_en": 78,
         "reactions": 5,
         "comments": 0,
         "articles_count": 2,

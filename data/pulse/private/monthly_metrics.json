@@ -112,7 +112,9 @@
   {
     "year_month": "202612",
     "month": "2026-12",
-    "views": 222,
-    "users": 188
+    "views": 422,
+    "users": 362,
+    "gsc_clicks": 6,
+    "gsc_impressions": 1843
   }
 ]
