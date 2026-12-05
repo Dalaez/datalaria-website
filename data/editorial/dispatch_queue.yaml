@@ -533,9 +533,9 @@ entries:
   - x
   - newsletter
   scheduled_at_utc: '2026-12-05T15:25:00Z'
-  status: pending
-  executed_at_utc: null
-  notes: 'Ola 2 (T+7h · Apertura USA): EN Native Social'
+  status: completed
+  executed_at_utc: '2026-12-05T13:42:49Z'
+  notes: 'Ola 2 disparada en vivo (Run 47526356615): LinkedIn EN urn:li:share:7534975566031032320 + Brevo EN Campaña 211 + X Web Intent 0 EUR'
   last_error: null
 - id: altana-ai-2026-12-05-wave3a-es-devto
   file_path: content/es/posts/altana_ai/index.md
