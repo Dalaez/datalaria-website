@@ -1,6 +1,6 @@
 es:
   x:
-    hook: "Altana AI (1.000M USD) mapea la mitad del comercio global con un grafo federado de IA sin obligar a Maersk ni a Aduanas a mezclar datos privados."
+    hook: "🌐 Altana AI (1.000M USD) mapea la mitad del comercio global con un grafo federado de IA sin mezclar datos privados con Maersk ni Aduanas. 🚢🤖"
     thread:
       - "1/5 Tu ERP conoce a tu proveedor Tier-1, pero vuela a ciegas en Tier-4. Altana AI, unicornio neoyorquino de 1.000M USD fundado por los veteranos de Panjiva, ha levantado el mayor grafo federado del comercio global."
       - "2/5 Dato curioso: su nombre viene de las 'altane' de la Venecia renacentista, terrazas de madera sobre los tejados para divisar barcos mercantes entrando a puerto por encima de la niebla urbana."
@@ -12,7 +12,7 @@ es:
       - "SupplyChain"
       - "KnowledgeGraph"
       - "Startups"
-    web_intent_url: "https://x.com/intent/tweet?text=Altana+AI+%281.000M+USD%29+mapea+la+mitad+del+comercio+global+con+un+grafo+federado+de+IA+sin+obligar+a+Maersk+ni+a+Aduanas+a+mezclar+datos+privados.&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Faltana_ai%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Daltana_ai_2026_12_05&hashtags=AltanaAI%2CSupplyChain%2CKnowledgeGraph%2CStartups"
+    web_intent_url: "https://x.com/intent/tweet?text=%F0%9F%8C%90+Altana+AI+%281.000M+USD%29+mapea+la+mitad+del+comercio+global+con+un+grafo+federado+de+IA+sin+mezclar+datos+privados+con+Maersk+ni+Aduanas.+%F0%9F%9A%A2%F0%9F%A4%96&url=https%3A%2F%2Fdatalaria.com%2Fes%2Fposts%2Faltana_ai%2F%3Futm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Daltana_ai_2026_12_05&hashtags=AltanaAI%2CSupplyChain%2CKnowledgeGraph%2CStartups"
   linkedin:
     text: |-
       Un contenedor de semiconductores llega a Rotterdam con todo en verde en tu ERP.

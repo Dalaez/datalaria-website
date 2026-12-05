@@ -61,24 +61,22 @@ A escala operativa, Altana Atlas sintetiza **miles de millones de registros púb
 {{< mermaid image="altana_federated_graph.png" alt="Arquitectura del grafo federado Altana Atlas: fuentes públicas, capa federada con soberanía de datos, resolución de entidades Tier-1 a Tier-N y agentes IA de pasaportes de producto" >}}
 flowchart TD
     subgraph EXT["1. FUENTES PUBLICAS Y COMERCIALES"]
-        direction LR
-        D1["Aduanas y Manifiestos\n+1.000M de envios"]
-        D2["Registros Corporativos\n+500M de empresas"]
-        D3["Sanciones y Normativa\nUFLPA, CBAM y Aranceles"]
+        D1["Aduanas y Manifiestos<br/>+1.000M de envios"]
+        D2["Registros Corporativos<br/>+500M de empresas"]
+        D3["Sanciones y Normativa<br/>UFLPA, CBAM y Aranceles"]
     end
 
     subgraph FED["2. CAPA FEDERADA CON SOBERANIA DE DATOS"]
-        direction LR
-        F1["Nodos Privados de Clientes\nERP, BOM y Proveedores"] --> F2["Aprendizaje Federado\nDatos crudos nunca se mezclan"]
+        F1["Nodos Privados de Clientes<br/>ERP, BOM y Proveedores"] --> F2["Aprendizaje Federado<br/>Datos crudos nunca se mezclan"]
     end
 
-    EXT --> KG["3. ALTANA ATLAS\nGrafo de Conocimiento Global · Resolucion Tier-1 a Tier-N"]
+    EXT --> KG["3. ALTANA ATLAS<br/>Grafo de Conocimiento Global - Resolucion Tier-1 a Tier-N"]
     FED -->|"Senales cifradas y pruebas criptograficas"| KG
 
     KG --> AG["4. AGENTES IA DE CADENA DE VALOR"]
-    AG --> O1["Product Passports\nPre-despacho Maersk y CBP"]
-    AG --> O2["Simulador de Aranceles\nClasificacion HS y Origen"]
-    AG --> O3["Alertas de Riesgo Tier-N\nCuellos de botella y EOL"]
+    AG --> O1["Product Passports<br/>Pre-despacho Maersk y CBP"]
+    AG --> O2["Simulador de Aranceles<br/>Clasificacion HS y Origen"]
+    AG --> O3["Alertas de Riesgo Tier-N<br/>Cuellos de botella y EOL"]
 
     style EXT fill:#0F172A,stroke:#3B82F6,stroke-width:2px,color:#FFFFFF
     style FED fill:#0F172A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
@@ -174,14 +172,14 @@ El viento de cola estructural detrás de Altana es difícil de exagerar, pero ta
 
 ## 7. Comparativa Estratégica: Altana AI en el Radar de Startups de Datalaria
 
-| Startup / Empresa | Origen / Sede | Año | Dominio Tecnológico Clave | Modelo de Negocio | Escala / Hito Destacado |
-| :--- | :---: | :---: | :--- | :--- | :--- |
-| **Altana AI** | **EE. UU. (Nueva York)** | **2019** | **Grafo federado de conocimiento (Altana Atlas), Product Passports y agentes arancelarios** | **B2B & GovTech Enterprise AI** | **Unicornio (1.000M USD, Serie C 200M USD); alianza Maersk Gemini y U.S. CBP** |
-| **HappyRobot** | EE. UU. / España | 2022 | Agentes de voz IA (<500ms) para logística y fletes | B2B Enterprise Voice AI | Unicornio (1.200M USD); DHL, Uber Freight y Schneider |
-| **Magnific AI** | España (Murcia/Málaga) | 2023 | Difusión latente por teselas y alucinación controlada | B2C/B2B GenAI SaaS | Bootstrapped (2 fundadores); adquirida por Freepik (>230M USD ARR) |
-| **Nextail** | España (Madrid) | 2014 | IA prescriptiva para inventarios y operaciones retail | B2B Supply Chain SaaS | Despliegue en retailers de más de 30 países |
-| **RavenPack** | España / EE. UU. | 2003 | NLP financiero, taxonomía de eventos y grafos de mercado | B2B Data SaaS | Referente en Wall Street; alianza Financial Times Group |
-| **Clarity AI** | España / EE. UU. | 2017 | Scoring ESG y analítica de sostenibilidad con ML | B2B SaaS Fintech/ESG | Cobertura de +70.000 empresas; alianza con BlackRock |
+| Startup / Empresa | Origen / Sede | Año | Sector / Industria | Dominio Tecnológico Clave | Modelo de Negocio | Escala / Hito Destacado |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Altana AI** | **EE. UU. (Nueva York)** | **2019** | **Supply Chain y Comercio Global** | **Grafo federado de conocimiento (Altana Atlas), Product Passports y agentes arancelarios** | **B2B & GovTech Enterprise AI** | **Unicornio (1.000M USD, Serie C 200M USD); alianza Maersk Gemini y U.S. CBP** |
+| **HappyRobot** | EE. UU. / España | 2022 | Logística y Transporte de Fletes | Agentes de voz IA (<500ms) para logística y fletes | B2B Enterprise Voice AI | Unicornio (1.200M USD); DHL, Uber Freight y Schneider |
+| **Magnific AI** | España (Murcia/Málaga) | 2023 | Diseño, Imagen y Media Generativa | Difusión latente por teselas y alucinación controlada | B2C/B2B GenAI SaaS | Bootstrapped (2 fundadores); adquirida por Freepik (>230M USD ARR) |
+| **Nextail** | España (Madrid) | 2014 | Retail y Moda | IA prescriptiva para inventarios y operaciones retail | B2B Supply Chain SaaS | Despliegue en retailers de más de 30 países |
+| **RavenPack** | España / EE. UU. | 2003 | Finanzas, Banca y Mercados (FinTech) | NLP financiero, taxonomía de eventos y grafos de mercado | B2B Data SaaS | Referente en Wall Street; alianza Financial Times Group |
+| **Clarity AI** | España / EE. UU. | 2017 | Sostenibilidad y Finanzas ESG | Scoring ESG y analítica de sostenibilidad con ML | B2B SaaS Fintech/ESG | Cobertura de +70.000 empresas; alianza con BlackRock |
 
 ---
 

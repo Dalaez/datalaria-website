@@ -15,7 +15,7 @@ cover:
 weight: 10
 authorAvatar: datalaria-logo.png
 social_text: "A $1B unicorn mapping half of global trade via a federated AI knowledge graph without pooling private data. Inside Altana AI's tech, Maersk & CBP alliances, and $300M+ funding 🌐🤖🚢 #AltanaAI #SupplyChain #KnowledgeGraph #Startups #AI"
-description: "Inside $1B unicorn Altana AI: federated supply chain knowledge graph (Altana Atlas), Maersk & CBP Product Passports, $300M+ funding rounds, and trade AI."
+description: "Inside 1B USD unicorn Altana AI: federated supply chain knowledge graph (Altana Atlas), Maersk & CBP Product Passports, 300M+ USD funding rounds, and trade AI."
 summary: "A modern manufacturer usually knows its direct Tier-1 suppliers down to the invoice, yet flies completely blind beyond Tier-3 or Tier-4. Altana AI, the New York unicorn valued at $1 billion and founded by Panjiva veterans, solves this structural blindness through Altana Atlas—a dynamic federated knowledge graph connecting over 500 million companies and billions of shipments without forcing enterprises or governments to expose their private supplier lists."
 ---
 
@@ -61,24 +61,22 @@ At production scale, Altana Atlas synthesizes **billions of public, commercial, 
 {{< mermaid image="altana_federated_graph.png" alt="Altana Atlas federated knowledge graph architecture: public sources, sovereign federated layer, Tier-1 to Tier-N entity resolution, and AI Product Passports" >}}
 flowchart TD
     subgraph EXT["1. PUBLIC AND COMMERCIAL SOURCES"]
-        direction LR
-        D1["Customs and Manifests\n1B+ global shipments"]
-        D2["Corporate Registries\n500M+ legal entities"]
-        D3["Sanctions and Trade Rules\nUFLPA, CBAM, Tariffs"]
+        D1["Customs and Manifests<br/>1B+ global shipments"]
+        D2["Corporate Registries<br/>500M+ legal entities"]
+        D3["Sanctions and Trade Rules<br/>UFLPA, CBAM, Tariffs"]
     end
 
     subgraph FED["2. SOVEREIGN FEDERATED DATA LAYER"]
-        direction LR
-        F1["Private Enterprise Nodes\nERP, BOM and Suppliers"] --> F2["Federated Learning\nRaw data never leaves node"]
+        F1["Private Enterprise Nodes<br/>ERP, BOM and Suppliers"] --> F2["Federated Learning<br/>Raw data never leaves node"]
     end
 
-    EXT --> KG["3. ALTANA ATLAS\nGlobal Knowledge Graph · Tier-1 to Tier-N Resolution"]
+    EXT --> KG["3. ALTANA ATLAS<br/>Global Knowledge Graph - Tier-1 to Tier-N Resolution"]
     FED -->|"Encrypted signals and cryptographic proofs"| KG
 
     KG --> AG["4. VALUE CHAIN AI AGENTS"]
-    AG --> O1["Product Passports\nMaersk and CBP Pre-Clearance"]
-    AG --> O2["Tariff Scenario Engine\nHS Codes and Origin Rules"]
-    AG --> O3["Tier-N Risk Alerts\nChokepoints and EOL Shocks"]
+    AG --> O1["Product Passports<br/>Maersk and CBP Pre-Clearance"]
+    AG --> O2["Tariff Scenario Engine<br/>HS Codes and Origin Rules"]
+    AG --> O3["Tier-N Risk Alerts<br/>Chokepoints and EOL Shocks"]
 
     style EXT fill:#0F172A,stroke:#3B82F6,stroke-width:2px,color:#FFFFFF
     style FED fill:#0F172A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
@@ -122,9 +120,9 @@ Altana's capitalization trajectory reflects institutional conviction in AI syste
 
 | Round | Date | Capital Raised | Valuation | Lead & Key Investors | Core Operational Milestone |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **Seed & Series A** | 2019 – 2021 | ~$22M *(Series A ~$15M)* | — | Amity Ventures, Schematic Ventures, Bloomberg Beta | Core entity resolution engine and initial **Altana Atlas** build-out. |
-| **Series B** | Oct 2022 | **$100M** | ~$400M–$500M | **Activate Capital** (lead), GV (Google Ventures), March Capital, Salesforce Ventures | Expansion of federated architecture across global enterprises and public agencies. |
-| **Series C** | Jul 2024 | **$200M** | **$1B (Unicorn)** | **U.S. Innovative Technology Fund — USIT** (Thomas Tull, lead), Salesforce Ventures, Generation Investment Management, March Capital, GV, Activate Capital | Defining the *Value Chain Management System* (VCMS) category and scaling global *Product Passports*. |
+| **Seed & Series A** | 2019 – 2021 | ~22M USD *(Series A ~15M USD)* | — | Amity Ventures, Schematic Ventures, Bloomberg Beta | Core entity resolution engine and initial **Altana Atlas** build-out. |
+| **Series B** | Oct 2022 | **100M USD** | ~400M–500M USD | **Activate Capital** (lead), GV (Google Ventures), March Capital, Salesforce Ventures | Expansion of federated architecture across global enterprises and public agencies. |
+| **Series C** | Jul 2024 | **200M USD** | **1B USD (Unicorn)** | **U.S. Innovative Technology Fund — USIT** (Thomas Tull, lead), Salesforce Ventures, Generation Investment Management, March Capital, GV, Activate Capital | Defining the *Value Chain Management System* (VCMS) category and scaling global *Product Passports*. |
 
 Look closely at the cap table: it unites U.S. defense and critical-tech capital (**USIT**, founded by Thomas Tull), hyperscale enterprise ecosystems (**GV / Google Ventures**, **Salesforce Ventures**), and sustainability leadership (**Generation Investment Management**, co-founded by Al Gore). Altana sits squarely at the convergence of **geopolitics, climate compliance (CBAM), and operational resilience**.
 
@@ -174,14 +172,14 @@ Altana's structural tailwinds are formidable, yet scaling a global trade operati
 
 ## 7. Strategic Comparison: Altana AI in Datalaria's Startup Radar
 
-| Startup / Company | Origin / HQ | Year | Core Technological Focus | Business Model | Scale / Key Milestone |
-| :--- | :---: | :---: | :--- | :--- | :--- |
-| **Altana AI** | **USA (New York)** | **2019** | **Federated Knowledge Graph (Altana Atlas), Product Passports & trade AI agents** | **B2B & GovTech Enterprise AI** | **$1B Unicorn ($200M Series C); Maersk Gemini & U.S. CBP alliances** |
-| **HappyRobot** | USA / Spain | 2022 | Sub-500ms Voice AI agents for freight & logistics operations | B2B Enterprise Voice AI | $1.2B Unicorn; DHL, Uber Freight & Schneider |
-| **Magnific AI** | Spain (Murcia/Málaga) | 2023 | Tiled latent diffusion & controlled creative hallucination | B2C/B2B GenAI SaaS | Bootstrapped (2 founders); acquired by Freepik ($230M+ ARR) |
-| **Nextail** | Spain (Madrid) | 2014 | Prescriptive AI for retail inventory & merchandising | B2B Supply Chain SaaS | Deployed across retailers in 30+ countries |
-| **RavenPack** | Spain / USA | 2003 | Financial NLP, event taxonomy & market knowledge graphs | B2B Data SaaS | Wall Street benchmark; Financial Times Group partnership |
-| **Clarity AI** | Spain / USA | 2017 | Probabilistic ML ESG scoring & sustainability analytics | B2B SaaS Fintech/ESG | 70,000+ companies covered; BlackRock partnership |
+| Startup / Company | Origin / HQ | Year | Sector / Industry | Core Technological Focus | Business Model | Scale / Key Milestone |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Altana AI** | **USA (New York)** | **2019** | **Supply Chain & Global Trade** | **Federated Knowledge Graph (Altana Atlas), Product Passports & trade AI agents** | **B2B & GovTech Enterprise AI** | **1B USD Unicorn (200M USD Series C); Maersk Gemini & U.S. CBP alliances** |
+| **HappyRobot** | USA / Spain | 2022 | Logistics & Freight Operations | Sub-500ms Voice AI agents for freight & logistics operations | B2B Enterprise Voice AI | 1.2B USD Unicorn; DHL, Uber Freight & Schneider |
+| **Magnific AI** | Spain (Murcia/Málaga) | 2023 | Generative Imaging & Creative Media | Tiled latent diffusion & controlled creative hallucination | B2C/B2B GenAI SaaS | Bootstrapped (2 founders); acquired by Freepik (230M+ USD ARR) |
+| **Nextail** | Spain (Madrid) | 2014 | Retail & Fashion Merchandising | Prescriptive AI for retail inventory & merchandising | B2B Supply Chain SaaS | Deployed across retailers in 30+ countries |
+| **RavenPack** | Spain / USA | 2003 | Finance, Banking & Capital Markets | Financial NLP, event taxonomy & market knowledge graphs | B2B Data SaaS | Wall Street benchmark; Financial Times Group partnership |
+| **Clarity AI** | Spain / USA | 2017 | Sustainability & ESG Finance | Probabilistic ML ESG scoring & sustainability analytics | B2B SaaS Fintech/ESG | 70,000+ companies covered; BlackRock partnership |
 
 ---
 
@@ -190,7 +188,7 @@ Altana's structural tailwinds are formidable, yet scaling a global trade operati
 * **What is Altana AI?** Founded in 2019 in New York by Panjiva veterans Evan Smith, Peter Swartz, and Raphael Tehranian, Altana Technologies operates **Altana Atlas**, a dynamic federated knowledge graph mapping global supply chains.
 * **Where does the name "Altana" come from?** It references *altane*—elevated wooden rooftop terraces in Renaissance Venice built above crowded alleys to provide panoramic views of incoming merchant ships.
 * **How does Altana preserve commercial privacy?** Through a **federated data architecture**: raw enterprise and government data remains inside each participant's sovereign perimeter, exchanging only learned signals and cryptographically verified compliance proofs (*Product Passports*).
-* **How much funding has Altana raised?** Over **$322 million** in total capital, including a $100M Series B (2022) and a **$200M Series C in July 2024** led by USIT that valued the company at **$1 billion (unicorn)**.
+* **How much funding has Altana raised?** Over **322 million USD** in total capital, including a 100M USD Series B (2022) and a **200M USD Series C in July 2024** led by USIT that valued the company at **1 billion USD (unicorn)**.
 * **Who uses Altana in 2026?** Flagship partners and customers include **Maersk** (*Product Passports* across the Gemini Cooperation), **U.S. Customs and Border Protection (CBP)**, the **UK Department for Business and Trade**, **Boston Scientific**, and **L.L.Bean**.
 
 ---
