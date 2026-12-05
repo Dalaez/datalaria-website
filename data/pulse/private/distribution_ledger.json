@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-05T08:27:50Z",
+  "updated_at": "2026-12-05T09:06:17Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2472,6 +2472,16 @@
       "external_url": "https://coderlegion.com/posts/37186",
       "canonical_url": "https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/",
       "published_at_utc": "2026-12-04T07:05:59Z"
+    },
+    {
+      "asset_id": "altana_ai",
+      "slug": "altana_ai",
+      "lang": "es",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7534905979616792577",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534905979616792577/",
+      "canonical_url": "https://datalaria.com/es/posts/altana_ai/",
+      "published_at_utc": "2026-12-05T09:06:17Z"
     }
   ]
 }
