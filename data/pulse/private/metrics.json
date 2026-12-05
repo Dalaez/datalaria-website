@@ -35,11 +35,11 @@
     ]
   },
   "altana_ai": {
-    "ga4_views_30d": 23,
-    "ga4_users_30d": 1,
-    "ga4_engagement_sec": 72.0,
-    "ga4_views_es_30d": 23,
-    "ga4_views_en_30d": 0,
+    "ga4_views_30d": 37,
+    "ga4_users_30d": 3,
+    "ga4_engagement_sec": 156.0,
+    "ga4_views_es_30d": 27,
+    "ga4_views_en_30d": 10,
     "ga4_views_prev_30d": 0,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 0,
@@ -2593,11 +2593,11 @@
     ]
   },
   "eu_ai_act": {
-    "ga4_views_30d": 5,
-    "ga4_users_30d": 5,
+    "ga4_views_30d": 6,
+    "ga4_users_30d": 6,
     "ga4_engagement_sec": 12.0,
     "ga4_views_es_30d": 3,
-    "ga4_views_en_30d": 2,
+    "ga4_views_en_30d": 3,
     "ga4_views_prev_30d": 4,
     "gsc_clicks_30d": 0,
     "gsc_impressions_30d": 303,
@@ -3249,11 +3249,11 @@
     ]
   },
   "happyrobot": {
-    "ga4_views_30d": 22,
-    "ga4_users_30d": 19,
+    "ga4_views_30d": 23,
+    "ga4_users_30d": 20,
     "ga4_engagement_sec": 794.0,
     "ga4_views_es_30d": 4,
-    "ga4_views_en_30d": 18,
+    "ga4_views_en_30d": 19,
     "ga4_views_prev_30d": 18,
     "gsc_clicks_30d": 5,
     "gsc_impressions_30d": 1327,
@@ -4158,11 +4158,11 @@
     ]
   },
   "prompt_injection": {
-    "ga4_views_30d": 18,
-    "ga4_users_30d": 16,
+    "ga4_views_30d": 19,
+    "ga4_users_30d": 17,
     "ga4_engagement_sec": 26.0,
     "ga4_views_es_30d": 6,
-    "ga4_views_en_30d": 12,
+    "ga4_views_en_30d": 13,
     "ga4_views_prev_30d": 18,
     "gsc_clicks_30d": 1,
     "gsc_impressions_30d": 105,

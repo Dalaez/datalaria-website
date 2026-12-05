@@ -1,12 +1,12 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-05T08:27:50.919506Z",
+  "generated_at": "2026-12-05T11:40:12.400914Z",
   "visibility": "private",
   "total_published_posts": 117,
   "total_scheduled_posts": 14,
-  "total_30d_post_views": 2251,
+  "total_30d_post_views": 2268,
   "median_post_views": 10.0,
-  "p75_post_views": 23.0,
+  "p75_post_views": 24.0,
   "monthly_growth_yoy_pct": 3236.7,
   "total_30d_gsc_clicks": 159,
   "total_30d_gsc_impressions": 30268,
@@ -16,7 +16,7 @@
   "gsc_brand_impressions_30d": 698,
   "avg_gsc_ctr_pct": 0.53,
   "avg_gsc_position": 12.6,
-  "en_views_share_pct": 51.0,
+  "en_views_share_pct": 51.2,
   "en_gsc_impressions_share_pct": 72.6,
   "category_performance": [
     {
@@ -54,25 +54,25 @@
     {
       "category": "Startups",
       "published_posts": 15,
-      "total_views_30d": 235,
-      "avg_views_per_post": 15.7,
-      "total_users_30d": 192,
-      "avg_engagement_sec": 37.7,
+      "total_views_30d": 250,
+      "avg_views_per_post": 16.7,
+      "total_users_30d": 195,
+      "avg_engagement_sec": 37.5,
       "monetized_posts": 7,
       "monetization_coverage_pct": 46.7,
-      "editorial_roi_score": 55.0,
+      "editorial_roi_score": 56.1,
       "social_traction_score": 19.2,
       "total_gsc_impressions_30d": 5956,
       "total_gsc_clicks_30d": 45,
       "avg_gsc_ctr_pct": 0.76,
-      "en_traffic_share_pct": 67.2
+      "en_traffic_share_pct": 67.6
     },
     {
       "category": "IA, Ingeniería y Proyectos",
       "published_posts": 56,
-      "total_views_30d": 834,
+      "total_views_30d": 836,
       "avg_views_per_post": 14.9,
-      "total_users_30d": 460,
+      "total_users_30d": 462,
       "avg_engagement_sec": 18.1,
       "monetized_posts": 31,
       "monetization_coverage_pct": 55.4,
@@ -81,7 +81,7 @@
       "total_gsc_impressions_30d": 6579,
       "total_gsc_clicks_30d": 28,
       "avg_gsc_ctr_pct": 0.43,
-      "en_traffic_share_pct": 50.2
+      "en_traffic_share_pct": 50.4
     },
     {
       "category": "Cultura Tech y Media",
@@ -170,9 +170,9 @@
       "title_es": "HappyRobot: Cómo los Agentes de Voz Autónomos Conquistaron la Logística Global",
       "title_en": "HappyRobot: How Autonomous Voice Agents Conquered Global Logistics",
       "category": "Startups",
-      "ga4_views_30d": 22,
-      "ga4_users_30d": 19,
-      "avg_engagement_sec": 41.8,
+      "ga4_views_30d": 23,
+      "ga4_users_30d": 20,
+      "avg_engagement_sec": 39.7,
       "gsc_impressions_30d": 1327,
       "gsc_avg_position": 7.4,
       "gsc_ctr_pct": 0.38,
@@ -1039,9 +1039,9 @@
       "title_es": "EU AI Act: Lo que Todo Ingeniero Español Necesita Saber (Sin Abogados)",
       "title_en": "EU AI Act: What Every Engineer Needs to Know (No Lawyers Required)",
       "category": "IA, Ingeniería y Proyectos",
-      "ga4_views_30d": 5,
-      "ga4_users_30d": 5,
-      "avg_engagement_sec": 2.4,
+      "ga4_views_30d": 6,
+      "ga4_users_30d": 6,
+      "avg_engagement_sec": 2.0,
       "gsc_impressions_30d": 303,
       "gsc_avg_position": 14.7,
       "gsc_ctr_pct": 0.0,
@@ -1591,9 +1591,9 @@
       "title_es": "Prompt Injection: La Vulnerabilidad que Tu Agente de IA No Sabe que Tiene",
       "title_en": "Prompt Injection: The Vulnerability Your AI Agent Doesn't Know It Has",
       "category": "IA, Ingeniería y Proyectos",
-      "ga4_views_30d": 18,
-      "ga4_users_30d": 16,
-      "avg_engagement_sec": 1.6,
+      "ga4_views_30d": 19,
+      "ga4_users_30d": 17,
+      "avg_engagement_sec": 1.5,
       "gsc_impressions_30d": 105,
       "gsc_avg_position": 53.5,
       "gsc_ctr_pct": 0.95,
@@ -2464,9 +2464,9 @@
       "status": "published",
       "linked_posts_count": 25,
       "latest_post_date": "2026-12-05",
-      "editorial_views_30d": 535,
+      "editorial_views_30d": 550,
       "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 25 post(s) en producción (535 vistas/30d)."
+      "recommended_scriba_action": "Activo cubierto con 25 post(s) en producción (550 vistas/30d)."
     },
     {
       "asset_id": "obs-management-v2.0.0",
@@ -2478,7 +2478,7 @@
       "status": "published",
       "linked_posts_count": 25,
       "latest_post_date": "2026-12-05",
-      "editorial_views_30d": 535,
+      "editorial_views_30d": 550,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v2.0.0 respaldada por los artículos de la serie."
     },
@@ -2492,7 +2492,7 @@
       "status": "published",
       "linked_posts_count": 25,
       "latest_post_date": "2026-12-05",
-      "editorial_views_30d": 535,
+      "editorial_views_30d": 550,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Versión v1.0.1 respaldada por los artículos de la serie."
     },
@@ -2609,6 +2609,20 @@
       "recommended_scriba_action": "Activo cubierto con 3 post(s) en producción (75 vistas/30d)."
     },
     {
+      "asset_id": "suite-03",
+      "asset_type": "suite",
+      "version": "v1.0.0",
+      "release_type": "kit_launch",
+      "title_es": "Pack Suite 3: Control Operativo",
+      "publish_date": "2026-11-30",
+      "status": "published",
+      "linked_posts_count": 3,
+      "latest_post_date": "2026-12-05",
+      "editorial_views_30d": 66,
+      "editorial_coverage_status": "covered",
+      "recommended_scriba_action": "Activo cubierto con 3 post(s) en producción (66 vistas/30d)."
+    },
+    {
       "asset_id": "pack-rice",
       "asset_type": "kit",
       "version": "v1.0.0",
@@ -2621,20 +2635,6 @@
       "editorial_views_30d": 64,
       "editorial_coverage_status": "covered",
       "recommended_scriba_action": "Activo cubierto con 1 post(s) en producción (64 vistas/30d)."
-    },
-    {
-      "asset_id": "suite-03",
-      "asset_type": "suite",
-      "version": "v1.0.0",
-      "release_type": "kit_launch",
-      "title_es": "Pack Suite 3: Control Operativo",
-      "publish_date": "2026-11-30",
-      "status": "published",
-      "linked_posts_count": 3,
-      "latest_post_date": "2026-12-05",
-      "editorial_views_30d": 52,
-      "editorial_coverage_status": "covered",
-      "recommended_scriba_action": "Activo cubierto con 3 post(s) en producción (52 vistas/30d)."
     },
     {
       "asset_id": "pack-raci",
@@ -3164,48 +3164,48 @@
   "channel_summary": [
     {
       "channel": "direct",
-      "sessions_30d": 2995,
-      "sessions_es_30d": 1362,
-      "sessions_en_30d": 1605,
-      "en_share_pct": 54.1,
-      "users_30d": 2655,
-      "engaged_sessions_30d": 538,
+      "sessions_30d": 3008,
+      "sessions_es_30d": 1365,
+      "sessions_en_30d": 1615,
+      "en_share_pct": 54.2,
+      "users_30d": 2664,
+      "engaged_sessions_30d": 542,
       "engagement_rate_pct": 18.0,
       "avg_engagement_sec": 7.6,
       "key_events_30d": 4,
       "conversion_rate_pct": 0.13,
       "sessions_prev_30d": 1167,
-      "trend_30d_pct": 156.6
+      "trend_30d_pct": 157.8
     },
     {
       "channel": "other",
-      "sessions_30d": 325,
-      "sessions_es_30d": 211,
+      "sessions_30d": 329,
+      "sessions_es_30d": 215,
       "sessions_en_30d": 112,
-      "en_share_pct": 34.7,
-      "users_30d": 184,
-      "engaged_sessions_30d": 176,
-      "engagement_rate_pct": 54.2,
-      "avg_engagement_sec": 23.8,
+      "en_share_pct": 34.3,
+      "users_30d": 185,
+      "engaged_sessions_30d": 179,
+      "engagement_rate_pct": 54.4,
+      "avg_engagement_sec": 23.7,
       "key_events_30d": 3,
-      "conversion_rate_pct": 0.92,
+      "conversion_rate_pct": 0.91,
       "sessions_prev_30d": 162,
-      "trend_30d_pct": 100.6
+      "trend_30d_pct": 103.1
     },
     {
       "channel": "google_organic",
-      "sessions_30d": 293,
+      "sessions_30d": 294,
       "sessions_es_30d": 137,
-      "sessions_en_30d": 156,
-      "en_share_pct": 53.2,
-      "users_30d": 213,
+      "sessions_en_30d": 157,
+      "en_share_pct": 53.4,
+      "users_30d": 214,
       "engaged_sessions_30d": 144,
-      "engagement_rate_pct": 49.1,
-      "avg_engagement_sec": 47.3,
+      "engagement_rate_pct": 49.0,
+      "avg_engagement_sec": 47.2,
       "key_events_30d": 0,
       "conversion_rate_pct": 0.0,
       "sessions_prev_30d": 145,
-      "trend_30d_pct": 102.1
+      "trend_30d_pct": 102.8
     },
     {
       "channel": "x",
@@ -3479,31 +3479,31 @@
       "alert_type": "dark_social_spike",
       "dispatch_id": "executive-packs-2026-12-03-wave3b-en-syndication",
       "channel_expected": "devto,coderlegion",
-      "direct_sessions_current": 224,
+      "direct_sessions_current": 234,
       "direct_sessions_baseline": 126.0,
-      "spike_pct": 77.8,
+      "spike_pct": 85.7,
       "severity": "high",
-      "recommended_action": "Pico +78% de tráfico (direct) tras despacho 'executive-packs-2026-12-03-wave3b-en-syndication' con solo 0 sesiones UTM en [devto,coderlegion]. Verificar UTMs ADR-033 en enlaces compartidos."
+      "recommended_action": "Pico +86% de tráfico (direct) tras despacho 'executive-packs-2026-12-03-wave3b-en-syndication' con solo 0 sesiones UTM en [devto,coderlegion]. Verificar UTMs ADR-033 en enlaces compartidos."
     },
     {
       "alert_type": "high_direct_share",
       "dispatch_id": null,
       "channel_expected": "linkedin,x,devto,coderlegion",
-      "direct_sessions_current": 2995,
+      "direct_sessions_current": 3008,
       "direct_sessions_baseline": 1167.0,
-      "spike_pct": 156.6,
+      "spike_pct": 157.8,
       "severity": "medium",
-      "recommended_action": "Tráfico directo creció +157% (79.4% del total) mientras atribución social UTM es 3.9%. Auditar enlaces manuales en bio/comentarios."
+      "recommended_action": "Tráfico directo creció +158% (79.4% del total) mientras atribución social UTM es 3.9%. Auditar enlaces manuales en bio/comentarios."
     }
   ],
   "social_platform_summary": {
     "devto": {
       "platform": "devto",
       "status": "ok",
-      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "last_synced_at": "2026-12-05T11:40:11.047063+00:00",
       "articles_count": 226,
       "matched_assets_count": 112,
-      "native_views": 11605,
+      "native_views": 11615,
       "native_reactions": 123,
       "native_comments": 34,
       "ga4_sessions_30d": 1,
@@ -3512,14 +3512,14 @@
     "coderlegion": {
       "platform": "coderlegion",
       "status": "ok",
-      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "last_synced_at": "2026-12-05T11:40:11.047063+00:00",
       "articles_count": 7,
       "matched_assets_count": 7,
-      "native_views": 390,
+      "native_views": 391,
       "native_reactions": 0,
       "native_comments": 1,
       "ga4_sessions_30d": 36,
-      "ptr_pct": 9.23
+      "ptr_pct": 9.21
     },
     "linkedin_company": {
       "platform": "linkedin_company",
@@ -3613,10 +3613,10 @@
   "canonical_shield_alerts": [],
   "silent_releases_count": 15,
   "net_external_traffic_summary": {
-    "total_gross_sessions_30d": 3770,
-    "direct_sessions_30d": 2995,
-    "net_external_sessions_30d": 562,
-    "noise_local_sessions_30d": 144,
+    "total_gross_sessions_30d": 3788,
+    "direct_sessions_30d": 3008,
+    "net_external_sessions_30d": 563,
+    "noise_local_sessions_30d": 148,
     "noise_spam_sessions_30d": 69,
     "noise_spam_sources": [
       "aocr.org"

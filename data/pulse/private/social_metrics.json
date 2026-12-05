@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-05T08:27:49.200886+00:00",
+  "generated_at": "2026-12-05T11:40:11.047063+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "last_synced_at": "2026-12-05T11:40:11.047063+00:00",
       "articles_count": 226,
       "matched_assets_count": 112,
-      "total_views": 11605,
+      "total_views": 11615,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
@@ -2358,7 +2358,7 @@
           "slug": "the-executive-interface-translating-ai-telemetry-into-c-level-decisions-3gah",
           "url": "https://dev.to/datalaria/the-executive-interface-translating-ai-telemetry-into-c-level-decisions-3gah",
           "canonical_url": "https://datalaria.com/en/posts/obs_part7_executive_dashboard/",
-          "views": 37,
+          "views": 47,
           "reactions": 1,
           "positive_reactions": 1,
           "public_reactions": 1,
@@ -4084,10 +4084,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "last_synced_at": "2026-12-05T11:40:11.047063+00:00",
       "articles_count": 7,
       "matched_assets_count": 7,
-      "total_views": 390,
+      "total_views": 391,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4193,7 +4193,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/37186",
           "canonical_url": "https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/",
-          "views": 40,
+          "views": 41,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4903,9 +4903,9 @@
         ]
       },
       "coderlegion": {
-        "views": 40,
+        "views": 41,
         "views_es": 0,
-        "views_en": 40,
+        "views_en": 41,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5675,9 +5675,9 @@
     },
     "obs_parte7_dashboard": {
       "devto": {
-        "views": 57,
+        "views": 67,
         "views_es": 20,
-        "views_en": 37,
+        "views_en": 47,
         "reactions": 1,
         "comments": 0,
         "articles_count": 2,

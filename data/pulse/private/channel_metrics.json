@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "visibility": "private",
   "days": 30,
-  "last_synced_at": "2026-12-05T08:27:44.977245+00:00",
+  "last_synced_at": "2026-12-05T11:40:06.254376+00:00",
   "sources_status": {
     "ga4_acquisition": "ok",
     "x_native": "standby_zero_cost"
@@ -10,19 +10,19 @@
   "by_channel": {
     "google_organic": {
       "channel": "google_organic",
-      "sessions_30d": 293,
+      "sessions_30d": 294,
       "sessions_es_30d": 137,
-      "sessions_en_30d": 156,
-      "en_share_pct": 53.2,
-      "users_30d": 213,
+      "sessions_en_30d": 157,
+      "en_share_pct": 53.4,
+      "users_30d": 214,
       "engaged_sessions_30d": 144,
-      "engagement_rate_pct": 49.1,
-      "avg_engagement_sec": 47.3,
+      "engagement_rate_pct": 49.0,
+      "avg_engagement_sec": 47.2,
       "key_events_30d": 0,
       "key_events_breakdown": {},
       "conversion_rate_pct": 0.0,
       "sessions_prev_30d": 145,
-      "trend_30d_pct": 102.1
+      "trend_30d_pct": 102.8
     },
     "linkedin": {
       "channel": "linkedin",
@@ -106,12 +106,12 @@
     },
     "direct": {
       "channel": "direct",
-      "sessions_30d": 2995,
-      "sessions_es_30d": 1362,
-      "sessions_en_30d": 1605,
-      "en_share_pct": 54.1,
-      "users_30d": 2655,
-      "engaged_sessions_30d": 538,
+      "sessions_30d": 3008,
+      "sessions_es_30d": 1365,
+      "sessions_en_30d": 1615,
+      "en_share_pct": 54.2,
+      "users_30d": 2664,
+      "engaged_sessions_30d": 542,
       "engagement_rate_pct": 18.0,
       "avg_engagement_sec": 7.6,
       "key_events_30d": 4,
@@ -121,25 +121,25 @@
       },
       "conversion_rate_pct": 0.13,
       "sessions_prev_30d": 1167,
-      "trend_30d_pct": 156.6
+      "trend_30d_pct": 157.8
     },
     "other": {
       "channel": "other",
-      "sessions_30d": 325,
-      "sessions_es_30d": 211,
+      "sessions_30d": 329,
+      "sessions_es_30d": 215,
       "sessions_en_30d": 112,
-      "en_share_pct": 34.7,
-      "users_30d": 184,
-      "engaged_sessions_30d": 176,
-      "engagement_rate_pct": 54.2,
-      "avg_engagement_sec": 23.8,
+      "en_share_pct": 34.3,
+      "users_30d": 185,
+      "engaged_sessions_30d": 179,
+      "engagement_rate_pct": 54.4,
+      "avg_engagement_sec": 23.7,
       "key_events_30d": 3,
       "key_events_breakdown": {
         "begin_checkout": 3
       },
-      "conversion_rate_pct": 0.92,
+      "conversion_rate_pct": 0.91,
       "sessions_prev_30d": 162,
-      "trend_30d_pct": 100.6
+      "trend_30d_pct": 103.1
     }
   },
   "by_asset": {
@@ -1024,6 +1024,28 @@
         "key_events_breakdown": {}
       }
     },
+    "prompt_injection": {
+      "direct": {
+        "sessions_30d": 15,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 12,
+        "users_30d": 15,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.8,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 4.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "pulse-part2": {
       "direct": {
         "sessions_30d": 20,
@@ -1090,34 +1112,12 @@
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 3,
+        "sessions_30d": 4,
         "sessions_es_30d": 0,
-        "sessions_en_30d": 3,
-        "users_30d": 3,
+        "sessions_en_30d": 4,
+        "users_30d": 4,
         "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 127.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "prompt_injection": {
-      "direct": {
-        "sessions_30d": 14,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 11,
-        "users_30d": 14,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 0.9,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 4.7,
+        "avg_engagement_sec": 95.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2488,6 +2488,28 @@
         "key_events_breakdown": {}
       }
     },
+    "altana_ai": {
+      "direct": {
+        "sessions_30d": 5,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 2,
+        "users_30d": 2,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 31.2,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "app-lifeops_part6_analytics_dashboard_360": {
       "direct": {
         "sessions_30d": 5,
@@ -2512,12 +2534,12 @@
     },
     "eu_ai_act": {
       "direct": {
-        "sessions_30d": 4,
+        "sessions_30d": 5,
         "sessions_es_30d": 3,
-        "sessions_en_30d": 1,
-        "users_30d": 4,
+        "sessions_en_30d": 2,
+        "users_30d": 5,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 3.0,
+        "avg_engagement_sec": 2.4,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2938,18 +2960,6 @@
         "users_30d": 1,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "altana_ai": {
-      "direct": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 36.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -3438,7 +3448,9 @@
       "other": 7
     },
     "2026-12-05": {
-      "direct": 20
+      "direct": 30,
+      "other": 3,
+      "google_organic": 1
     }
   },
   "records": [
@@ -3450,8 +3462,8 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 332,
-      "users": 332,
+      "sessions": 335,
+      "users": 335,
       "engaged_sessions": 0,
       "engagement_sec": 1.0,
       "key_events": 0,
@@ -3465,10 +3477,10 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 222,
-      "users": 160,
-      "engaged_sessions": 96,
-      "engagement_sec": 3743.0,
+      "sessions": 224,
+      "users": 161,
+      "engaged_sessions": 97,
+      "engagement_sec": 3749.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3528,10 +3540,10 @@
       "source": "localhost:1313",
       "medium": "referral",
       "campaign": "(referral)",
-      "sessions": 50,
+      "sessions": 53,
       "users": 1,
-      "engaged_sessions": 40,
-      "engagement_sec": 1073.0,
+      "engaged_sessions": 42,
+      "engagement_sec": 1142.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3552,6 +3564,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 33,
+      "users": 23,
+      "engaged_sessions": 21,
+      "engagement_sec": 246.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/posts",
       "asset_id": null,
       "lang": "es",
@@ -3562,21 +3589,6 @@
       "users": 3,
       "engaged_sessions": 32,
       "engagement_sec": 570.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 32,
-      "users": 23,
-      "engaged_sessions": 20,
-      "engagement_sec": 244.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4181,6 +4193,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "direct",
+      "path": "/en/posts/prompt_injection",
+      "asset_id": "prompt_injection",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 12,
+      "users": 12,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "x",
       "path": "/es",
       "asset_id": null,
@@ -4282,21 +4309,6 @@
       "users": 10,
       "engaged_sessions": 2,
       "engagement_sec": 60.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/prompt_injection",
-      "asset_id": "prompt_injection",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 11,
-      "users": 11,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5851,6 +5863,21 @@
     },
     {
       "channel": "google_organic",
+      "path": "/en/posts/happyrobot",
+      "asset_id": "happyrobot",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 4,
+      "users": 4,
+      "engaged_sessions": 1,
+      "engagement_sec": 383.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
       "path": "/en/posts/hidden_economics_ai",
       "asset_id": "economia_oculta_ia",
       "lang": "en",
@@ -5951,6 +5978,21 @@
       "users": 1,
       "engaged_sessions": 3,
       "engagement_sec": 32.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/cmmi",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 4,
+      "users": 4,
+      "engaged_sessions": 0,
+      "engagement_sec": 19.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -6437,21 +6479,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "google_organic",
-      "path": "/en/posts/happyrobot",
-      "asset_id": "happyrobot",
-      "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 3,
-      "users": 3,
-      "engaged_sessions": 1,
-      "engagement_sec": 383.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/en/posts/her",
       "asset_id": "her",
@@ -6738,21 +6765,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/cmmi",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 3,
-      "users": 3,
-      "engaged_sessions": 0,
-      "engagement_sec": 19.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/coso-erm",
       "asset_id": null,
       "lang": "en",
@@ -6838,6 +6850,21 @@
       "users": 3,
       "engaged_sessions": 0,
       "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/spec-driven-development",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -7018,6 +7045,21 @@
       "users": 3,
       "engaged_sessions": 2,
       "engagement_sec": 66.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/altana_ai",
+      "asset_id": "altana_ai",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 1,
+      "engaged_sessions": 3,
+      "engagement_sec": 131.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -7637,6 +7679,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "direct",
+      "path": "/en/posts/altana_ai",
+      "asset_id": "altana_ai",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 25.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "coderlegion",
       "path": "/en/posts/app-lifeops_part1_arquitectura_backend",
       "asset_id": "app-lifeops_part1_arquitectura_backend",
@@ -7753,6 +7810,21 @@
       "users": 2,
       "engaged_sessions": 2,
       "engagement_sec": 83.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/eu_ai_act",
+      "asset_id": "eu_ai_act",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 1.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -9138,21 +9210,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/spec-driven-development",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/spi",
       "asset_id": null,
       "lang": "en",
@@ -9478,21 +9535,6 @@
       "users": 1,
       "engaged_sessions": 0,
       "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/posts/altana_ai",
-      "asset_id": "altana_ai",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 1,
-      "engaged_sessions": 2,
-      "engagement_sec": 72.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -12456,21 +12498,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/eu_ai_act",
-      "asset_id": "eu_ai_act",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 1.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/en/posts/eu_ai_act",
       "asset_id": "eu_ai_act",
@@ -14882,6 +14909,21 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 5.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/es/posts/altana_ai",
+      "asset_id": "altana_ai",
+      "lang": "es",
+      "source": "localhost:1313",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
