@@ -1,17 +1,35 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "generated_at": "2026-12-04T04:00:58.969775+00:00",
+  "generated_at": "2026-12-05T08:27:49.200886+00:00",
   "platforms": {
     "devto": {
       "status": "ok",
-      "last_synced_at": "2026-12-04T04:00:58.969775+00:00",
-      "articles_count": 225,
+      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "articles_count": 226,
       "matched_assets_count": 112,
-      "total_views": 11575,
+      "total_views": 11605,
       "total_reactions": 123,
       "total_comments": 34,
       "articles": [
+        {
+          "external_id": "5181580",
+          "title": "Executive Decision Packs: 3-Layer Quantitative Architecture for the Boardroom",
+          "slug": "executive-decision-packs-3-layer-quantitative-architecture-for-the-boardroom-k3m",
+          "url": "https://dev.to/datalaria/executive-decision-packs-3-layer-quantitative-architecture-for-the-boardroom-k3m",
+          "canonical_url": "https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/",
+          "views": 0,
+          "reactions": 0,
+          "positive_reactions": 0,
+          "public_reactions": 0,
+          "comments": 0,
+          "reading_time_min": 22,
+          "published_at": "2026-12-04T07:05:59.156Z",
+          "platform": "devto",
+          "asset_id": "executive-decision-packs-framework",
+          "matched_slug": "executive-decision-packs-framework-cuantitativo",
+          "lang": "en"
+        },
         {
           "external_id": "5178093",
           "title": "Executive Decision Packs: Arquitectura Cuantitativa en 3 Capas para el Board",
@@ -90,7 +108,7 @@
           "slug": "control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7",
           "url": "https://dev.to/datalaria/control-operativo-y-pmbok-cuantitativo-el-framework-de-5-pilares-para-operaciones-2jo7",
           "canonical_url": "https://datalaria.com/es/posts/control-operativo-pmbok-framework-cuantitativo/",
-          "views": 0,
+          "views": 10,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -126,7 +144,7 @@
           "slug": "google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "url": "https://dev.to/datalaria/google-analytics-4-y-search-console-automatizados-como-medir-el-roi-organico-1eo9",
           "canonical_url": "https://datalaria.com/es/posts/pulse-parte4-ga4-search-console-automatico/",
-          "views": 60,
+          "views": 70,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -234,7 +252,7 @@
           "slug": "tabla-ejecutiva-kanban-y-calendario-en-react-19-sobre-un-indice-estatico-2bnp",
           "url": "https://dev.to/datalaria/tabla-ejecutiva-kanban-y-calendario-en-react-19-sobre-un-indice-estatico-2bnp",
           "canonical_url": "https://datalaria.com/es/posts/pulse-parte3-tablero-react-tabla-kanban-calendario/",
-          "views": 10,
+          "views": 20,
           "reactions": 0,
           "positive_reactions": 0,
           "public_reactions": 0,
@@ -4066,10 +4084,10 @@
     },
     "coderlegion": {
       "status": "ok",
-      "last_synced_at": "2026-12-04T04:00:58.969775+00:00",
-      "articles_count": 6,
-      "matched_assets_count": 6,
-      "total_views": 346,
+      "last_synced_at": "2026-12-05T08:27:49.200886+00:00",
+      "articles_count": 7,
+      "matched_assets_count": 7,
+      "total_views": 390,
       "total_reactions": 0,
       "total_comments": 1,
       "articles": [
@@ -4127,7 +4145,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36696",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part4-ga4-search-console-automated/",
-          "views": 53,
+          "views": 55,
           "reactions": 0,
           "comments": 1,
           "reading_time_min": 0,
@@ -4143,7 +4161,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/36886",
           "canonical_url": "https://datalaria.com/en/posts/operational-control-pmbok-quantitative-framework/",
-          "views": 67,
+          "views": 68,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4159,7 +4177,7 @@
           "slug": "",
           "url": "https://coderlegion.com/posts/37029",
           "canonical_url": "https://datalaria.com/en/posts/pulse-part5-excel-kit-notion-migration-teams/",
-          "views": 43,
+          "views": 44,
           "reactions": 0,
           "comments": 0,
           "reading_time_min": 0,
@@ -4167,6 +4185,22 @@
           "platform": "coderlegion",
           "asset_id": "pulse-part5",
           "matched_slug": "pulse-parte5-kit-excel-migracion-notion-equipos",
+          "lang": "en"
+        },
+        {
+          "external_id": "37186",
+          "title": "Executive Decision Packs: 3-Layer Quantitative Architecture for the Boardroom",
+          "slug": "",
+          "url": "https://coderlegion.com/posts/37186",
+          "canonical_url": "https://datalaria.com/en/posts/executive-decision-packs-quantitative-framework/",
+          "views": 40,
+          "reactions": 0,
+          "comments": 0,
+          "reading_time_min": 0,
+          "published_at": "2026-12-04T07:05:59Z",
+          "platform": "coderlegion",
+          "asset_id": "executive-decision-packs-framework",
+          "matched_slug": "executive-decision-packs-framework-cuantitativo",
           "lang": "en"
         }
       ]
@@ -4858,12 +4892,28 @@
         "views_en": 0,
         "reactions": 0,
         "comments": 0,
-        "articles_count": 1,
+        "articles_count": 2,
         "external_ids": [
+          "5181580",
           "5178093"
         ],
         "urls": [
+          "https://dev.to/datalaria/executive-decision-packs-3-layer-quantitative-architecture-for-the-boardroom-k3m",
           "https://dev.to/datalaria/executive-decision-packs-arquitectura-cuantitativa-en-3-capas-para-el-board-adg"
+        ]
+      },
+      "coderlegion": {
+        "views": 40,
+        "views_es": 0,
+        "views_en": 40,
+        "reactions": 0,
+        "comments": 0,
+        "articles_count": 1,
+        "external_ids": [
+          "37186"
+        ],
+        "urls": [
+          "https://coderlegion.com/posts/37186"
         ]
       }
     },
@@ -5643,8 +5693,8 @@
     },
     "operational-control-pmbok-quantitative-framework": {
       "devto": {
-        "views": 0,
-        "views_es": 0,
+        "views": 10,
+        "views_es": 10,
         "views_en": 0,
         "reactions": 0,
         "comments": 0,
@@ -5659,9 +5709,9 @@
         ]
       },
       "coderlegion": {
-        "views": 67,
+        "views": 68,
         "views_es": 0,
-        "views_en": 67,
+        "views_en": 68,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,
@@ -5765,8 +5815,8 @@
     },
     "pulse-part3": {
       "devto": {
-        "views": 30,
-        "views_es": 10,
+        "views": 40,
+        "views_es": 20,
         "views_en": 20,
         "reactions": 0,
         "comments": 0,
@@ -5797,8 +5847,8 @@
     },
     "pulse-part4": {
       "devto": {
-        "views": 70,
-        "views_es": 60,
+        "views": 80,
+        "views_es": 70,
         "views_en": 10,
         "reactions": 0,
         "comments": 0,
@@ -5813,9 +5863,9 @@
         ]
       },
       "coderlegion": {
-        "views": 53,
+        "views": 55,
         "views_es": 0,
-        "views_en": 53,
+        "views_en": 55,
         "reactions": 0,
         "comments": 1,
         "articles_count": 1,
@@ -5845,9 +5895,9 @@
         ]
       },
       "coderlegion": {
-        "views": 43,
+        "views": 44,
         "views_es": 0,
-        "views_en": 43,
+        "views_en": 44,
         "reactions": 0,
         "comments": 0,
         "articles_count": 1,

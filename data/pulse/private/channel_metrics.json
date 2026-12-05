@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "visibility": "private",
   "days": 30,
-  "last_synced_at": "2026-12-04T04:00:54.037676+00:00",
+  "last_synced_at": "2026-12-05T08:27:44.977245+00:00",
   "sources_status": {
     "ga4_acquisition": "ok",
     "x_native": "standby_zero_cost"
@@ -10,19 +10,19 @@
   "by_channel": {
     "google_organic": {
       "channel": "google_organic",
-      "sessions_30d": 287,
-      "sessions_es_30d": 136,
-      "sessions_en_30d": 151,
-      "en_share_pct": 52.6,
-      "users_30d": 208,
-      "engaged_sessions_30d": 141,
+      "sessions_30d": 293,
+      "sessions_es_30d": 137,
+      "sessions_en_30d": 156,
+      "en_share_pct": 53.2,
+      "users_30d": 213,
+      "engaged_sessions_30d": 144,
       "engagement_rate_pct": 49.1,
-      "avg_engagement_sec": 44.4,
+      "avg_engagement_sec": 47.3,
       "key_events_30d": 0,
       "key_events_breakdown": {},
       "conversion_rate_pct": 0.0,
-      "sessions_prev_30d": 148,
-      "trend_30d_pct": 93.9
+      "sessions_prev_30d": 145,
+      "trend_30d_pct": 102.1
     },
     "linkedin": {
       "channel": "linkedin",
@@ -37,8 +37,8 @@
       "key_events_30d": 0,
       "key_events_breakdown": {},
       "conversion_rate_pct": 0.0,
-      "sessions_prev_30d": 72,
-      "trend_30d_pct": -34.7
+      "sessions_prev_30d": 71,
+      "trend_30d_pct": -33.8
     },
     "devto": {
       "channel": "devto",
@@ -58,18 +58,18 @@
     },
     "coderlegion": {
       "channel": "coderlegion",
-      "sessions_30d": 41,
-      "sessions_es_30d": 13,
-      "sessions_en_30d": 28,
-      "en_share_pct": 68.3,
-      "users_30d": 18,
-      "engaged_sessions_30d": 37,
-      "engagement_rate_pct": 90.2,
-      "avg_engagement_sec": 6.1,
+      "sessions_30d": 36,
+      "sessions_es_30d": 11,
+      "sessions_en_30d": 25,
+      "en_share_pct": 69.4,
+      "users_30d": 17,
+      "engaged_sessions_30d": 33,
+      "engagement_rate_pct": 91.7,
+      "avg_engagement_sec": 6.8,
       "key_events_30d": 0,
       "key_events_breakdown": {},
       "conversion_rate_pct": 0.0,
-      "sessions_prev_30d": 1,
+      "sessions_prev_30d": 2,
       "trend_30d_pct": 500.0
     },
     "x": {
@@ -106,41 +106,40 @@
     },
     "direct": {
       "channel": "direct",
-      "sessions_30d": 2833,
-      "sessions_es_30d": 1328,
-      "sessions_en_30d": 1477,
-      "en_share_pct": 52.7,
-      "users_30d": 2477,
-      "engaged_sessions_30d": 561,
-      "engagement_rate_pct": 19.8,
-      "avg_engagement_sec": 8.2,
+      "sessions_30d": 2995,
+      "sessions_es_30d": 1362,
+      "sessions_en_30d": 1605,
+      "en_share_pct": 54.1,
+      "users_30d": 2655,
+      "engaged_sessions_30d": 538,
+      "engagement_rate_pct": 18.0,
+      "avg_engagement_sec": 7.6,
       "key_events_30d": 4,
       "key_events_breakdown": {
         "begin_checkout": 3,
         "begin_checkout_kit": 1
       },
-      "conversion_rate_pct": 0.14,
-      "sessions_prev_30d": 1156,
-      "trend_30d_pct": 145.1
+      "conversion_rate_pct": 0.13,
+      "sessions_prev_30d": 1167,
+      "trend_30d_pct": 156.6
     },
     "other": {
       "channel": "other",
-      "sessions_30d": 331,
-      "sessions_es_30d": 219,
-      "sessions_en_30d": 110,
-      "en_share_pct": 33.4,
-      "users_30d": 185,
-      "engaged_sessions_30d": 181,
-      "engagement_rate_pct": 54.7,
-      "avg_engagement_sec": 25.3,
-      "key_events_30d": 4,
+      "sessions_30d": 325,
+      "sessions_es_30d": 211,
+      "sessions_en_30d": 112,
+      "en_share_pct": 34.7,
+      "users_30d": 184,
+      "engaged_sessions_30d": 176,
+      "engagement_rate_pct": 54.2,
+      "avg_engagement_sec": 23.8,
+      "key_events_30d": 3,
       "key_events_breakdown": {
-        "begin_checkout": 3,
-        "join_waitlist_helix": 1
+        "begin_checkout": 3
       },
-      "conversion_rate_pct": 1.21,
-      "sessions_prev_30d": 154,
-      "trend_30d_pct": 114.9
+      "conversion_rate_pct": 0.92,
+      "sessions_prev_30d": 162,
+      "trend_30d_pct": 100.6
     }
   },
   "by_asset": {
@@ -168,12 +167,12 @@
     },
     "mega-bundle": {
       "direct": {
-        "sessions_30d": 82,
-        "sessions_es_30d": 61,
-        "sessions_en_30d": 21,
-        "users_30d": 50,
-        "engaged_sessions_30d": 65,
-        "avg_engagement_sec": 8.3,
+        "sessions_30d": 76,
+        "sessions_es_30d": 57,
+        "sessions_en_30d": 19,
+        "users_30d": 48,
+        "engaged_sessions_30d": 59,
+        "avg_engagement_sec": 8.0,
         "key_events_30d": 2,
         "key_events_breakdown": {
           "begin_checkout": 1,
@@ -181,12 +180,12 @@
         }
       },
       "other": {
-        "sessions_30d": 19,
-        "sessions_es_30d": 15,
+        "sessions_30d": 18,
+        "sessions_es_30d": 14,
         "sessions_en_30d": 4,
         "users_30d": 4,
-        "engaged_sessions_30d": 12,
-        "avg_engagement_sec": 7.1,
+        "engaged_sessions_30d": 11,
+        "avg_engagement_sec": 7.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -221,12 +220,12 @@
         "key_events_breakdown": {}
       },
       "coderlegion": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 2,
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
         "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 1.3,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 1.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -253,12 +252,12 @@
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 19,
+        "sessions_30d": 18,
         "sessions_es_30d": 6,
-        "sessions_en_30d": 13,
-        "users_30d": 12,
-        "engaged_sessions_30d": 5,
-        "avg_engagement_sec": 14.8,
+        "sessions_en_30d": 12,
+        "users_30d": 11,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 14.9,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -275,10 +274,10 @@
     },
     "ravenpack": {
       "direct": {
-        "sessions_30d": 28,
+        "sessions_30d": 31,
         "sessions_es_30d": 2,
-        "sessions_en_30d": 26,
-        "users_30d": 28,
+        "sessions_en_30d": 29,
+        "users_30d": 31,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 0.7,
         "key_events_30d": 0,
@@ -305,14 +304,48 @@
         "key_events_breakdown": {}
       }
     },
+    "pulse": {
+      "direct": {
+        "sessions_30d": 45,
+        "sessions_es_30d": 26,
+        "sessions_en_30d": 19,
+        "users_30d": 35,
+        "engaged_sessions_30d": 14,
+        "avg_engagement_sec": 7.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 4,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 4.5,
+        "key_events_30d": 1,
+        "key_events_breakdown": {
+          "begin_checkout": 1
+        }
+      },
+      "linkedin": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
+        "users_30d": 2,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "sdd_vs_vibe_coding": {
       "direct": {
-        "sessions_30d": 34,
-        "sessions_es_30d": 9,
-        "sessions_en_30d": 25,
-        "users_30d": 31,
-        "engaged_sessions_30d": 11,
-        "avg_engagement_sec": 9.0,
+        "sessions_30d": 27,
+        "sessions_es_30d": 5,
+        "sessions_en_30d": 22,
+        "users_30d": 27,
+        "engaged_sessions_30d": 6,
+        "avg_engagement_sec": 4.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -327,26 +360,24 @@
         "key_events_breakdown": {}
       },
       "other": {
-        "sessions_30d": 8,
-        "sessions_es_30d": 4,
-        "sessions_en_30d": 4,
-        "users_30d": 8,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 23.9,
-        "key_events_30d": 1,
-        "key_events_breakdown": {
-          "join_waitlist_helix": 1
-        }
+        "sessions_30d": 5,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 3,
+        "users_30d": 5,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 29.6,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
       }
     },
     "weather": {
       "direct": {
-        "sessions_30d": 35,
-        "sessions_es_30d": 17,
+        "sessions_30d": 39,
+        "sessions_es_30d": 21,
         "sessions_en_30d": 18,
-        "users_30d": 30,
+        "users_30d": 34,
         "engaged_sessions_30d": 7,
-        "avg_engagement_sec": 6.1,
+        "avg_engagement_sec": 5.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -413,46 +444,14 @@
         "key_events_breakdown": {}
       }
     },
-    "abraham_wald": {
-      "direct": {
-        "sessions_30d": 20,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 17,
-        "users_30d": 20,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 5,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 5,
-        "users_30d": 3,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 19.6,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "norbert_wiener": {
       "direct": {
-        "sessions_30d": 28,
+        "sessions_30d": 29,
         "sessions_es_30d": 11,
-        "sessions_en_30d": 17,
-        "users_30d": 24,
+        "sessions_en_30d": 18,
+        "users_30d": 25,
         "engaged_sessions_30d": 7,
-        "avg_engagement_sec": 20.2,
+        "avg_engagement_sec": 19.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -487,36 +486,98 @@
         "key_events_breakdown": {}
       }
     },
-    "pulse": {
+    "abraham_wald": {
       "direct": {
-        "sessions_30d": 27,
-        "sessions_es_30d": 17,
-        "sessions_en_30d": 10,
-        "users_30d": 17,
-        "engaged_sessions_30d": 14,
-        "avg_engagement_sec": 11.7,
+        "sessions_30d": 19,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 16,
+        "users_30d": 19,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 5,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 5,
+        "users_30d": 3,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 162.8,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "decision-making-prioritization-quantitative-framework": {
+      "direct": {
+        "sessions_30d": 30,
+        "sessions_es_30d": 14,
+        "sessions_en_30d": 16,
+        "users_30d": 25,
+        "engaged_sessions_30d": 10,
+        "avg_engagement_sec": 31.6,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "other": {
         "sessions_30d": 4,
-        "sessions_es_30d": 3,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 2,
+        "users_30d": 3,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 21.8,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 1,
         "sessions_en_30d": 1,
         "users_30d": 2,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 4.5,
-        "key_events_30d": 1,
-        "key_events_breakdown": {
-          "begin_checkout": 1
-        }
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 11.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "business-case-financiero-van-tir": {
+      "direct": {
+        "sessions_30d": 28,
+        "sessions_es_30d": 12,
+        "sessions_en_30d": 16,
+        "users_30d": 25,
+        "engaged_sessions_30d": 7,
+        "avg_engagement_sec": 12.2,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
       },
       "linkedin": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 1.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
         "sessions_en_30d": 0,
-        "users_30d": 2,
+        "users_30d": 1,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
+        "avg_engagement_sec": 6.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -533,12 +594,12 @@
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 16,
+        "sessions_30d": 18,
         "sessions_es_30d": 8,
-        "sessions_en_30d": 8,
-        "users_30d": 14,
-        "engaged_sessions_30d": 7,
-        "avg_engagement_sec": 89.2,
+        "sessions_en_30d": 10,
+        "users_30d": 15,
+        "engaged_sessions_30d": 9,
+        "avg_engagement_sec": 80.2,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -549,6 +610,38 @@
         "users_30d": 1,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 1.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "kurt_godel": {
+      "google_organic": {
+        "sessions_30d": 19,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 16,
+        "users_30d": 5,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 70.4,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "direct": {
+        "sessions_30d": 9,
+        "sessions_es_30d": 5,
+        "sessions_en_30d": 4,
+        "users_30d": 9,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 3.1,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 0,
+        "users_30d": 3,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 524.3,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -587,76 +680,46 @@
     },
     "quantitative-swot-tows-matrix": {
       "direct": {
-        "sessions_30d": 18,
-        "sessions_es_30d": 2,
+        "sessions_30d": 19,
+        "sessions_es_30d": 3,
         "sessions_en_30d": 16,
-        "users_30d": 18,
+        "users_30d": 19,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.4,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
-    "decision-making-prioritization-quantitative-framework": {
+    "dynamic-bcg-matrix": {
       "direct": {
-        "sessions_30d": 28,
-        "sessions_es_30d": 13,
-        "sessions_en_30d": 15,
-        "users_30d": 23,
-        "engaged_sessions_30d": 10,
-        "avg_engagement_sec": 33.9,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 4,
+        "sessions_30d": 17,
         "sessions_es_30d": 2,
-        "sessions_en_30d": 2,
-        "users_30d": 3,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 21.8,
+        "sessions_en_30d": 15,
+        "users_30d": 17,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 1.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 1,
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
         "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 11.5,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
-    "kurt_godel": {
-      "google_organic": {
-        "sessions_30d": 18,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 15,
-        "users_30d": 5,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 74.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
+    "corporate-strategy-mba-quantitative-framework": {
       "direct": {
-        "sessions_30d": 9,
+        "sessions_30d": 19,
         "sessions_es_30d": 5,
-        "sessions_en_30d": 4,
-        "users_30d": 9,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 3.1,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 4,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 1,
-        "users_30d": 4,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 511.5,
+        "sessions_en_30d": 14,
+        "users_30d": 19,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 2.2,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -683,24 +746,24 @@
         "key_events_breakdown": {}
       }
     },
-    "business-case-financiero-van-tir": {
+    "ex_machina": {
       "direct": {
-        "sessions_30d": 26,
-        "sessions_es_30d": 12,
+        "sessions_30d": 23,
+        "sessions_es_30d": 9,
         "sessions_en_30d": 14,
         "users_30d": 23,
-        "engaged_sessions_30d": 7,
-        "avg_engagement_sec": 13.1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.7,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
-      "linkedin": {
-        "sessions_30d": 1,
+      "other": {
+        "sessions_30d": 2,
         "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
+        "sessions_en_30d": 2,
         "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 1.0,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -709,8 +772,40 @@
         "sessions_es_30d": 1,
         "sessions_en_30d": 0,
         "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 6.0,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 232.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "silicon_valley": {
+      "google_organic": {
+        "sessions_30d": 21,
+        "sessions_es_30d": 7,
+        "sessions_en_30d": 14,
+        "users_30d": 18,
+        "engaged_sessions_30d": 11,
+        "avg_engagement_sec": 92.4,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "direct": {
+        "sessions_30d": 16,
+        "sessions_es_30d": 7,
+        "sessions_en_30d": 9,
+        "users_30d": 16,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 2.4,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 2,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -757,48 +852,14 @@
         "key_events_breakdown": {}
       }
     },
-    "corporate-strategy-mba-quantitative-framework": {
-      "direct": {
-        "sessions_30d": 18,
-        "sessions_es_30d": 5,
-        "sessions_en_30d": 13,
-        "users_30d": 18,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 2.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "graphrag": {
-      "direct": {
-        "sessions_30d": 13,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 13,
-        "users_30d": 13,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 14.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "pulse-part1": {
       "direct": {
-        "sessions_30d": 20,
-        "sessions_es_30d": 13,
-        "sessions_en_30d": 7,
-        "users_30d": 13,
+        "sessions_30d": 22,
+        "sessions_es_30d": 14,
+        "sessions_en_30d": 8,
+        "users_30d": 15,
         "engaged_sessions_30d": 12,
-        "avg_engagement_sec": 25.7,
+        "avg_engagement_sec": 23.4,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -813,23 +874,33 @@
         "key_events_breakdown": {}
       }
     },
-    "dynamic-bcg-matrix": {
+    "edsger_dijkstra": {
       "direct": {
-        "sessions_30d": 14,
-        "sessions_es_30d": 2,
+        "sessions_30d": 19,
+        "sessions_es_30d": 7,
         "sessions_en_30d": 12,
-        "users_30d": 14,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 2.2,
+        "users_30d": 18,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 26.6,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 68.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
         "users_30d": 1,
-        "engaged_sessions_30d": 0,
+        "engaged_sessions_30d": 2,
         "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
@@ -847,38 +918,6 @@
         "key_events_breakdown": {}
       }
     },
-    "ex_machina": {
-      "direct": {
-        "sessions_30d": 21,
-        "sessions_es_30d": 9,
-        "sessions_en_30d": 12,
-        "users_30d": 21,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 0.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 2,
-        "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 232.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "game_snake": {
       "direct": {
         "sessions_30d": 13,
@@ -887,16 +926,6 @@
         "users_30d": 13,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.1,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 2,
-        "users_30d": 2,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 3.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -909,109 +938,25 @@
         "avg_engagement_sec": 6.3,
         "key_events_30d": 0,
         "key_events_breakdown": {}
-      }
-    },
-    "matriz-rice-ice-priorizacion": {
-      "direct": {
-        "sessions_30d": 20,
-        "sessions_es_30d": 12,
-        "sessions_en_30d": 8,
-        "users_30d": 15,
-        "engaged_sessions_30d": 7,
-        "avg_engagement_sec": 24.2,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
       },
-      "google_organic": {
-        "sessions_30d": 5,
-        "sessions_es_30d": 4,
-        "sessions_en_30d": 1,
-        "users_30d": 5,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 19.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "coderlegion": {
-        "sessions_30d": 5,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 3,
-        "users_30d": 2,
-        "engaged_sessions_30d": 5,
-        "avg_engagement_sec": 4.8,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "linkedin": {
+      "other": {
         "sessions_30d": 1,
         "sessions_es_30d": 0,
         "sessions_en_30d": 1,
         "users_30d": 1,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 7.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 48.0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
-    "claude_shannon": {
+    "graphrag": {
       "direct": {
-        "sessions_30d": 13,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 11,
+        "sessions_30d": 12,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 12,
         "users_30d": 12,
-        "engaged_sessions_30d": 6,
-        "avg_engagement_sec": 27.2,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 11,
-        "sessions_es_30d": 8,
-        "sessions_en_30d": 3,
-        "users_30d": 8,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 22.8,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 0,
-        "users_30d": 3,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 28.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "edsger_dijkstra": {
-      "direct": {
-        "sessions_30d": 18,
-        "sessions_es_30d": 7,
-        "sessions_en_30d": 11,
-        "users_30d": 17,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 28.1,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 2,
+        "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
@@ -1022,19 +967,19 @@
         "sessions_en_30d": 0,
         "users_30d": 1,
         "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 132.0,
+        "avg_engagement_sec": 14.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
     "magnific-ai": {
       "direct": {
-        "sessions_30d": 16,
+        "sessions_30d": 17,
         "sessions_es_30d": 5,
-        "sessions_en_30d": 11,
-        "users_30d": 15,
+        "sessions_en_30d": 12,
+        "users_30d": 16,
         "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 37.0,
+        "avg_engagement_sec": 34.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -1079,68 +1024,88 @@
         "key_events_breakdown": {}
       }
     },
-    "silicon_valley": {
-      "google_organic": {
-        "sessions_30d": 17,
-        "sessions_es_30d": 6,
-        "sessions_en_30d": 11,
-        "users_30d": 14,
-        "engaged_sessions_30d": 8,
-        "avg_engagement_sec": 89.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "direct": {
-        "sessions_30d": 16,
-        "sessions_es_30d": 7,
-        "sessions_en_30d": 9,
-        "users_30d": 16,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 2.4,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "pulse-part2": {
       "direct": {
-        "sessions_30d": 18,
-        "sessions_es_30d": 11,
-        "sessions_en_30d": 7,
-        "users_30d": 13,
+        "sessions_30d": 20,
+        "sessions_es_30d": 12,
+        "sessions_en_30d": 8,
+        "users_30d": 15,
         "engaged_sessions_30d": 10,
-        "avg_engagement_sec": 12.4,
+        "avg_engagement_sec": 11.2,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
-    "economia_oculta_ia": {
+    "claude_shannon": {
       "direct": {
-        "sessions_30d": 11,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 10,
-        "users_30d": 10,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.4,
+        "sessions_30d": 14,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 11,
+        "users_30d": 13,
+        "engaged_sessions_30d": 6,
+        "avg_engagement_sec": 25.2,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 5,
+        "sessions_30d": 10,
+        "sessions_es_30d": 7,
+        "sessions_en_30d": 3,
+        "users_30d": 7,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 22.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 0,
+        "users_30d": 3,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 28.3,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "happyrobot": {
+      "direct": {
+        "sessions_30d": 13,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 11,
+        "users_30d": 12,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 9.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 8,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 6,
+        "users_30d": 4,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 36.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 3,
         "sessions_es_30d": 0,
-        "sessions_en_30d": 5,
-        "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
+        "sessions_en_30d": 3,
+        "users_30d": 3,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 127.7,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
     "prompt_injection": {
       "direct": {
-        "sessions_30d": 13,
+        "sessions_30d": 14,
         "sessions_es_30d": 3,
-        "sessions_en_30d": 10,
-        "users_30d": 13,
+        "sessions_en_30d": 11,
+        "users_30d": 14,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 0.9,
         "key_events_30d": 0,
@@ -1153,6 +1118,50 @@
         "users_30d": 2,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 4.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "economia_oculta_ia": {
+      "direct": {
+        "sessions_30d": 11,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 10,
+        "users_30d": 10,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 1.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 4,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 4,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "multiverse_computing": {
+      "direct": {
+        "sessions_30d": 11,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 10,
+        "users_30d": 11,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.3,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 1,
+        "users_30d": 3,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 44.7,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1209,54 +1218,54 @@
         "key_events_breakdown": {}
       }
     },
-    "conversor": {
+    "matriz-rice-ice-priorizacion": {
       "direct": {
-        "sessions_30d": 14,
+        "sessions_30d": 17,
         "sessions_es_30d": 10,
-        "sessions_en_30d": 4,
-        "users_30d": 9,
-        "engaged_sessions_30d": 8,
-        "avg_engagement_sec": 8.1,
+        "sessions_en_30d": 7,
+        "users_30d": 14,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 8.9,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "google_organic": {
         "sessions_30d": 5,
-        "sessions_es_30d": 5,
-        "sessions_en_30d": 0,
+        "sessions_es_30d": 4,
+        "sessions_en_30d": 1,
         "users_30d": 5,
-        "engaged_sessions_30d": 5,
-        "avg_engagement_sec": 11.0,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 19.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "coderlegion": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 2,
+        "sessions_30d": 5,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 3,
         "users_30d": 2,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 1.0,
+        "engaged_sessions_30d": 5,
+        "avg_engagement_sec": 4.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "linkedin": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 2,
-        "users_30d": 2,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 1.3,
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 7.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "other": {
-        "sessions_30d": 1,
+        "sessions_30d": 2,
         "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 48.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1313,38 +1322,6 @@
         "key_events_breakdown": {}
       }
     },
-    "happyrobot": {
-      "direct": {
-        "sessions_30d": 11,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 9,
-        "users_30d": 11,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 11.2,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 8,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 6,
-        "users_30d": 4,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 36.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 3,
-        "users_30d": 3,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 127.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "pgvector_vs_vectordb": {
       "google_organic": {
         "sessions_30d": 10,
@@ -1357,12 +1334,12 @@
         "key_events_breakdown": {}
       },
       "direct": {
-        "sessions_30d": 11,
+        "sessions_30d": 10,
         "sessions_es_30d": 4,
-        "sessions_en_30d": 7,
-        "users_30d": 11,
+        "sessions_en_30d": 6,
+        "users_30d": 10,
         "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 31.5,
+        "avg_engagement_sec": 34.6,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1399,6 +1376,16 @@
         "avg_engagement_sec": 2.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
       }
     },
     "submer": {
@@ -1419,16 +1406,6 @@
         "users_30d": 4,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 44.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 1.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1455,138 +1432,48 @@
         "key_events_breakdown": {}
       }
     },
-    "alan_turing": {
+    "conversor": {
       "direct": {
-        "sessions_30d": 11,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 8,
-        "users_30d": 11,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 9,
-        "sessions_es_30d": 8,
-        "sessions_en_30d": 1,
-        "users_30d": 6,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 11.8,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 5.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "flywire": {
-      "direct": {
-        "sessions_30d": 9,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 8,
+        "sessions_30d": 13,
+        "sessions_es_30d": 9,
+        "sessions_en_30d": 4,
         "users_30d": 9,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.4,
+        "engaged_sessions_30d": 7,
+        "avg_engagement_sec": 8.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "google_organic": {
+        "sessions_30d": 5,
+        "sessions_es_30d": 5,
+        "sessions_en_30d": 0,
+        "users_30d": 5,
+        "engaged_sessions_30d": 5,
+        "avg_engagement_sec": 11.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "linkedin": {
         "sessions_30d": 3,
         "sessions_es_30d": 1,
-        "sessions_en_30d": 2,
-        "users_30d": 3,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 77.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 0,
         "sessions_en_30d": 2,
         "users_30d": 2,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 3.5,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "multiverse_computing": {
-      "direct": {
-        "sessions_30d": 9,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 8,
-        "users_30d": 9,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 1,
-        "users_30d": 3,
         "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 44.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "safety-stock-reorder-point-calculator": {
-      "direct": {
-        "sessions_30d": 15,
-        "sessions_es_30d": 8,
-        "sessions_en_30d": 7,
-        "users_30d": 12,
-        "engaged_sessions_30d": 5,
-        "avg_engagement_sec": 14.7,
-        "key_events_30d": 1,
-        "key_events_breakdown": {
-          "begin_checkout": 1
-        }
-      }
-    },
-    "stochastic-3-point-pert-estimation": {
-      "direct": {
-        "sessions_30d": 14,
-        "sessions_es_30d": 8,
-        "sessions_en_30d": 6,
-        "users_30d": 14,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 4.0,
+        "avg_engagement_sec": 1.3,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
-      "other": {
+      "coderlegion": {
         "sessions_30d": 2,
         "sessions_es_30d": 1,
         "sessions_en_30d": 1,
         "users_30d": 2,
         "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 7.0,
+        "avg_engagement_sec": 1.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
-      "devto": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 16.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "x": {
+      "other": {
         "sessions_30d": 1,
         "sessions_es_30d": 1,
         "sessions_en_30d": 0,
@@ -1599,12 +1486,12 @@
     },
     "her": {
       "direct": {
-        "sessions_30d": 14,
-        "sessions_es_30d": 8,
+        "sessions_30d": 15,
+        "sessions_es_30d": 9,
         "sessions_en_30d": 6,
-        "users_30d": 12,
+        "users_30d": 13,
         "engaged_sessions_30d": 5,
-        "avg_engagement_sec": 12.2,
+        "avg_engagement_sec": 11.4,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -1649,6 +1536,138 @@
         "key_events_breakdown": {}
       }
     },
+    "alan_turing": {
+      "direct": {
+        "sessions_30d": 11,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 8,
+        "users_30d": 11,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 7,
+        "sessions_es_30d": 6,
+        "sessions_en_30d": 1,
+        "users_30d": 6,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 15.1,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 5.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "quantitative-porter-5-forces": {
+      "direct": {
+        "sessions_30d": 11,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 8,
+        "users_30d": 11,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 20.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "safety-stock-reorder-point-calculator": {
+      "direct": {
+        "sessions_30d": 15,
+        "sessions_es_30d": 8,
+        "sessions_en_30d": 7,
+        "users_30d": 12,
+        "engaged_sessions_30d": 5,
+        "avg_engagement_sec": 14.7,
+        "key_events_30d": 1,
+        "key_events_breakdown": {
+          "begin_checkout": 1
+        }
+      }
+    },
+    "stochastic-3-point-pert-estimation": {
+      "direct": {
+        "sessions_30d": 14,
+        "sessions_es_30d": 8,
+        "sessions_en_30d": 6,
+        "users_30d": 14,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 4.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 2,
+        "users_30d": 3,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 4.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "devto": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 16.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "x": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "pulse-part3": {
+      "direct": {
+        "sessions_30d": 14,
+        "sessions_es_30d": 8,
+        "sessions_en_30d": 6,
+        "users_30d": 13,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 4.6,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 33.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "ada_lovelace": {
       "direct": {
         "sessions_30d": 8,
@@ -1683,6 +1702,38 @@
         "key_events_breakdown": {}
       }
     },
+    "flywire": {
+      "direct": {
+        "sessions_30d": 8,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 7,
+        "users_30d": 8,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 2,
+        "users_30d": 3,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 77.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 2,
+        "users_30d": 2,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 3.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "freepik": {
       "direct": {
         "sessions_30d": 8,
@@ -1691,6 +1742,16 @@
         "users_30d": 8,
         "engaged_sessions_30d": 1,
         "avg_engagement_sec": 22.4,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 2.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -1731,30 +1792,8 @@
         "sessions_es_30d": 1,
         "sessions_en_30d": 1,
         "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 31.5,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "quantitative-porter-5-forces": {
-      "direct": {
-        "sessions_30d": 10,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 7,
-        "users_30d": 10,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.6,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 0,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 20.5,
+        "avg_engagement_sec": 2.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1771,14 +1810,14 @@
         "key_events_breakdown": {}
       }
     },
-    "pulse-part3": {
+    "pulse-part4": {
       "direct": {
-        "sessions_30d": 11,
+        "sessions_30d": 10,
         "sessions_es_30d": 7,
-        "sessions_en_30d": 4,
-        "users_30d": 10,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 5.7,
+        "sessions_en_30d": 3,
+        "users_30d": 8,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 38.6,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -1788,7 +1827,29 @@
         "sessions_en_30d": 1,
         "users_30d": 1,
         "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 33.0,
+        "avg_engagement_sec": 21.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "app-openweather_part1_backend": {
+      "direct": {
+        "sessions_30d": 8,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 6,
+        "users_30d": 8,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 105.9,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1813,6 +1874,28 @@
         "users_30d": 7,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 1.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "lifeops": {
+      "direct": {
+        "sessions_30d": 9,
+        "sessions_es_30d": 6,
+        "sessions_en_30d": 3,
+        "users_30d": 9,
+        "engaged_sessions_30d": 3,
+        "avg_engagement_sec": 32.1,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 22.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1847,50 +1930,6 @@
         "users_30d": 2,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "pulse-part4": {
-      "direct": {
-        "sessions_30d": 8,
-        "sessions_es_30d": 6,
-        "sessions_en_30d": 2,
-        "users_30d": 6,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 48.2,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 21.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "app-openweather_part1_backend": {
-      "direct": {
-        "sessions_30d": 7,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 5,
-        "users_30d": 7,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 121.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 0,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 0.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -1973,26 +2012,14 @@
         "key_events_breakdown": {}
       }
     },
-    "oppenheimer": {
+    "rag_antipatrones": {
       "direct": {
-        "sessions_30d": 6,
-        "sessions_es_30d": 1,
+        "sessions_30d": 8,
+        "sessions_es_30d": 3,
         "sessions_en_30d": 5,
-        "users_30d": 6,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "lifeops": {
-      "direct": {
-        "sessions_30d": 7,
-        "sessions_es_30d": 5,
-        "sessions_en_30d": 2,
-        "users_30d": 7,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 41.3,
+        "users_30d": 8,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 15.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2001,20 +2028,84 @@
         "sessions_es_30d": 1,
         "sessions_en_30d": 0,
         "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "the_thinking_game": {
+      "direct": {
+        "sessions_30d": 7,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 5,
+        "users_30d": 7,
         "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 22.0,
+        "avg_engagement_sec": 0.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 2,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 3.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
     "executive-decision-packs-framework": {
       "direct": {
-        "sessions_30d": 6,
+        "sessions_30d": 8,
         "sessions_es_30d": 5,
-        "sessions_en_30d": 1,
-        "users_30d": 5,
+        "sessions_en_30d": 3,
+        "users_30d": 7,
         "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 25.8,
+        "avg_engagement_sec": 19.4,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "pulse-part5": {
+      "direct": {
+        "sessions_30d": 7,
+        "sessions_es_30d": 5,
+        "sessions_en_30d": 2,
+        "users_30d": 7,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 14.6,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "x": {
+        "sessions_30d": 6,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 3,
+        "users_30d": 6,
+        "engaged_sessions_30d": 4,
+        "avg_engagement_sec": 9.2,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "linkedin": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 2,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2067,34 +2158,44 @@
     },
     "app_conversor_unidades": {
       "direct": {
-        "sessions_30d": 7,
-        "sessions_es_30d": 3,
+        "sessions_30d": 6,
+        "sessions_es_30d": 2,
         "sessions_en_30d": 4,
         "users_30d": 6,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 1.0,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 0.8,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
     },
-    "obs_parte7_dashboard": {
-      "other": {
-        "sessions_30d": 4,
-        "sessions_es_30d": 0,
+    "halt_and_catch_fire": {
+      "direct": {
+        "sessions_30d": 6,
+        "sessions_es_30d": 2,
         "sessions_en_30d": 4,
-        "users_30d": 4,
-        "engaged_sessions_30d": 3,
-        "avg_engagement_sec": 37.8,
+        "users_30d": 6,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 1.2,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
-      "direct": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 1,
+      "google_organic": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 3,
+        "users_30d": 3,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 60.7,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
         "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 1.5,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 56.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2121,24 +2222,14 @@
         "key_events_breakdown": {}
       }
     },
-    "rag_antipatrones": {
+    "oppenheimer": {
       "direct": {
-        "sessions_30d": 7,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 4,
-        "users_30d": 7,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 16.4,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
+        "sessions_30d": 5,
         "sessions_es_30d": 1,
-        "sessions_en_30d": 1,
-        "users_30d": 2,
+        "sessions_en_30d": 4,
+        "users_30d": 5,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 4.5,
+        "avg_engagement_sec": 0.4,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2151,28 +2242,6 @@
         "users_30d": 6,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 1.2,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "the_thinking_game": {
-      "direct": {
-        "sessions_30d": 6,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 4,
-        "users_30d": 6,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 0.8,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 2,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 3.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2273,14 +2342,14 @@
         "key_events_breakdown": {}
       }
     },
-    "finetuning_vs_rag": {
+    "devo": {
       "direct": {
         "sessions_30d": 4,
         "sessions_es_30d": 1,
         "sessions_en_30d": 3,
-        "users_30d": 4,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
+        "users_30d": 3,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 1.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2289,10 +2358,12 @@
         "sessions_es_30d": 0,
         "sessions_en_30d": 1,
         "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 992.0,
+        "key_events_30d": 1,
+        "key_events_breakdown": {
+          "begin_checkout": 1
+        }
       }
     },
     "florence-nightingale": {
@@ -2313,38 +2384,6 @@
         "users_30d": 1,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "halt_and_catch_fire": {
-      "google_organic": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 3,
-        "users_30d": 3,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 60.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "direct": {
-        "sessions_30d": 4,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 2,
-        "users_30d": 4,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 1.8,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 56.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2395,34 +2434,24 @@
         "key_events_breakdown": {}
       }
     },
-    "pulse-part5": {
-      "x": {
-        "sessions_30d": 6,
-        "sessions_es_30d": 3,
+    "obs_parte7_dashboard": {
+      "other": {
+        "sessions_30d": 3,
+        "sessions_es_30d": 0,
         "sessions_en_30d": 3,
-        "users_30d": 6,
-        "engaged_sessions_30d": 4,
-        "avg_engagement_sec": 9.2,
+        "users_30d": 3,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 45.7,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
       "direct": {
-        "sessions_30d": 4,
-        "sessions_es_30d": 3,
-        "sessions_en_30d": 1,
-        "users_30d": 4,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 25.5,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "linkedin": {
         "sessions_30d": 2,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 2,
-        "users_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
+        "avg_engagement_sec": 1.5,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2459,14 +2488,36 @@
         "key_events_breakdown": {}
       }
     },
+    "app-lifeops_part6_analytics_dashboard_360": {
+      "direct": {
+        "sessions_30d": 5,
+        "sessions_es_30d": 3,
+        "sessions_en_30d": 2,
+        "users_30d": 5,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 1.6,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "coderlegion": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 52.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "eu_ai_act": {
       "direct": {
-        "sessions_30d": 3,
+        "sessions_30d": 4,
         "sessions_es_30d": 3,
-        "sessions_en_30d": 0,
-        "users_30d": 3,
+        "sessions_en_30d": 1,
+        "users_30d": 4,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 3.7,
+        "avg_engagement_sec": 3.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2703,12 +2754,12 @@
         "key_events_breakdown": {}
       },
       "google_organic": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 1,
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
         "sessions_en_30d": 1,
-        "users_30d": 2,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 17.5,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 14.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2735,36 +2786,14 @@
         "key_events_breakdown": {}
       }
     },
-    "deming": {
+    "finetuning_vs_rag": {
       "direct": {
         "sessions_30d": 3,
         "sessions_es_30d": 1,
         "sessions_en_30d": 2,
         "users_30d": 3,
         "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 1.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 2,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 0,
-        "users_30d": 2,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 37.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "devo": {
-      "direct": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 2,
-        "users_30d": 2,
-        "engaged_sessions_30d": 2,
-        "avg_engagement_sec": 2.0,
+        "avg_engagement_sec": 0.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2773,12 +2802,10 @@
         "sessions_es_30d": 0,
         "sessions_en_30d": 1,
         "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 992.0,
-        "key_events_30d": 1,
-        "key_events_breakdown": {
-          "begin_checkout": 1
-        }
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
       }
     },
     "graphext": {
@@ -2793,12 +2820,12 @@
         "key_events_breakdown": {}
       },
       "other": {
-        "sessions_30d": 3,
+        "sessions_30d": 4,
         "sessions_es_30d": 3,
-        "sessions_en_30d": 0,
-        "users_30d": 3,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 5.3,
+        "sessions_en_30d": 1,
+        "users_30d": 4,
+        "engaged_sessions_30d": 2,
+        "avg_engagement_sec": 22.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       },
@@ -2831,28 +2858,6 @@
         "users_30d": 2,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "netflix": {
-      "direct": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 2,
-        "users_30d": 3,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 1.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "google_organic": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 1.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -2915,6 +2920,28 @@
         "key_events_breakdown": {}
       }
     },
+    "sop-ingenieria-parte5-agentes_autonomos": {
+      "direct": {
+        "sessions_30d": 4,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 2,
+        "users_30d": 4,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 1.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 0,
+        "users_30d": 1,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 0.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "altana_ai": {
       "direct": {
         "sessions_30d": 2,
@@ -2923,28 +2950,6 @@
         "users_30d": 1,
         "engaged_sessions_30d": 2,
         "avg_engagement_sec": 36.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
-    "app-lifeops_part6_analytics_dashboard_360": {
-      "direct": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 1,
-        "users_30d": 3,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 2.7,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "coderlegion": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 0,
-        "sessions_en_30d": 1,
-        "users_30d": 1,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 52.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -3031,28 +3036,6 @@
         "key_events_breakdown": {}
       }
     },
-    "sop-ingenieria-parte5-agentes_autonomos": {
-      "direct": {
-        "sessions_30d": 3,
-        "sessions_es_30d": 2,
-        "sessions_en_30d": 1,
-        "users_30d": 3,
-        "engaged_sessions_30d": 1,
-        "avg_engagement_sec": 1.3,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      },
-      "other": {
-        "sessions_30d": 1,
-        "sessions_es_30d": 1,
-        "sessions_en_30d": 0,
-        "users_30d": 1,
-        "engaged_sessions_30d": 0,
-        "avg_engagement_sec": 0.0,
-        "key_events_30d": 0,
-        "key_events_breakdown": {}
-      }
-    },
     "ia_agents_part5": {
       "other": {
         "sessions_30d": 1,
@@ -3109,6 +3092,28 @@
         "key_events_breakdown": {}
       }
     },
+    "deming": {
+      "direct": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 2.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "other": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 2,
+        "sessions_en_30d": 0,
+        "users_30d": 2,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 37.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
     "Estadistica-descriptiva": {
       "direct": {
         "sessions_30d": 1,
@@ -3139,6 +3144,28 @@
         "users_30d": 1,
         "engaged_sessions_30d": 0,
         "avg_engagement_sec": 4.0,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      }
+    },
+    "netflix": {
+      "direct": {
+        "sessions_30d": 2,
+        "sessions_es_30d": 1,
+        "sessions_en_30d": 1,
+        "users_30d": 2,
+        "engaged_sessions_30d": 0,
+        "avg_engagement_sec": 1.5,
+        "key_events_30d": 0,
+        "key_events_breakdown": {}
+      },
+      "google_organic": {
+        "sessions_30d": 1,
+        "sessions_es_30d": 0,
+        "sessions_en_30d": 1,
+        "users_30d": 1,
+        "engaged_sessions_30d": 1,
+        "avg_engagement_sec": 1.0,
         "key_events_30d": 0,
         "key_events_breakdown": {}
       }
@@ -3231,12 +3258,6 @@
     }
   },
   "daily_by_channel": {
-    "2026-11-04": {
-      "direct": 29,
-      "google_organic": 6,
-      "other": 8,
-      "coderlegion": 2
-    },
     "2026-11-05": {
       "direct": 63,
       "other": 27,
@@ -3405,14 +3426,19 @@
       "linkedin": 1
     },
     "2026-12-03": {
-      "direct": 138,
+      "direct": 139,
       "google_organic": 15,
-      "other": 8,
+      "other": 6,
       "x": 3,
       "linkedin": 1
     },
     "2026-12-04": {
-      "direct": 18
+      "direct": 204,
+      "google_organic": 12,
+      "other": 7
+    },
+    "2026-12-05": {
+      "direct": 20
     }
   },
   "records": [
@@ -3424,8 +3450,8 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 269,
-      "users": 269,
+      "sessions": 332,
+      "users": 332,
       "engaged_sessions": 0,
       "engagement_sec": 1.0,
       "key_events": 0,
@@ -3439,10 +3465,10 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 225,
-      "users": 161,
-      "engaged_sessions": 98,
-      "engagement_sec": 3736.0,
+      "sessions": 222,
+      "users": 160,
+      "engaged_sessions": 96,
+      "engagement_sec": 3743.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3454,8 +3480,8 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 177,
-      "users": 177,
+      "sessions": 179,
+      "users": 179,
       "engaged_sessions": 1,
       "engagement_sec": 25.0,
       "key_events": 0,
@@ -3484,10 +3510,10 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 61,
-      "users": 33,
-      "engaged_sessions": 50,
-      "engagement_sec": 627.0,
+      "sessions": 57,
+      "users": 32,
+      "engaged_sessions": 46,
+      "engagement_sec": 557.0,
       "key_events": 2,
       "key_events_breakdown": {
         "begin_checkout": 1,
@@ -3502,10 +3528,10 @@
       "source": "localhost:1313",
       "medium": "referral",
       "campaign": "(referral)",
-      "sessions": 51,
+      "sessions": 50,
       "users": 1,
-      "engaged_sessions": 41,
-      "engagement_sec": 1329.0,
+      "engaged_sessions": 40,
+      "engagement_sec": 1073.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3517,25 +3543,10 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 44,
+      "sessions": 43,
       "users": 8,
-      "engaged_sessions": 40,
-      "engagement_sec": 621.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 34,
-      "users": 24,
-      "engaged_sessions": 21,
-      "engagement_sec": 247.0,
+      "engaged_sessions": 39,
+      "engagement_sec": 618.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3547,10 +3558,25 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 34,
+      "sessions": 33,
       "users": 3,
-      "engaged_sessions": 33,
-      "engagement_sec": 575.0,
+      "engaged_sessions": 32,
+      "engagement_sec": 570.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 32,
+      "users": 23,
+      "engaged_sessions": 20,
+      "engagement_sec": 244.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3571,31 +3597,46 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 27,
-      "users": 24,
-      "engaged_sessions": 7,
-      "engagement_sec": 102.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/posts/ravenpack",
       "asset_id": "ravenpack",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 26,
-      "users": 26,
+      "sessions": 29,
+      "users": 29,
       "engaged_sessions": 1,
-      "engagement_sec": 10.0,
+      "engagement_sec": 13.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 26,
+      "users": 24,
+      "engaged_sessions": 6,
+      "engagement_sec": 85.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/apps/pulse",
+      "asset_id": "pulse",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 26,
+      "users": 16,
+      "engaged_sessions": 13,
+      "engagement_sec": 313.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3607,25 +3648,25 @@
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 25,
-      "users": 23,
-      "engaged_sessions": 7,
-      "engagement_sec": 115.0,
+      "sessions": 22,
+      "users": 22,
+      "engaged_sessions": 4,
+      "engagement_sec": 105.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/resources",
-      "asset_id": "mega-bundle",
-      "lang": "en",
+      "path": "/es/apps/weather",
+      "asset_id": "weather",
+      "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 21,
-      "users": 17,
-      "engaged_sessions": 15,
-      "engagement_sec": 54.0,
+      "users": 16,
+      "engaged_sessions": 7,
+      "engagement_sec": 212.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3637,25 +3678,40 @@
       "source": "google",
       "medium": "organic",
       "campaign": "(organic)",
-      "sessions": 20,
-      "users": 16,
-      "engaged_sessions": 4,
-      "engagement_sec": 137.0,
+      "sessions": 21,
+      "users": 17,
+      "engaged_sessions": 5,
+      "engagement_sec": 205.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/es/sobre-mi",
-      "asset_id": null,
-      "lang": "es",
+      "path": "/en/apps/pulse",
+      "asset_id": "pulse",
+      "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 19,
       "users": 19,
-      "engaged_sessions": 17,
-      "engagement_sec": 132.0,
+      "engaged_sessions": 1,
+      "engagement_sec": 2.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/resources",
+      "asset_id": "mega-bundle",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 19,
+      "users": 16,
+      "engaged_sessions": 13,
+      "engagement_sec": 50.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3691,29 +3747,14 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/abraham_wald",
-      "asset_id": "abraham_wald",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 17,
-      "users": 17,
-      "engaged_sessions": 0,
-      "engagement_sec": 10.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/posts/norbert_wiener",
       "asset_id": "norbert_wiener",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 17,
-      "users": 16,
+      "sessions": 18,
+      "users": 17,
       "engaged_sessions": 1,
       "engagement_sec": 2.0,
       "key_events": 0,
@@ -3721,31 +3762,61 @@
     },
     {
       "channel": "direct",
-      "path": "/es/apps/pulse",
-      "asset_id": "pulse",
+      "path": "/es/sobre-mi",
+      "asset_id": null,
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 17,
-      "users": 7,
-      "engaged_sessions": 13,
-      "engagement_sec": 313.0,
+      "sessions": 18,
+      "users": 18,
+      "engaged_sessions": 16,
+      "engagement_sec": 120.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/es/apps/weather",
-      "asset_id": "weather",
-      "lang": "es",
+      "path": "/en/posts/abraham_wald",
+      "asset_id": "abraham_wald",
+      "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 17,
-      "users": 12,
-      "engaged_sessions": 7,
-      "engagement_sec": 212.0,
+      "sessions": 16,
+      "users": 16,
+      "engaged_sessions": 0,
+      "engagement_sec": 10.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/decision-making-prioritization-quantitative-framework",
+      "asset_id": "decision-making-prioritization-quantitative-framework",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 16,
+      "users": 16,
+      "engaged_sessions": 2,
+      "engagement_sec": 30.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/financial-business-case-npv-irr",
+      "asset_id": "business-case-financiero-van-tir",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 16,
+      "users": 16,
+      "engaged_sessions": 1,
+      "engagement_sec": 6.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3761,6 +3832,21 @@
       "users": 16,
       "engaged_sessions": 0,
       "engagement_sec": 3.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
+      "path": "/en/posts/kurt_godel",
+      "asset_id": "kurt_godel",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 16,
+      "users": 2,
+      "engaged_sessions": 1,
+      "engagement_sec": 392.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3805,37 +3891,37 @@
       "sessions": 16,
       "users": 1,
       "engaged_sessions": 15,
-      "engagement_sec": 166.0,
+      "engagement_sec": 169.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/posts/decision-making-prioritization-quantitative-framework",
-      "asset_id": "decision-making-prioritization-quantitative-framework",
+      "path": "/en/posts/dynamic-bcg-matrix",
+      "asset_id": "dynamic-bcg-matrix",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 15,
       "users": 15,
-      "engaged_sessions": 2,
-      "engagement_sec": 30.0,
+      "engaged_sessions": 0,
+      "engagement_sec": 8.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
-      "channel": "google_organic",
-      "path": "/en/posts/kurt_godel",
-      "asset_id": "kurt_godel",
+      "channel": "direct",
+      "path": "/en/posts/corporate-strategy-mba-quantitative-framework",
+      "asset_id": "corporate-strategy-mba-quantitative-framework",
       "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 15,
-      "users": 2,
-      "engaged_sessions": 1,
-      "engagement_sec": 392.0,
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 14,
+      "users": 14,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3856,8 +3942,8 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/financial-business-case-npv-irr",
-      "asset_id": "business-case-financiero-van-tir",
+      "path": "/en/posts/ex_machina",
+      "asset_id": "ex_machina",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -3865,22 +3951,22 @@
       "sessions": 14,
       "users": 14,
       "engaged_sessions": 1,
-      "engagement_sec": 3.0,
+      "engagement_sec": 7.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
-      "channel": "other",
-      "path": "/es/apps",
-      "asset_id": null,
-      "lang": "es",
-      "source": "localhost:1313",
-      "medium": "referral",
-      "campaign": "(referral)",
+      "channel": "google_organic",
+      "path": "/en/posts/silicon_valley",
+      "asset_id": "silicon_valley",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
       "sessions": 14,
-      "users": 1,
-      "engaged_sessions": 13,
-      "engagement_sec": 104.0,
+      "users": 12,
+      "engaged_sessions": 7,
+      "engagement_sec": 1482.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3901,46 +3987,31 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/corporate-strategy-mba-quantitative-framework",
-      "asset_id": "corporate-strategy-mba-quantitative-framework",
-      "lang": "en",
+      "path": "/es/posts/pulse-parte1-adios-notion-content-ops",
+      "asset_id": "pulse-part1",
+      "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 13,
-      "users": 13,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
+      "sessions": 14,
+      "users": 9,
+      "engaged_sessions": 8,
+      "engagement_sec": 496.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/posts/graphrag",
-      "asset_id": "graphrag",
-      "lang": "en",
+      "path": "/es/posts/toma-decisiones-priorizacion-framework-cuantitativo",
+      "asset_id": "decision-making-prioritization-quantitative-framework",
+      "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 13,
-      "users": 13,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/en/posts/kantorovich",
-      "asset_id": "kantorovich",
-      "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 13,
-      "users": 6,
-      "engaged_sessions": 2,
-      "engagement_sec": 24.0,
+      "sessions": 14,
+      "users": 9,
+      "engaged_sessions": 8,
+      "engagement_sec": 919.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -3960,32 +4031,32 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/es/posts/pulse-parte1-adios-notion-content-ops",
-      "asset_id": "pulse-part1",
+      "channel": "other",
+      "path": "/es/apps",
+      "asset_id": null,
       "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
+      "source": "localhost:1313",
+      "medium": "referral",
+      "campaign": "(referral)",
       "sessions": 13,
-      "users": 8,
-      "engaged_sessions": 8,
-      "engagement_sec": 496.0,
+      "users": 1,
+      "engaged_sessions": 12,
+      "engagement_sec": 96.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/es/posts/toma-decisiones-priorizacion-framework-cuantitativo",
-      "asset_id": "decision-making-prioritization-quantitative-framework",
+      "path": "/es/contact",
+      "asset_id": null,
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 13,
-      "users": 8,
-      "engaged_sessions": 8,
-      "engagement_sec": 919.0,
+      "users": 13,
+      "engaged_sessions": 4,
+      "engagement_sec": 4.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4006,16 +4077,16 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/dynamic-bcg-matrix",
-      "asset_id": "dynamic-bcg-matrix",
+      "path": "/en/posts/edsger_dijkstra",
+      "asset_id": "edsger_dijkstra",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 12,
       "users": 12,
-      "engaged_sessions": 0,
-      "engagement_sec": 8.0,
+      "engaged_sessions": 1,
+      "engagement_sec": 41.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4036,21 +4107,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/ex_machina",
-      "asset_id": "ex_machina",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 12,
-      "users": 12,
-      "engaged_sessions": 1,
-      "engagement_sec": 7.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/posts/game_snake",
       "asset_id": "game_snake",
       "lang": "en",
@@ -4061,6 +4117,51 @@
       "users": 12,
       "engaged_sessions": 0,
       "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/graphrag",
+      "asset_id": "graphrag",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 12,
+      "users": 12,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
+      "path": "/en/posts/kantorovich",
+      "asset_id": "kantorovich",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 12,
+      "users": 5,
+      "engaged_sessions": 1,
+      "engagement_sec": 11.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/magnific_ai",
+      "asset_id": "magnific-ai",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 12,
+      "users": 12,
+      "engaged_sessions": 0,
+      "engagement_sec": 2.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4096,21 +4197,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/contact",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 12,
-      "users": 12,
-      "engaged_sessions": 4,
-      "engagement_sec": 4.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/posts/business-case-financiero-van-tir",
       "asset_id": "business-case-financiero-van-tir",
       "lang": "es",
@@ -4126,16 +4212,16 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/matriz-rice-ice-priorizacion",
-      "asset_id": "matriz-rice-ice-priorizacion",
+      "path": "/es/posts/pulse-parte2-indexador-pydantic-paridad-ci",
+      "asset_id": "pulse-part2",
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 12,
       "users": 7,
-      "engaged_sessions": 6,
-      "engagement_sec": 463.0,
+      "engaged_sessions": 8,
+      "engagement_sec": 210.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4186,23 +4272,23 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/edsger_dijkstra",
-      "asset_id": "edsger_dijkstra",
+      "path": "/en/posts/happyrobot",
+      "asset_id": "happyrobot",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 11,
-      "users": 11,
-      "engaged_sessions": 1,
-      "engagement_sec": 41.0,
+      "users": 10,
+      "engaged_sessions": 2,
+      "engagement_sec": 60.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/posts/magnific_ai",
-      "asset_id": "magnific-ai",
+      "path": "/en/posts/prompt_injection",
+      "asset_id": "prompt_injection",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -4210,22 +4296,7 @@
       "sessions": 11,
       "users": 11,
       "engaged_sessions": 0,
-      "engagement_sec": 2.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/en/posts/silicon_valley",
-      "asset_id": "silicon_valley",
-      "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 11,
-      "users": 9,
-      "engaged_sessions": 5,
-      "engagement_sec": 1094.0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4246,51 +4317,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/pulse-parte2-indexador-pydantic-paridad-ci",
-      "asset_id": "pulse-part2",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 11,
-      "users": 6,
-      "engaged_sessions": 8,
-      "engagement_sec": 210.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/es/recursos",
-      "asset_id": "mega-bundle",
-      "lang": "es",
-      "source": "localhost:1313",
-      "medium": "referral",
-      "campaign": "(referral)",
-      "sessions": 11,
-      "users": 1,
-      "engaged_sessions": 8,
-      "engagement_sec": 95.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/apps/pulse",
-      "asset_id": "pulse",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 10,
-      "users": 10,
-      "engaged_sessions": 1,
-      "engagement_sec": 2.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/posts/hidden_economics_ai",
       "asset_id": "economia_oculta_ia",
       "lang": "en",
@@ -4300,14 +4326,29 @@
       "sessions": 10,
       "users": 9,
       "engaged_sessions": 0,
-      "engagement_sec": 0.0,
+      "engagement_sec": 7.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
+      "path": "/en/posts/john_von_neumann",
+      "asset_id": "john_von_neumann",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 10,
+      "users": 9,
+      "engaged_sessions": 5,
+      "engagement_sec": 428.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/posts/prompt_injection",
-      "asset_id": "prompt_injection",
+      "path": "/en/posts/multiverse_computing",
+      "asset_id": "multiverse_computing",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -4351,31 +4392,31 @@
     },
     {
       "channel": "direct",
-      "path": "/es/apps/conversor",
-      "asset_id": "conversor",
+      "path": "/es/posts/matriz-rice-ice-priorizacion",
+      "asset_id": "matriz-rice-ice-priorizacion",
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 10,
-      "users": 5,
-      "engaged_sessions": 6,
-      "engagement_sec": 112.0,
+      "users": 7,
+      "engaged_sessions": 4,
+      "engagement_sec": 150.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
-      "channel": "coderlegion",
-      "path": "/en/apps",
-      "asset_id": null,
-      "lang": "en",
-      "source": "coderlegion.com",
+      "channel": "other",
+      "path": "/es/recursos",
+      "asset_id": "mega-bundle",
+      "lang": "es",
+      "source": "localhost:1313",
       "medium": "referral",
       "campaign": "(referral)",
-      "sessions": 9,
+      "sessions": 10,
       "users": 1,
-      "engaged_sessions": 8,
-      "engagement_sec": 101.0,
+      "engaged_sessions": 7,
+      "engagement_sec": 86.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4406,21 +4447,6 @@
       "users": 9,
       "engaged_sessions": 0,
       "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/happyrobot",
-      "asset_id": "happyrobot",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 9,
-      "users": 9,
-      "engaged_sessions": 2,
-      "engagement_sec": 60.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4516,6 +4542,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/apps/conversor",
+      "asset_id": "conversor",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 9,
+      "users": 5,
+      "engaged_sessions": 5,
+      "engagement_sec": 109.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/posts/ex_machina",
       "asset_id": "ex_machina",
       "lang": "es",
@@ -4526,6 +4567,21 @@
       "users": 9,
       "engaged_sessions": 0,
       "engagement_sec": 8.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/her",
+      "asset_id": "her",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 9,
+      "users": 7,
+      "engaged_sessions": 5,
+      "engagement_sec": 171.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4546,21 +4602,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/sdd_vs_vibe_coding",
-      "asset_id": "sdd_vs_vibe_coding",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 9,
-      "users": 8,
-      "engaged_sessions": 4,
-      "engagement_sec": 190.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/posts/calculadora-stock-seguridad-rop",
       "asset_id": "safety-stock-reorder-point-calculator",
       "lang": "es",
@@ -4575,6 +4616,21 @@
       "key_events_breakdown": {
         "begin_checkout": 1
       }
+    },
+    {
+      "channel": "coderlegion",
+      "path": "/en/apps",
+      "asset_id": null,
+      "lang": "en",
+      "source": "coderlegion.com",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 8,
+      "users": 1,
+      "engaged_sessions": 7,
+      "engagement_sec": 96.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
     },
     {
       "channel": "other",
@@ -4608,76 +4664,46 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/flywire",
-      "asset_id": "flywire",
+      "path": "/en/posts/pulse-part1-goodbye-notion-content-ops",
+      "asset_id": "pulse-part1",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
-      "sessions": 8,
-      "users": 8,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/en/posts/john_von_neumann",
-      "asset_id": "john_von_neumann",
-      "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 8,
-      "users": 8,
-      "engaged_sessions": 3,
-      "engagement_sec": 411.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/multiverse_computing",
-      "asset_id": "multiverse_computing",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 8,
-      "users": 8,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/rice-ice-prioritization-matrix",
-      "asset_id": "matriz-rice-ice-priorizacion",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 8,
-      "users": 8,
-      "engaged_sessions": 1,
-      "engagement_sec": 22.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/es/posts/claude_shannon",
-      "asset_id": "claude_shannon",
-      "lang": "es",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
       "sessions": 8,
       "users": 6,
       "engaged_sessions": 4,
-      "engagement_sec": 245.0,
+      "engagement_sec": 18.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/pulse-part2-pydantic-indexer-bilingual-parity-ci",
+      "asset_id": "pulse-part2",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 8,
+      "users": 8,
+      "engaged_sessions": 2,
+      "engagement_sec": 14.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/quantitative-porter-5-forces",
+      "asset_id": "quantitative-porter-5-forces",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 8,
+      "users": 8,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4697,21 +4723,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/es/posts/her",
-      "asset_id": "her",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 8,
-      "users": 6,
-      "engaged_sessions": 5,
-      "engagement_sec": 171.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "google_organic",
       "path": "/es/posts/john_von_neumann",
       "asset_id": "john_von_neumann",
@@ -4723,6 +4734,21 @@
       "users": 6,
       "engaged_sessions": 4,
       "engagement_sec": 1016.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/pulse-parte3-tablero-react-tabla-kanban-calendario",
+      "asset_id": "pulse-part3",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 8,
+      "users": 8,
+      "engaged_sessions": 1,
+      "engagement_sec": 58.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4773,6 +4799,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/posts/flywire",
+      "asset_id": "flywire",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 7,
+      "users": 7,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/posts/freepik",
       "asset_id": "freepik",
       "lang": "en",
@@ -4803,8 +4844,8 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/pgvector_vs_vectordb",
-      "asset_id": "pgvector_vs_vectordb",
+      "path": "/en/posts/rice-ice-prioritization-matrix",
+      "asset_id": "matriz-rice-ice-priorizacion",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -4813,51 +4854,6 @@
       "users": 7,
       "engaged_sessions": 0,
       "engagement_sec": 1.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/pulse-part1-goodbye-notion-content-ops",
-      "asset_id": "pulse-part1",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 7,
-      "users": 5,
-      "engaged_sessions": 4,
-      "engagement_sec": 18.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/pulse-part2-pydantic-indexer-bilingual-parity-ci",
-      "asset_id": "pulse-part2",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 7,
-      "users": 7,
-      "engaged_sessions": 2,
-      "engagement_sec": 14.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/quantitative-porter-5-forces",
-      "asset_id": "quantitative-porter-5-forces",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 7,
-      "users": 7,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4907,6 +4903,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "google_organic",
+      "path": "/es/posts/claude_shannon",
+      "asset_id": "claude_shannon",
+      "lang": "es",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 7,
+      "users": 5,
+      "engaged_sessions": 3,
+      "engagement_sec": 221.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
       "path": "/es/posts/edsger_dijkstra",
       "asset_id": "edsger_dijkstra",
@@ -4938,16 +4949,16 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/pulse-parte3-tablero-react-tabla-kanban-calendario",
-      "asset_id": "pulse-part3",
+      "path": "/es/posts/pulse-parte4-ga4-search-console-automatico",
+      "asset_id": "pulse-part4",
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 7,
-      "users": 7,
-      "engaged_sessions": 1,
-      "engagement_sec": 58.0,
+      "users": 5,
+      "engaged_sessions": 3,
+      "engagement_sec": 386.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4963,6 +4974,21 @@
       "users": 7,
       "engaged_sessions": 2,
       "engagement_sec": 39.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
+      "path": "/es/posts/silicon_valley",
+      "asset_id": "silicon_valley",
+      "lang": "es",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 7,
+      "users": 6,
+      "engaged_sessions": 4,
+      "engagement_sec": 459.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -4999,21 +5025,6 @@
       }
     },
     {
-      "channel": "coderlegion",
-      "path": "/en",
-      "asset_id": null,
-      "lang": "en",
-      "source": "coderlegion.com",
-      "medium": "referral",
-      "campaign": "(referral)",
-      "sessions": 6,
-      "users": 1,
-      "engaged_sessions": 5,
-      "engagement_sec": 21.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "linkedin",
       "path": "/en/apps",
       "asset_id": null,
@@ -5025,6 +5036,21 @@
       "users": 1,
       "engaged_sessions": 6,
       "engagement_sec": 6.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/app_openweather_part1_backend",
+      "asset_id": "app-openweather_part1_backend",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 6,
+      "users": 6,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5075,6 +5101,36 @@
     },
     {
       "channel": "direct",
+      "path": "/en/posts/pgvector_vs_vectordb",
+      "asset_id": "pgvector_vs_vectordb",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 6,
+      "users": 6,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/pulse-part3-react-dashboard-table-kanban-calendar",
+      "asset_id": "pulse-part3",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 6,
+      "users": 5,
+      "engaged_sessions": 1,
+      "engagement_sec": 6.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/posts/stochastic-3-point-pert-estimation",
       "asset_id": "stochastic-3-point-pert-estimation",
       "lang": "en",
@@ -5115,6 +5171,21 @@
       "users": 6,
       "engaged_sessions": 0,
       "engagement_sec": 15.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/apps/lifeops",
+      "asset_id": "lifeops",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 6,
+      "users": 6,
+      "engaged_sessions": 2,
+      "engagement_sec": 288.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5164,36 +5235,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/es/posts/pulse-parte4-ga4-search-console-automatico",
-      "asset_id": "pulse-part4",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 6,
-      "users": 4,
-      "engaged_sessions": 3,
-      "engagement_sec": 386.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/es/posts/silicon_valley",
-      "asset_id": "silicon_valley",
-      "lang": "es",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 6,
-      "users": 5,
-      "engaged_sessions": 3,
-      "engagement_sec": 424.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "newsletter",
       "path": "/es/recursos",
       "asset_id": "mega-bundle",
@@ -5220,6 +5261,21 @@
       "users": 5,
       "engaged_sessions": 0,
       "engagement_sec": 2.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "coderlegion",
+      "path": "/en",
+      "asset_id": null,
+      "lang": "en",
+      "source": "coderlegion.com",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 5,
+      "users": 1,
+      "engaged_sessions": 4,
+      "engagement_sec": 21.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5264,22 +5320,7 @@
       "sessions": 5,
       "users": 3,
       "engaged_sessions": 3,
-      "engagement_sec": 98.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/app_openweather_part1_backend",
-      "asset_id": "app-openweather_part1_backend",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 5,
-      "users": 5,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
+      "engagement_sec": 814.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5310,21 +5351,6 @@
       "users": 4,
       "engaged_sessions": 2,
       "engagement_sec": 3.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/en/posts/hidden_economics_ai",
-      "asset_id": "economia_oculta_ia",
-      "lang": "en",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 5,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5375,8 +5401,38 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/oppenheimer",
-      "asset_id": "oppenheimer",
+      "path": "/en/posts/rag_antipatterns",
+      "asset_id": "rag_antipatrones",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 5,
+      "users": 5,
+      "engaged_sessions": 1,
+      "engagement_sec": 20.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/the_thinking_game",
+      "asset_id": "the_thinking_game",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 5,
+      "users": 5,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/c-suite",
+      "asset_id": null,
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -5465,21 +5521,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/apps/lifeops",
-      "asset_id": "lifeops",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 5,
-      "users": 5,
-      "engaged_sessions": 2,
-      "engagement_sec": 288.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/apps/obs-management",
       "asset_id": "obs-management",
       "lang": "es",
@@ -5520,21 +5561,6 @@
       "users": 1,
       "engaged_sessions": 4,
       "engagement_sec": 16.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/es/posts/alan_turing",
-      "asset_id": "alan_turing",
-      "lang": "es",
-      "source": "bing",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 5,
-      "users": 3,
-      "engaged_sessions": 2,
-      "engagement_sec": 66.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5625,6 +5651,36 @@
       "users": 4,
       "engaged_sessions": 3,
       "engagement_sec": 590.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos",
+      "asset_id": "pulse-part5",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 5,
+      "users": 5,
+      "engaged_sessions": 1,
+      "engagement_sec": 102.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/sdd_vs_vibe_coding",
+      "asset_id": "sdd_vs_vibe_coding",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 5,
+      "users": 5,
+      "engaged_sessions": 2,
+      "engagement_sec": 2.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5764,6 +5820,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "direct",
+      "path": "/en/posts/halt_and_catch_fire",
+      "asset_id": "halt_and_catch_fire",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 4,
+      "users": 4,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "other",
       "path": "/en/posts/happyrobot",
       "asset_id": "happyrobot",
@@ -5779,6 +5850,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "google_organic",
+      "path": "/en/posts/hidden_economics_ai",
+      "asset_id": "economia_oculta_ia",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 4,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
       "path": "/en/posts/kurt_godel",
       "asset_id": "kurt_godel",
@@ -5790,21 +5876,6 @@
       "users": 4,
       "engaged_sessions": 1,
       "engagement_sec": 19.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/en/posts/obs_part7_executive_dashboard",
-      "asset_id": "obs_parte7_dashboard",
-      "lang": "en",
-      "source": "chatgpt.com",
-      "medium": "ai-assistant",
-      "campaign": "(ai-assistant)",
-      "sessions": 4,
-      "users": 4,
-      "engaged_sessions": 3,
-      "engagement_sec": 151.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5825,31 +5896,16 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/pulse-part3-react-dashboard-table-kanban-calendar",
-      "asset_id": "pulse-part3",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 4,
-      "users": 3,
-      "engaged_sessions": 1,
-      "engagement_sec": 5.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/rag_antipatterns",
-      "asset_id": "rag_antipatrones",
+      "path": "/en/posts/oppenheimer",
+      "asset_id": "oppenheimer",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 4,
       "users": 4,
-      "engaged_sessions": 1,
-      "engagement_sec": 11.0,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -5884,21 +5940,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/the_thinking_game",
-      "asset_id": "the_thinking_game",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 4,
-      "users": 4,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/en/resources",
       "asset_id": "mega-bundle",
@@ -5915,7 +5956,37 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/dar-matrix",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 4,
+      "users": 4,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/npv",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 4,
+      "users": 4,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/pmbok",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -5940,21 +6011,6 @@
       "users": 4,
       "engaged_sessions": 0,
       "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/es",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(not set)",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 4,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 167.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -6232,6 +6288,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/apps/lifeops",
+      "asset_id": "lifeops",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 1,
+      "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/apps/maths",
       "asset_id": "maths",
       "lang": "en",
@@ -6307,8 +6378,23 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/finetuning_vs_rag",
-      "asset_id": "finetuning_vs_rag",
+      "path": "/en/posts/devo",
+      "asset_id": "devo",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 2,
+      "engaged_sessions": 2,
+      "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/executive-decision-packs-quantitative-framework",
+      "asset_id": "executive-decision-packs-framework",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -6456,6 +6542,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "other",
+      "path": "/en/posts/obs_part7_executive_dashboard",
+      "asset_id": "obs_parte7_dashboard",
+      "lang": "en",
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "campaign": "(ai-assistant)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 2,
+      "engagement_sec": 137.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
       "path": "/en/posts/operational-control-pmbok-quantitative-framework",
       "asset_id": "operational-control-pmbok-quantitative-framework",
@@ -6482,6 +6583,21 @@
       "users": 1,
       "engaged_sessions": 3,
       "engagement_sec": 37.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/pulse-part4-ga4-search-console-automated",
+      "asset_id": "pulse-part4",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -6622,21 +6738,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/c-suite",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 3,
-      "users": 3,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/cmmi",
       "asset_id": null,
       "lang": "en",
@@ -6652,7 +6753,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/dar-matrix",
+      "path": "/en/tags/coso-erm",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -6667,7 +6768,37 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/decision-making",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 9.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/irr",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/operational-control",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -6697,21 +6828,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/pmbok",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 3,
-      "users": 3,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/porter-five-forces",
       "asset_id": null,
       "lang": "en",
@@ -6722,6 +6838,21 @@
       "users": 3,
       "engaged_sessions": 0,
       "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/es",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(not set)",
+      "medium": "(not set)",
+      "campaign": "(not set)",
+      "sessions": 3,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 149.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -6876,17 +7007,32 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "other",
+      "path": "/es/posts/alan_turing",
+      "asset_id": "alan_turing",
+      "lang": "es",
+      "source": "bing",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 2,
+      "engagement_sec": 66.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
-      "path": "/es/posts/app_conversor_unidades",
-      "asset_id": "app_conversor_unidades",
+      "path": "/es/posts/app-lifeops_part6_analytics_dashboard_360",
+      "asset_id": "app-lifeops_part6_analytics_dashboard_360",
       "lang": "es",
       "source": "(direct)",
       "medium": "(none)",
       "campaign": "(direct)",
       "sessions": 3,
-      "users": 2,
-      "engaged_sessions": 2,
-      "engagement_sec": 7.0,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 8.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -6917,6 +7063,36 @@
       "users": 3,
       "engaged_sessions": 0,
       "engagement_sec": 10.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/claude_shannon",
+      "asset_id": "claude_shannon",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 2,
+      "engagement_sec": 25.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/dafo-cuantitativo-matriz-came",
+      "asset_id": "quantitative-swot-tows-matrix",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 4.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -7071,21 +7247,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos",
-      "asset_id": "pulse-part5",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 3,
-      "users": 3,
-      "engaged_sessions": 1,
-      "engagement_sec": 102.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "x",
       "path": "/es/posts/pulse-parte5-kit-excel-migracion-notion-equipos",
       "asset_id": "pulse-part5",
@@ -7222,6 +7383,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/control-operativo",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/hippo",
       "asset_id": null,
       "lang": "es",
@@ -7297,6 +7473,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/react-19",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 3,
+      "users": 3,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/sdd",
       "asset_id": null,
       "lang": "es",
@@ -7341,21 +7532,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "coderlegion",
-      "path": "/en/apps/conversor",
-      "asset_id": "conversor",
-      "lang": "en",
-      "source": "coderlegion.com",
-      "medium": "referral",
-      "campaign": "(referral)",
-      "sessions": 2,
-      "users": 1,
-      "engaged_sessions": 2,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "linkedin",
       "path": "/en/apps/conversor",
       "asset_id": "conversor",
@@ -7367,21 +7543,6 @@
       "users": 1,
       "engaged_sessions": 2,
       "engagement_sec": 2.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/apps/lifeops",
-      "asset_id": "lifeops",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 1,
-      "engagement_sec": 1.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -7507,6 +7668,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/posts/app-lifeops_part6_analytics_dashboard_360",
+      "asset_id": "app-lifeops_part6_analytics_dashboard_360",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/posts/app_flashcards",
       "asset_id": "app_flashcards",
       "lang": "en",
@@ -7581,36 +7757,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/deming",
-      "asset_id": "deming",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 1.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/devo",
-      "asset_id": "devo",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 1,
-      "engaged_sessions": 2,
-      "engagement_sec": 1.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/en/posts/ex_machina",
       "asset_id": "ex_machina",
@@ -7620,6 +7766,21 @@
       "campaign": "(organic)",
       "sessions": 2,
       "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/finetuning_vs_rag",
+      "asset_id": "finetuning_vs_rag",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
       "engaged_sessions": 0,
       "engagement_sec": 0.0,
       "key_events": 0,
@@ -7641,39 +7802,9 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "other",
-      "path": "/en/posts/game_snake",
-      "asset_id": "game_snake",
-      "lang": "en",
-      "source": "chatgpt.com",
-      "medium": "ai-assistant",
-      "campaign": "(ai-assistant)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 6.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "direct",
       "path": "/en/posts/graphext",
       "asset_id": "graphext",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/halt_and_catch_fire",
-      "asset_id": "halt_and_catch_fire",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -7732,21 +7863,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/netflix",
-      "asset_id": "netflix",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/posts/obs_part2_tactics",
       "asset_id": "obs_parte2_tactica",
       "lang": "en",
@@ -7792,8 +7908,8 @@
     },
     {
       "channel": "direct",
-      "path": "/en/posts/pulse-part4-ga4-search-console-automated",
-      "asset_id": "pulse-part4",
+      "path": "/en/posts/pulse-part5-excel-kit-notion-migration-teams",
+      "asset_id": "pulse-part5",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -7851,9 +7967,39 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "other",
+      "path": "/en/posts/silicon_valley",
+      "asset_id": "silicon_valley",
+      "lang": "en",
+      "source": "teams.public.onecdn.static.microsoft",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 2,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
       "path": "/en/posts/sop-engineering-part3-optimization",
       "asset_id": "sop-ingenieria-parte3-optimizacion",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/posts/sop-engineering-part5-autonomous-agents",
+      "asset_id": "sop-ingenieria-parte5-agentes_autonomos",
       "lang": "en",
       "source": "(direct)",
       "medium": "(none)",
@@ -7892,6 +8038,21 @@
       "users": 2,
       "engaged_sessions": 1,
       "engagement_sec": 6.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/3-point-pert",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -7957,6 +8118,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/analytics",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/ansi/eia-748",
       "asset_id": null,
       "lang": "en",
@@ -8002,6 +8178,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/bilingual",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/board-of-directors",
       "asset_id": null,
       "lang": "en",
@@ -8018,6 +8209,21 @@
     {
       "channel": "direct",
       "path": "/en/tags/bottlenecks",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/cache",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8062,6 +8268,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/content-ops-as-code",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/control-theory",
       "asset_id": null,
       "lang": "en",
@@ -8078,21 +8299,6 @@
     {
       "channel": "direct",
       "path": "/en/tags/corporate-strategy",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/coso-erm",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8152,7 +8358,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/decision-making",
+      "path": "/en/tags/data-privacy",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8161,7 +8367,7 @@
       "sessions": 2,
       "users": 2,
       "engaged_sessions": 0,
-      "engagement_sec": 9.0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -8213,6 +8419,36 @@
     {
       "channel": "direct",
       "path": "/en/tags/earned-value-management",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/editorial-factory",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/editorial-roi",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8347,6 +8583,36 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/git",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/google-analytics-4",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/hippo-bias",
       "asset_id": null,
       "lang": "en",
@@ -8392,6 +8658,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/iso-31000",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 8.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/kepner-tregoe",
       "asset_id": null,
       "lang": "en",
@@ -8417,6 +8698,21 @@
       "users": 2,
       "engaged_sessions": 0,
       "engagement_sec": 5.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/markdown",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -8482,7 +8778,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/operational-control",
+      "path": "/en/tags/notion",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8498,6 +8794,21 @@
     {
       "channel": "direct",
       "path": "/en/tags/operations",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/performance",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8528,6 +8839,21 @@
     {
       "channel": "direct",
       "path": "/en/tags/pmo",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/power-query",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8647,6 +8973,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/react-19",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/risk-audit",
       "asset_id": null,
       "lang": "en",
@@ -8737,7 +9078,37 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/search-console",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/sensitivity-analysis",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/seo",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -8797,6 +9168,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/swr",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/tcpi",
       "asset_id": null,
       "lang": "en",
@@ -8842,6 +9228,36 @@
     },
     {
       "channel": "direct",
+      "path": "/en/tags/technical-blogging",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/technical-seo",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/tags/teleology",
       "asset_id": null,
       "lang": "en",
@@ -8867,6 +9283,21 @@
       "users": 2,
       "engaged_sessions": 0,
       "engagement_sec": 11.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/typescript",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -9006,21 +9437,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "other",
-      "path": "/es/posts",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(not set)",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 11.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "linkedin",
       "path": "/es/posts",
       "asset_id": null,
@@ -9097,21 +9513,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/app-lifeops_part6_analytics_dashboard_360",
-      "asset_id": "app-lifeops_part6_analytics_dashboard_360",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 8.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/posts/app-openweather_part1_backend",
       "asset_id": "app-openweather_part1_backend",
       "lang": "es",
@@ -9122,6 +9523,21 @@
       "users": 2,
       "engaged_sessions": 1,
       "engagement_sec": 847.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/posts/app_conversor_unidades",
+      "asset_id": "app_conversor_unidades",
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 1,
+      "engagement_sec": 5.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -9152,21 +9568,6 @@
       "users": 2,
       "engaged_sessions": 0,
       "engagement_sec": 9.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/posts/claude_shannon",
-      "asset_id": "claude_shannon",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 2,
-      "engagement_sec": 25.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -9202,21 +9603,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/posts/dafo-cuantitativo-matriz-came",
-      "asset_id": "quantitative-swot-tows-matrix",
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 4.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/posts/datalaria-blog",
       "asset_id": "datalaria-blog",
       "lang": "es",
@@ -9227,6 +9613,21 @@
       "users": 2,
       "engaged_sessions": 0,
       "engagement_sec": 3.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
+      "path": "/es/posts/edsger_dijkstra",
+      "asset_id": "edsger_dijkstra",
+      "lang": "es",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 1,
+      "engagement_sec": 137.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -9666,21 +10067,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "coderlegion",
-      "path": "/es/recursos",
-      "asset_id": "mega-bundle",
-      "lang": "es",
-      "source": "coderlegion.com",
-      "medium": "referral",
-      "campaign": "(referral)",
-      "sessions": 2,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 3.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "direct",
       "path": "/es/tags",
       "asset_id": null,
@@ -9743,6 +10129,21 @@
     {
       "channel": "direct",
       "path": "/es/tags/amfe",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/analytics",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -9832,7 +10233,52 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/bilingüe",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/blogging-técnico",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/buffers-de-proyecto",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/cache",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -9952,7 +10398,7 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/control-operativo",
+      "path": "/es/tags/content-ops-as-code",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10207,7 +10653,37 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/git",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/gobernanza-de-equipos",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/google-analytics-4",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10327,6 +10803,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/markdown",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/matriz-de-riesgos",
       "asset_id": null,
       "lang": "es",
@@ -10432,6 +10923,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/notion",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/npr",
       "asset_id": null,
       "lang": "es",
@@ -10463,6 +10969,21 @@
     {
       "channel": "direct",
       "path": "/es/tags/payback-descontado",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/performance",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10597,21 +11118,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/react-19",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 2,
-      "users": 2,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/retroalimentacion",
       "asset_id": null,
       "lang": "es",
@@ -10628,6 +11134,21 @@
     {
       "channel": "direct",
       "path": "/es/tags/roger-penrose",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/roi-editorial",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10672,7 +11193,67 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/search-console",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/seo-técnico",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/seo",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/spi",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/swr",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10733,6 +11314,21 @@
     {
       "channel": "direct",
       "path": "/es/tags/tir",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 2,
+      "users": 2,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/typescript",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -10835,23 +11431,6 @@
       "key_events": 1,
       "key_events_breakdown": {
         "begin_checkout": 1
-      }
-    },
-    {
-      "channel": "other",
-      "path": "/es/posts/sdd_vs_vibe_coding",
-      "asset_id": "sdd_vs_vibe_coding",
-      "lang": "es",
-      "source": "bing",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 1,
-      "key_events_breakdown": {
-        "join_waitlist_helix": 1
       }
     },
     {
@@ -11266,13 +11845,13 @@
       "path": "/en",
       "asset_id": null,
       "lang": "en",
-      "source": "post_shortcode",
-      "medium": "(not set)",
-      "campaign": "(not set)",
+      "source": "teams.public.onecdn.static.microsoft",
+      "medium": "referral",
+      "campaign": "(referral)",
       "sessions": 1,
       "users": 1,
       "engaged_sessions": 1,
-      "engagement_sec": 2.0,
+      "engagement_sec": 40.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -11303,6 +11882,36 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/en/about",
+      "asset_id": null,
+      "lang": "en",
+      "source": "teams.public.onecdn.static.microsoft",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 88.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "coderlegion",
+      "path": "/en/apps/conversor",
+      "asset_id": "conversor",
+      "lang": "en",
+      "source": "coderlegion.com",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -11472,6 +12081,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "other",
+      "path": "/en/contact",
+      "asset_id": null,
+      "lang": "en",
+      "source": "teams.public.onecdn.static.microsoft",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 6.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "coderlegion",
       "path": "/en/posts",
       "asset_id": null,
@@ -11483,6 +12107,21 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 8.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/en/posts",
+      "asset_id": null,
+      "lang": "en",
+      "source": "teams.public.onecdn.static.microsoft",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -11667,21 +12306,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/app-lifeops_part6_analytics_dashboard_360",
-      "asset_id": "app-lifeops_part6_analytics_dashboard_360",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "coderlegion",
       "path": "/en/posts/app-lifeops_part6_analytics_dashboard_360",
       "asset_id": "app-lifeops_part6_analytics_dashboard_360",
@@ -11758,6 +12382,21 @@
     },
     {
       "channel": "direct",
+      "path": "/en/posts/deming",
+      "asset_id": "deming",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/en/posts/descriptive-analysis",
       "asset_id": "Estadistica-descriptiva",
       "lang": "en",
@@ -11817,6 +12456,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "direct",
+      "path": "/en/posts/eu_ai_act",
+      "asset_id": "eu_ai_act",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 1.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "other",
       "path": "/en/posts/eu_ai_act",
       "asset_id": "eu_ai_act",
@@ -11824,21 +12478,6 @@
       "source": "aocr.org",
       "medium": "referral",
       "campaign": "(referral)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/posts/executive-decision-packs-quantitative-framework",
-      "asset_id": "executive-decision-packs-framework",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
       "sessions": 1,
       "users": 1,
       "engaged_sessions": 0,
@@ -11938,6 +12577,36 @@
     },
     {
       "channel": "google_organic",
+      "path": "/en/posts/freepik",
+      "asset_id": "freepik",
+      "lang": "en",
+      "source": "google",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 2.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/en/posts/game_snake",
+      "asset_id": "game_snake",
+      "lang": "en",
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "campaign": "(ai-assistant)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "google_organic",
       "path": "/en/posts/game_snake",
       "asset_id": "game_snake",
       "lang": "en",
@@ -11948,6 +12617,21 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 12.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/en/posts/graphext",
+      "asset_id": "graphext",
+      "lang": "en",
+      "source": "bing",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 1,
+      "engagement_sec": 72.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -12057,21 +12741,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "other",
-      "path": "/en/posts/kurt_godel",
-      "asset_id": "kurt_godel",
-      "lang": "en",
-      "source": "bing",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 473.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "google_organic",
       "path": "/en/posts/magnific_ai",
       "asset_id": "magnific-ai",
@@ -12177,6 +12846,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "direct",
+      "path": "/en/posts/netflix",
+      "asset_id": "netflix",
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "google_organic",
       "path": "/en/posts/netflix",
       "asset_id": "netflix",
@@ -12201,8 +12885,8 @@
       "campaign": "(organic)",
       "sessions": 1,
       "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 59.0,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -12327,21 +13011,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/pulse-part5-excel-kit-notion-migration-teams",
-      "asset_id": "pulse-part5",
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/en/posts/quantitative-dar-matrix",
       "asset_id": "matriz-dar-cuantitativa",
@@ -12398,21 +13067,6 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/en/posts/rag_antipatterns",
-      "asset_id": "rag_antipatrones",
-      "lang": "en",
-      "source": "(not set)",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 9.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -12522,21 +13176,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "other",
-      "path": "/en/posts/sdd_vs_vibe_coding",
-      "asset_id": "sdd_vs_vibe_coding",
-      "lang": "en",
-      "source": "post_shortcode",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 17.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "direct",
       "path": "/en/posts/sop-engineering-part2-forecasting",
       "asset_id": "sop-ingenieria-parte2-prediccion",
@@ -12552,13 +13191,28 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/en/posts/sop-engineering-part5-autonomous-agents",
-      "asset_id": "sop-ingenieria-parte5-agentes_autonomos",
+      "channel": "other",
+      "path": "/en/posts/sop-engineering-part4-enterprise",
+      "asset_id": "sop-ingenieria-parte4-enterprise",
       "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
+      "source": "aocr.org",
+      "medium": "referral",
+      "campaign": "(referral)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/en/posts/stochastic-3-point-pert-estimation",
+      "asset_id": "stochastic-3-point-pert-estimation",
+      "lang": "en",
+      "source": "aocr.org",
+      "medium": "referral",
+      "campaign": "(referral)",
       "sessions": 1,
       "users": 1,
       "engaged_sessions": 0,
@@ -12578,21 +13232,6 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 12.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/en/posts/submer",
-      "asset_id": "submer",
-      "lang": "en",
-      "source": "post_shortcode",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 1.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -12673,21 +13312,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/3-point-pert",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/ai-engineering",
       "asset_id": null,
       "lang": "en",
@@ -12719,21 +13343,6 @@
     {
       "channel": "direct",
       "path": "/en/tags/alphago",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/analytics",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -12823,21 +13432,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/bilingual",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/bootstrapping",
       "asset_id": null,
       "lang": "en",
@@ -12854,21 +13448,6 @@
     {
       "channel": "direct",
       "path": "/en/tags/bruce-henderson",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/cache",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -12988,67 +13567,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/content-ops-as-code",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/data-privacy",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/economic-moat",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/editorial-factory",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/editorial-roi",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13109,6 +13628,21 @@
     {
       "channel": "direct",
       "path": "/en/tags/evaluation",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/executive-decision-packs",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13228,36 +13762,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/git",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/google-analytics-4",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/gpt-4o",
       "asset_id": null,
       "lang": "en",
@@ -13333,7 +13837,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/iso-31000",
+      "path": "/en/tags/javi-lopez",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13342,13 +13846,13 @@
       "sessions": 1,
       "users": 1,
       "engaged_sessions": 0,
-      "engagement_sec": 8.0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
     {
       "channel": "direct",
-      "path": "/en/tags/javi-lopez",
+      "path": "/en/tags/kanban",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13453,21 +13957,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/markdown",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/mckinsey-matrix",
       "asset_id": null,
       "lang": "en",
@@ -13483,7 +13972,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/n8n",
+      "path": "/en/tags/mega-bundle",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13498,7 +13987,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/notion",
+      "path": "/en/tags/n8n",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13529,21 +14018,6 @@
     {
       "channel": "direct",
       "path": "/en/tags/operations-control",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/performance",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13618,7 +14092,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/power-query",
+      "path": "/en/tags/pyramid-principle",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13634,21 +14108,6 @@
     {
       "channel": "direct",
       "path": "/en/tags/ragas",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/react-19",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13679,6 +14138,21 @@
     {
       "channel": "direct",
       "path": "/en/tags/reorder-point",
+      "asset_id": null,
+      "lang": "en",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/en/tags/rls",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -13768,36 +14242,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/search-console",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/seo",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/software-quality",
       "asset_id": null,
       "lang": "en",
@@ -13873,21 +14317,6 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/swr",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/syndication",
       "asset_id": null,
       "lang": "en",
@@ -13903,52 +14332,7 @@
     },
     {
       "channel": "direct",
-      "path": "/en/tags/technical-blogging",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/technical-seo",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/en/tags/testing",
-      "asset_id": null,
-      "lang": "en",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/en/tags/typescript",
       "asset_id": null,
       "lang": "en",
       "source": "(direct)",
@@ -14033,21 +14417,6 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 6.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/es",
-      "asset_id": null,
-      "lang": "es",
-      "source": "post_shortcode",
-      "medium": "(not set)",
-      "campaign": "(not set)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 3.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -14427,6 +14796,21 @@
       "key_events_breakdown": {}
     },
     {
+      "channel": "other",
+      "path": "/es/posts",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(not set)",
+      "medium": "(not set)",
+      "campaign": "(not set)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 8.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
       "channel": "direct",
       "path": "/es/posts/ada_lovelace",
       "asset_id": "ada_lovelace",
@@ -14682,21 +15066,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "google_organic",
-      "path": "/es/posts/clarity_ai",
-      "asset_id": "clarity_ai",
-      "lang": "es",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 21.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/es/posts/claude_shannon",
       "asset_id": "claude_shannon",
@@ -14828,21 +15197,6 @@
       "users": 1,
       "engaged_sessions": 0,
       "engagement_sec": 4.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "google_organic",
-      "path": "/es/posts/edsger_dijkstra",
-      "asset_id": "edsger_dijkstra",
-      "lang": "es",
-      "source": "google",
-      "medium": "organic",
-      "campaign": "(organic)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 132.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -15901,6 +16255,21 @@
       "path": "/es/posts/sdd_vs_vibe_coding",
       "asset_id": "sdd_vs_vibe_coding",
       "lang": "es",
+      "source": "bing",
+      "medium": "organic",
+      "campaign": "(organic)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/es/posts/sdd_vs_vibe_coding",
+      "asset_id": "sdd_vs_vibe_coding",
+      "lang": "es",
       "source": "duckduckgo",
       "medium": "organic",
       "campaign": "(organic)",
@@ -15913,31 +16282,16 @@
     },
     {
       "channel": "other",
-      "path": "/es/posts/sdd_vs_vibe_coding",
-      "asset_id": "sdd_vs_vibe_coding",
+      "path": "/es/posts/silicon_valley",
+      "asset_id": "silicon_valley",
       "lang": "es",
-      "source": "localhost:1313",
-      "medium": "referral",
-      "campaign": "(referral)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 9.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "other",
-      "path": "/es/posts/sdd_vs_vibe_coding",
-      "asset_id": "sdd_vs_vibe_coding",
-      "lang": "es",
-      "source": "post_shortcode",
+      "source": "(not set)",
       "medium": "(not set)",
       "campaign": "(not set)",
       "sessions": 1,
       "users": 1,
-      "engaged_sessions": 1,
-      "engagement_sec": 17.0,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -15998,6 +16352,21 @@
       "users": 1,
       "engaged_sessions": 1,
       "engagement_sec": 437.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "other",
+      "path": "/es/posts/the_thinking_game",
+      "asset_id": "the_thinking_game",
+      "lang": "es",
+      "source": "(not set)",
+      "medium": "(not set)",
+      "campaign": "(not set)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
       "key_events": 0,
       "key_events_breakdown": {}
     },
@@ -16093,6 +16462,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/agentes-de-ia",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/alan-turing",
       "asset_id": null,
       "lang": "es",
@@ -16109,21 +16493,6 @@
     {
       "channel": "direct",
       "path": "/es/tags/algoliachallenge",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/analytics",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16168,7 +16537,7 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/armando-gonzalez",
+      "path": "/es/tags/apics",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16183,7 +16552,7 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/arquitectura-von-neumann",
+      "path": "/es/tags/armando-gonzalez",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16273,36 +16642,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/bilingüe",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/blogging-técnico",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/bootstrapping",
       "asset_id": null,
       "lang": "es",
@@ -16363,21 +16702,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/cache",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/ci/cd",
       "asset_id": null,
       "lang": "es",
@@ -16394,21 +16718,6 @@
     {
       "channel": "direct",
       "path": "/es/tags/computacion",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/content-ops-as-code",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16498,21 +16807,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/david-hilbert",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/deceptive-alignment",
       "asset_id": null,
       "lang": "es",
@@ -16559,6 +16853,21 @@
     {
       "channel": "direct",
       "path": "/es/tags/emilio-nicolas",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/eoq",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16663,6 +16972,21 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/fábrica-editorial",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/gemini-live",
       "asset_id": null,
       "lang": "es",
@@ -16724,36 +17048,6 @@
     {
       "channel": "direct",
       "path": "/es/tags/gestión-de-cartera",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/git",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/google-analytics-4",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -16993,21 +17287,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/markdown",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/matriz-bcg",
       "asset_id": null,
       "lang": "es",
@@ -17142,21 +17421,6 @@
       "key_events_breakdown": {}
     },
     {
-      "channel": "direct",
-      "path": "/es/tags/notion",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
       "channel": "other",
       "path": "/es/tags/optimization",
       "asset_id": null,
@@ -17164,21 +17428,6 @@
       "source": "aocr.org",
       "medium": "referral",
       "campaign": "(referral)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/performance",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
       "sessions": 1,
       "users": 1,
       "engaged_sessions": 0,
@@ -17218,7 +17467,37 @@
     },
     {
       "channel": "direct",
+      "path": "/es/tags/power-query",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
       "path": "/es/tags/powerpoint-ejecutivo",
+      "asset_id": null,
+      "lang": "es",
+      "source": "(direct)",
+      "medium": "(none)",
+      "campaign": "(direct)",
+      "sessions": 1,
+      "users": 1,
+      "engaged_sessions": 0,
+      "engagement_sec": 0.0,
+      "key_events": 0,
+      "key_events_breakdown": {}
+    },
+    {
+      "channel": "direct",
+      "path": "/es/tags/privacidad-de-datos",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -17308,7 +17587,7 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/robotica-humanoide",
+      "path": "/es/tags/rls",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -17323,7 +17602,7 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/roi-editorial",
+      "path": "/es/tags/robotica-humanoide",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -17399,36 +17678,6 @@
     {
       "channel": "direct",
       "path": "/es/tags/scriba",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/search-console",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/seo",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
@@ -17563,21 +17812,6 @@
     },
     {
       "channel": "direct",
-      "path": "/es/tags/swr",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
       "path": "/es/tags/syndication",
       "asset_id": null,
       "lang": "es",
@@ -17624,21 +17858,6 @@
     {
       "channel": "direct",
       "path": "/es/tags/trading-cuantitativo",
-      "asset_id": null,
-      "lang": "es",
-      "source": "(direct)",
-      "medium": "(none)",
-      "campaign": "(direct)",
-      "sessions": 1,
-      "users": 1,
-      "engaged_sessions": 0,
-      "engagement_sec": 0.0,
-      "key_events": 0,
-      "key_events_breakdown": {}
-    },
-    {
-      "channel": "direct",
-      "path": "/es/tags/typescript",
       "asset_id": null,
       "lang": "es",
       "source": "(direct)",
