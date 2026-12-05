@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "visibility": "private",
-  "updated_at": "2026-12-05T11:40:11Z",
+  "updated_at": "2026-12-05T13:42:48Z",
   "entries": [
     {
       "asset_id": "autopilot-parte10-scriba-sindicacion-puente-pulse",
@@ -2482,6 +2482,16 @@
       "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534905979616792577/",
       "canonical_url": "https://datalaria.com/es/posts/altana_ai/",
       "published_at_utc": "2026-12-05T09:06:17Z"
+    },
+    {
+      "asset_id": "altana_ai",
+      "slug": "altana_ai",
+      "lang": "en",
+      "channel": "linkedin",
+      "external_id": "urn:li:share:7534975566031032320",
+      "external_url": "https://www.linkedin.com/feed/update/urn:li:share:7534975566031032320/",
+      "canonical_url": "https://datalaria.com/en/posts/altana_ai/",
+      "published_at_utc": "2026-12-05T13:42:48Z"
     }
   ]
 }
